@@ -6,7 +6,7 @@
 
 ## Problem
 
-The site has posts across six categories plus a list of funding and acquisition events. A reader who remembers a company ("what did SAP do with Dremio?") or a concept ("storage and compute") can only browse the timeline or the All Posts list and scan by eye. This gets worse as posts and events are added.
+The site has posts across six categories plus a list of funding and acquisition events. A reader who remembers a company ("what did SAP do with Dremio?") or a concept ("storage and compute") can only browse the timeline and scan by eye. The All Posts page was removed in December 2026, so search in Market Moves is the way to find an article. This gets worse as posts and events are added.
 
 ## Requirement
 

@@ -25,7 +25,7 @@ Exit code 1 means at least one `FAIL`. `WARN` lines are worth reading but do not
 ## check_live.py (after pushing)
 
 - The latest GitHub Pages build for the commit you are on succeeded (unauthenticated GitHub API; it may say "no build found yet" for the first minute after a push).
-- Every page returns HTTP 200: home, All Posts, Random Thoughts and every article.
+- Every page returns HTTP 200: home, Random Thoughts and every article.
 - No Liquid is left unrendered in the output (`{{` or `{%`).
 - Each article's title appears on the page, and a post with `published` shows that date.
 - Internal links and images resolve.

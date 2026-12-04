@@ -16,11 +16,10 @@
       <div id="results" class="results" hidden></div>
     </div>
     <nav>
+      <a href="{{ '/blog_posts/general/001_about_this_blog.html' | relative_url }}"{% if page.url == '/blog_posts/general/001_about_this_blog.html' %} class="on"{% endif %}>About</a>
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="on"{% endif %}>Market Moves</a>
-      <a href="{{ '/ontology/' | relative_url }}"{% if page.url == '/ontology/' %} class="on"{% endif %}>Ontology</a>
       <a href="{{ '/random/' | relative_url }}"{% if page.url == '/random/' %} class="on"{% endif %}>Random Thoughts</a>
-      <a href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} class="on"{% endif %}>All Posts</a>
-      <a href="{{ '/blog_posts/general/001_about_this_blog.html' | relative_url }}">About</a>
+      <a href="{{ '/ontology/' | relative_url }}"{% if page.url == '/ontology/' %} class="on"{% endif %}>Ontology</a>
     </nav>
   </div>
 </header>

@@ -22,6 +22,11 @@ wide: true
   <h1>Who's buying, who's raising, and why</h1>
   <p class="sub">Acquisitions and funding rounds across the data landscape, with the facts, official sources, and what they mean for the market.</p>
 
+  <div class="search">
+    <input id="q" type="search" placeholder="Search articles" autocomplete="off" aria-label="Search articles" data-index="{{ '/search.json' | relative_url }}">
+    <div id="results" class="results" hidden></div>
+  </div>
+
   <div class="tabs" id="tabs">
     <span class="tab on" data-f="all">All</span>
     <span class="tab" data-f="acq"><i class="dot" style="background:var(--acq)"></i>Acquisitions<span class="count">{{ acq_count }}</span></span>

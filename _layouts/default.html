@@ -12,10 +12,6 @@
 <header>
   <div class="wrap bar{% if page.wide %} wide{% endif %}">
     <a class="brand" href="{{ '/' | relative_url }}">Data<span>/</span>Landscape</a>
-    <div class="search">
-      <input id="q" type="search" placeholder="Search articles" autocomplete="off" aria-label="Search articles" data-index="{{ '/search.json' | relative_url }}">
-      <div id="results" class="results" hidden></div>
-    </div>
     <nav>
       <a href="{{ '/blog_posts/general/001_about_this_blog.html' | relative_url }}"{% if page.url == '/blog_posts/general/001_about_this_blog.html' %} class="on"{% endif %}>About</a>
       <a href="{{ '/market-moves/' | relative_url }}"{% if page.url == '/market-moves/' %} class="on"{% endif %}>Market Moves</a>

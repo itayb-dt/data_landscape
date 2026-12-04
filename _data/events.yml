@@ -919,3 +919,25 @@
     - {name: Glilot Capital Partners}
   signal: Data jobs get their settings once and then run for years. Agents create jobs faster than people can tune them, so Zipher lets its own agents choose the engine, the resources and the timing.
   post: /blog_posts/fund/048_FUND_zipher_53m_seed_series_a.html
+
+- type: fund
+  date: 2026-12-01
+  # Announced Dec 1 per the company post. The company has not named a series; it follows the $300M Series D (Dec 2025).
+  when: "Dec 1"
+  company: Eon
+  abbr: EO
+  color: "#ff6a00"
+  headline: Eon raises $250M to protect enterprise data and prepare it for AI
+  stage: After Series D
+  amount: "$250M"
+  lead: Georgian
+  area: Cloud data protection and AI-ready data
+  investors:
+    - {name: Georgian, lead: true}
+    - {name: Swish Ventures}
+    - {name: Sequoia Capital}
+    - {name: Lightspeed Venture Partners}
+    - {name: Greenoaks}
+    - {name: Elad Gil}
+  signal: Backup is the boring layer that sits on all of a company's data. Eon uses that position to add a data platform for AI and a simulator for testing agents, as agents start to change and delete data on their own.
+  post: /blog_posts/fund/049_FUND_eon_250m_round.html

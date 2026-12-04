@@ -11,13 +11,7 @@ show_title: true
 
 <div id="about-site" markdown="1">
 
-Data/Landscape is a site about the data and AI market: who is buying whom, who is raising money, who is shutting down, and what it means. I read the announcements, check the facts, and add my own view.
-
-## Why This Site Matters
-
-Most discussions about data focus on the tactical: which tools to use, how to optimize pipelines, or the latest machine learning frameworks. While these topics have their place, they miss the bigger picture. The real challenge isn't technical, it's strategic. How do you build data systems that survive organizational changes, market shifts, and the relentless pace of technological evolution?
-
-This site aims to bridge that gap with a high-level, strategic view of the data landscape from someone who has been both a builder and a product leader inside a large company.
+Data/Landscape follows the main moves in the data and AI market: who buys whom, who raises money, who shuts down, and where each move points. Most writing about data is about tools, which one to pick and how to tune it. This site takes the view from above, written by someone who has built products and led them inside a large company.
 
 ## What You'll Find Here
 

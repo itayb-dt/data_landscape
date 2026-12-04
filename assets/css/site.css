@@ -112,7 +112,7 @@ img.logo{object-fit:cover;background:#fff}
 .cat-cncpt{--cat:var(--accent);--cat-bg:rgba(124,156,255,.13)}
 .cat-gen{--cat:var(--accent);--cat-bg:rgba(124,156,255,.13)}
 
-.post{max-width:860px;padding:32px 0 60px}
+.post{max-width:860px;margin:0 auto;padding:32px 0 60px}
 .post .eyebrow{color:var(--cat)}
 .post .eyebrow .read{color:var(--muted);font-weight:500;letter-spacing:.4px;text-transform:none}
 .post-title{font-size:34px;line-height:1.2;margin:8px 0 10px;color:var(--cat)}

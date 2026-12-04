@@ -7,7 +7,8 @@
 <meta name="description" content="{{ site.description }}">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
-<body>
+<body{% if page.landing %} class="landing-page"{% endif %}>
+{% if page.landing %}{% include scene.html %}{% endif %}
 <header>
   <div class="wrap bar{% if page.wide %} wide{% endif %}">
     <a class="brand" href="{{ '/' | relative_url }}">Data<span>/</span>Landscape</a>
@@ -17,7 +18,7 @@
     </div>
     <nav>
       <a href="{{ '/blog_posts/general/001_about_this_blog.html' | relative_url }}"{% if page.url == '/blog_posts/general/001_about_this_blog.html' %} class="on"{% endif %}>About</a>
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="on"{% endif %}>Market Moves</a>
+      <a href="{{ '/market-moves/' | relative_url }}"{% if page.url == '/market-moves/' %} class="on"{% endif %}>Market Moves</a>
       <a href="{{ '/random/' | relative_url }}"{% if page.url == '/random/' %} class="on"{% endif %}>Random Thoughts</a>
       <a href="{{ '/ontology/' | relative_url }}"{% if page.url == '/ontology/' %} class="on"{% endif %}>Ontology</a>
     </nav>

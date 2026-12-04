@@ -275,3 +275,49 @@ body.view-compact .timeline{display:none}
 @media (max-width:760px){.search{flex:1 1 120px;margin:0 10px}.results{min-width:0}nav a{margin-left:12px}}
 .post-body .disclaimer{color:#ff5a5a;font-weight:600;border-left:3px solid #ff5a5a;background:rgba(255,90,90,.1);padding:10px 14px;border-radius:0 8px 8px 0}
 .post-body .disclaimer strong{color:#ff5a5a}
+
+/* Landing page and its landscape background */
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#0b0d14}
+.scene-sky{position:absolute;inset:0;background:linear-gradient(to bottom,#0b0d14 0%,#121a2e 38%,#1f2c4a 62%,#3a4666 80%,#7a6a62 96%,#a9805f 100%)}
+.stars{position:absolute;left:0;top:0;width:2px;height:2px;border-radius:50%;background:transparent;color:#fff;opacity:.8}
+.stars.s1{animation:twinkle 5s ease-in-out infinite alternate}
+.stars.s2{animation:twinkle 7s ease-in-out 1.5s infinite alternate;opacity:.5}
+@keyframes twinkle{from{opacity:.25}to{opacity:.9}}
+.moon{position:absolute;right:12vw;top:14vh;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffaf0,#e8e2d0 60%,#cfc8b4);box-shadow:0 0 40px 10px rgba(255,244,214,.18);animation:bob 16s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
+.cloud{position:absolute;left:-40vw;width:38vw;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(190,205,235,.13),transparent);filter:blur(6px);animation:drift-x 110s linear infinite}
+.cloud.c1{top:22vh;animation-duration:120s}
+.cloud.c2{top:34vh;width:30vw;animation-duration:150s;animation-delay:-60s;opacity:.8}
+.cloud.c3{top:12vh;width:26vw;animation-duration:170s;animation-delay:-110s;opacity:.7}
+.cloud.c4{bottom:21vh;width:60vw;height:90px;background:radial-gradient(closest-side,rgba(205,215,235,.12),transparent);animation-duration:200s;animation-delay:-80s}
+@keyframes drift-x{from{transform:translateX(0)}to{transform:translateX(180vw)}}
+.ridge{position:absolute;left:-6%;bottom:0;width:112%;height:46vh;animation:sway 60s ease-in-out infinite alternate}
+.ridge path{stroke:none}
+.ridge.r1{fill:#34476e;opacity:.95;height:62vh;animation-duration:90s}
+.ridge.r2{fill:#233253;height:50vh;animation-duration:70s;animation-direction:alternate-reverse}
+.ridge.r3{fill:#17233f;height:38vh;animation-duration:55s}
+.ridge.r4{fill:#0c1322;height:26vh;animation-duration:45s;animation-direction:alternate-reverse}
+@keyframes sway{from{transform:translateX(-1.6%)}to{transform:translateX(1.6%)}}
+.landing-page header{background:rgba(11,13,20,.55)}
+.land-hero{padding:76px 0 26px;max-width:720px;min-height:calc(100vh - 190px)}
+.land-hero h1{font-size:40px;line-height:1.15;margin:0 0 16px}
+.land-lead{font-size:17px;line-height:1.6;color:#d3d9e6;margin:0 0 22px}
+.land-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:rgba(23,26,33,.7);color:var(--text);font-size:14px}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#0b0d14;font-weight:600}
+.land-note{font-size:12.5px;color:var(--muted);margin:0}
+.land-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:36px 0 28px}
+.land-card{display:block;padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:rgba(23,26,33,.78);color:var(--text)}
+.land-card:hover{text-decoration:none;border-color:var(--accent)}
+.land-card h2{font-size:17px;margin:0 0 6px}
+.land-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.land-latest{padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:rgba(23,26,33,.78);margin-bottom:60px}
+.land-latest h2{font-size:15px;margin:0 0 10px}
+.land-latest ul{list-style:none;margin:0 0 10px;padding:0}
+.land-latest li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+.land-latest li:first-child{border-top:0}
+.land-latest .when{display:inline-block;min-width:54px;color:var(--muted);font-size:12.5px}
+.land-latest p{margin:0;font-size:13.5px}
+@media (max-width:640px){.land-hero{padding-top:44px}.land-hero h1{font-size:30px}.moon{right:8vw;top:12vh}}
+@media (prefers-reduced-motion:reduce){.stars,.moon,.cloud,.ridge{animation:none}.cloud{left:8vw}}

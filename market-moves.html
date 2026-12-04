@@ -18,13 +18,16 @@ wide: true
 {% assign max_y = last.date | date: "%Y" | plus: 0 %}
 
 <section class="hero">
-  <div class="eyebrow">Market Moves</div>
-  <h1>Who's buying, who's raising, and why</h1>
-  <p class="sub">Acquisitions and funding rounds across the data landscape, with the facts, official sources, and what they mean for the market.</p>
-
-  <div class="search">
-    <input id="q" type="search" placeholder="Search articles" autocomplete="off" aria-label="Search articles" data-index="{{ '/search.json' | relative_url }}">
-    <div id="results" class="results" hidden></div>
+  <div class="hero-row">
+    <div>
+    <div class="eyebrow">Market Moves</div>
+    <h1>Who's buying, who's raising, and why</h1>
+    <p class="sub">Acquisitions and funding rounds across the data landscape, with the facts, official sources, and what they mean for the market.</p>
+    </div>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search articles" autocomplete="off" aria-label="Search articles" data-index="{{ '/search.json' | relative_url }}">
+      <div id="results" class="results" hidden></div>
+    </div>
   </div>
 
   <div class="tabs" id="tabs">

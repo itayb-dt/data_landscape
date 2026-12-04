@@ -21,12 +21,15 @@ nav a.on{color:var(--text);border-bottom:2px solid var(--accent);padding-bottom:
 .site-foot a{color:var(--muted)}
 .site-foot a:hover,.site-foot a.on{color:var(--text)}
 
-.hero{padding:40px 0 20px}
+.hero{padding:40px 0 0}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero-row .search{flex:0 1 340px;margin:0}
+.hero-row .results{left:auto;right:0}
 .eyebrow{color:var(--acq);font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase}
 h1{margin:6px 0 8px;font-size:32px}
 .sub{color:var(--muted);max-width:640px;margin:0}
 
-.strip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 12px;margin:24px 0 34px}
+.strip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 12px;margin:18px 0 34px}
 .strip-head{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:14px}
 .track{position:relative;height:54px}
 .axis{position:absolute;left:0;right:0;top:22px;height:2px;background:var(--line)}

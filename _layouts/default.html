@@ -20,7 +20,6 @@
       <a href="{{ '/blog_posts/general/001_about_this_blog.html' | relative_url }}"{% if page.url == '/blog_posts/general/001_about_this_blog.html' %} class="on"{% endif %}>About</a>
       <a href="{{ '/market-moves/' | relative_url }}"{% if page.url == '/market-moves/' %} class="on"{% endif %}>Market Moves</a>
       <a href="{{ '/random/' | relative_url }}"{% if page.url == '/random/' %} class="on"{% endif %}>Random Thoughts</a>
-      <a href="{{ '/ontology/' | relative_url }}"{% if page.url == '/ontology/' %} class="on"{% endif %}>Ontology</a>
     </nav>
   </div>
 </header>
@@ -28,7 +27,8 @@
 {{ content }}
 </main>
 <footer class="wrap site-foot">
-  <a href="https://github.com/itayb-dt/data_landscape">Source on GitHub</a>
+  <a href="https://github.com/itayb-dt/data_landscape">GitHub</a>
+  <a href="{{ '/ontology/' | relative_url }}"{% if page.url == '/ontology/' %} class="on"{% endif %}>Ontology (preview)</a>
 </footer>
 <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>

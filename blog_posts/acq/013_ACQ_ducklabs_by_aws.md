@@ -44,7 +44,7 @@ The strategic logic is about where analytics runs. AWS already holds a very larg
 
 The two companies already worked together. AWS and DuckLabs collaborated on DuckDB support for Amazon S3 Tables and Amazon SageMaker Lakehouse, according to SiliconANGLE. Amazon says the relationship goes back further: Andy Warfield, an AWS VP and distinguished engineer, said in the announcement, "We've been working closely with the DuckLabs team for the past two years."
 
-AWS was explicit about the direction on day one. In its [announcement post](https://aws.amazon.com/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together/) on August 26, Mai-Lan Tomsen Bukovec, an AWS technology VP, wrote that AWS will "continue to invest in deep integration between DuckDB and our building block services" and will look at how to "integrate DuckDB's performance and simplicity in our other AWS services." The stated aim is to combine DuckDB's strength on everyday queries of a terabyte or less with AWS scale. The first concrete example arrived more than a month later: Aurora PostgreSQL now runs lake queries on DuckDB's engine (see [Updates](#updates)).
+AWS was explicit about the direction on day one. In its [announcement post](https://aws.amazon.com/blogs/big-data/aws-and-ducklabs-building-the-future-of-analytics-together/) on August 26, Mai-Lan Tomsen Bukovec, an AWS technology VP, wrote that AWS will "continue to invest in deep integration between DuckDB and our building block services" and will look at how to "integrate DuckDB's performance and simplicity in our other AWS services." The stated aim is to combine DuckDB's strength on everyday queries of a terabyte or less with AWS scale. At re:Invent in December, AWS showed the first results (see [Updates](#updates)).
 
 The deal also solves a sustainability question. A small company maintaining a project used by millions is hard to fund through support contracts. SiliconANGLE reports AWS will now fund the open source work. The [DuckDB announcement](https://duckdb.org/2026/08/26/ducklabs-to-join-aws) says the Foundation will set up a Technical Advisory Board that can influence the projects' direction, and DuckLabs plans to let DuckDB run extensions signed by other developers and organizations.
 
@@ -73,7 +73,7 @@ Users do not really care about any of this. They want three things:
 
 DuckDB, S3 and SQL deliver all three, and AWS has just bought the company that makes the first piece.
 
-Embedding DuckDB in Aurora (see [Updates](#updates)) is the next reasonable step. Postgres is where an application's data already lives, DuckDB reads the lake directly from S3, and SQL is the one interface everyone knows. Putting DuckDB inside Postgres gives users all three without a pipeline in between.
+Embedding DuckDB in [Aurora](https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-postgresql-query-apache-iceberg-and-parquet/) is the next reasonable step. Postgres is where an application's data already lives, DuckDB reads the lake directly from S3, and SQL is the one interface everyone knows. Putting DuckDB inside Postgres gives users all three without a pipeline in between.
 
 What about MotherDuck? It is now a partner that AWS could compete with. Its CEO saw this coming: ["Some day, Amazon will likely release their own service based on DuckDB... We welcome the competition."](https://motherduck.com/blog/duckdb-amazon/) Will a company that uses both Aurora and MotherDuck drop MotherDuck and pay only AWS? Mostly no, though some will.
 
@@ -85,15 +85,22 @@ The bigger threat to MotherDuck is not Aurora but the stand-alone DuckDB service
 
 *Late additions, published after the original article as the market evolves. They are not part of the official announcements listed at the top.*
 
-### Sep 30, 2026: Aurora PostgreSQL runs lake queries on DuckDB
+### Dec 1, 2026: AWS goes all in on DuckDB for the agentic era
 
-AWS announced that [Aurora PostgreSQL can query Apache Iceberg and Parquet data directly](https://aws.amazon.com/about-aws/whats-new/2026/09/aurora-postgresql-query-apache-iceberg-and-parquet/). Aurora runs these queries on "DuckDB's high-performance query engine, embedded in PostgreSQL," against data in Amazon S3, S3 Tables or the AWS Glue Data Catalog, exposed as foreign tables.
+Three months after the deal, AWS used re:Invent to show what it plans to do with DuckDB. Its [announcement](https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries) is titled "AWS goes all in on DuckDB to power analytics for the agentic era", and the framing is a trend, not one product: "As AI agents become the superusers of data, AWS is transforming its analytics services with DuckDB."
 
-A single query can combine live operational data, including uncommitted writes, with data in the lake, so there is no ETL copy into Aurora. For workloads that need low latency, the lake data can be materialized into native Aurora tables.
-
-The feature is generally available from Aurora PostgreSQL 17.11 and 18.6, in all commercial and GovCloud (US) regions. There is no additional feature charge, but Aurora compute and S3 request costs still apply. Setup needs the `aurora_analytics` extension and an IAM role. More details are in AWS's [launch post](https://aws.amazon.com/blogs/aws/amazon-aurora-postgresql-now-supports-direct-querying-of-apache-iceberg-and-parquet-data-in-your-data-lake/) and [NeoTeo's coverage](https://www.neoteo.com/en/aws-brings-duckdb-powered-lake-queries-to-aurora-postgresql).
-
-<figure class="shot narrow">
-  <img src="{{ '/assets/images/ducklabs/aurora-query.png' | relative_url }}" alt="Aurora PostgreSQL query combining live and historical data from the lake" loading="lazy">
-  <figcaption>A single Aurora query returning live rows and historical rows from the data lake. Source: <a href="https://aws.amazon.com/blogs/aws/amazon-aurora-postgresql-now-supports-direct-querying-of-apache-iceberg-and-parquet-data-in-your-data-lake/">AWS News Blog</a>.</figcaption>
+<figure class="shot">
+  <img src="{{ '/assets/images/ducklabs/reinvent-slide.png' | relative_url }}" alt="AWS re:Invent slide: The next generation of analytics on AWS, with DuckDB, DuckDB Scales and Amazon Athena (preview)" loading="lazy">
+  <figcaption>A slide from AWS re:Invent 2026: "The next generation of analytics on AWS". Source: AWS re:Invent 2026.</figcaption>
 </figure>
+
+- **The trend.** Agents send many queries at once and need fast answers, and servers are now powerful enough to run work that once needed a distributed system. AWS says "DuckDB was designed to get the most out of a single server, so it answers most queries without splitting the work", and that when agents pick their own tools, "they most often pick DuckDB."
+- **One language.** DuckDB becomes "the universal engine for AWS analytics and DuckDB SQL its universal language." An agent can write a query once and run it in each place.
+- **Where it starts.** Amazon Athena is the first AWS analytics service built on DuckDB, in preview, with EMR next and a version "built directly into Amazon Redshift, with more services to follow throughout 2027." AWS claims up to 2x faster and up to 50% cheaper queries, which [has not been verified independently](https://siliconangle.com/2026/12/01/aws-doubles-down-on-duckdb-for-data-analytics/).
+- **Open source.** AWS says the DuckLabs team continues to lead DuckDB as an open source project.
+
+### My Take on the update
+
+My Take above expected a stand-alone DuckDB service from AWS next, and Athena is that service. The "SQL for everyone" item on my list of what users want is now AWS's stated plan.
+
+I did not think the integration would happen this fast. AWS plans to use DuckDB internally in Athena and the other analytics tools, and to make the DuckDB dialect the universal analytics language across them. What I like is the framing: AWS describes a shift in who uses data and how, and not only a faster query engine. It also makes the independence question I said to watch more important.

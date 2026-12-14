@@ -63,6 +63,8 @@ Written down so they are not forgotten. None is researched or verified yet. Fact
   - **Image.** The author supplied the homepage banner, saved at `assets/images/falkordb/hero.png` (4 MB, not referenced by any article yet, to be resized). Source credit: FalkorDB homepage.
   - **Likely filename if published:** `048_FUND_falkordb_...md`. The publication date and article title wait for the confirmed round.
 
+- **Graphit - no public funding found yet (added 2026-12-14).** Company: Graphit (footer: Graphit Technologies Ltd.). URL: https://graphit-app.com. No public seed amount, round, investors or founders found: the site has no About, News or Press pages (they return 404), and web searches found nothing about a round. LinkedIn (https://www.linkedin.com/company/graphit-app) was not read. What they do: "The Analytics Factory", where autonomous agents prepare, query, analyze and validate data, while people keep control of the objectives, rules and acceptance criteria. It runs on the customer's own warehouse (Snowflake, BigQuery, Databricks, Redshift) and dbt project, with a managed cache, a semantic "trusted knowledge" layer, role-based access profiles and shared data apps. People and agents (Claude Code, Codex, Cursor, Slack, email) can query through it. One customer quote on the homepage (BI lead at Candivore). Location unknown. Type: funding, once a round is confirmed by a trusted source.
+
 Related: Fivetran also has a missing logo in the Market Moves cards. Check if Fivetran already appears in `_data/events.yml` before writing.
 
 ## Idea: a separate category for seed rounds

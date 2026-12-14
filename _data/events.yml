@@ -941,3 +941,25 @@
     - {name: Elad Gil}
   signal: Backup is the boring layer that sits on all of a company's data. Eon uses that position to add a data platform for AI and a simulator for testing agents, as agents start to change and delete data on their own.
   post: /blog_posts/fund/049_FUND_eon_250m_round.html
+
+- type: fund
+  date: 2026-12-14
+  # Announced Dec 14 by ClickHouse. Valuation and lead are from the company post.
+  when: "Dec 14"
+  company: ClickHouse
+  abbr: CH
+  color: "#fadb14"
+  headline: ClickHouse raises $500M Series E at a $25B valuation
+  stage: Series E
+  amount: "$500M"
+  valuation: "$25B"
+  lead: Goldman Sachs Alternatives
+  area: Real-time analytics and AI infrastructure
+  investors:
+    - {name: Goldman Sachs Alternatives, lead: true}
+    - {name: Qube Research & Technologies}
+    - {name: Archerman Capital}
+    - {name: Index Ventures}
+    - {name: Lightspeed}
+  signal: The valuation rose from $15B to $25B in under a year. ClickHouse says the money goes to its platform and to large enterprise sales.
+  post: /blog_posts/fund/050_FUND_clickhouse_500m_series_e.html

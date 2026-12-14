@@ -328,3 +328,11 @@ body.view-compact .timeline{display:none}
 .land-latest p{margin:0;font-size:13.5px}
 @media (max-width:640px){.land-hero{padding-top:44px}.land-hero h1{font-size:30px}.moon{right:8vw;top:12vh}}
 @media (prefers-reduced-motion:reduce){.stars,.moon,.cloud,.ridge{animation:none}.cloud{left:8vw}}
+
+/* About page: plain underlined tabs, same 24px rhythm between disclaimer, tabs and text */
+.post-body .disclaimer{margin:0 0 24px}
+#about-tabs{display:flex;gap:28px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0;margin:0 0 24px}
+#about-tabs .tab{padding:10px 0;border-radius:0;background:none;box-shadow:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:15px}
+#about-tabs .tab:hover{color:var(--text)}
+#about-tabs .tab.on{background:none;box-shadow:none;color:var(--text);border-bottom-color:var(--accent)}
+#about-site > :first-child,#about-me > :first-child{margin-top:0}

@@ -963,3 +963,27 @@
     - {name: Lightspeed}
   signal: The valuation rose from $15B to $25B in under a year. ClickHouse says the money goes to its platform and to large enterprise sales.
   post: /blog_posts/fund/050_FUND_clickhouse_500m_series_e.html
+
+- type: fund
+  date: 2026-10-27
+  # Announced Oct 27 in Hex's own post. The company names no series; it follows the $70M Series C (May 2025).
+  when: "Oct 27"
+  company: Hex
+  abbr: HX
+  color: "#f3b6b0"
+  headline: Hex raises $100M to rebuild its analytics platform for AI agents
+  stage: After Series C
+  amount: "$100M"
+  valuation: "$1.2B"
+  lead: PeakXV and 137 Ventures
+  area: AI analytics and agentic notebooks
+  investors:
+    - {name: PeakXV, lead: true}
+    - {name: 137 Ventures, lead: true}
+    - {name: Amplify}
+    - {name: Avra}
+    - {name: a16z}
+    - {name: Redpoint}
+    - {name: Sequoia}
+  signal: Hex rewrote its platform around code and agents as the money came in. Users can ask from Hex or from outside agents like Claude and Codex.
+  post: /blog_posts/fund/052_FUND_hex_100m_round.html

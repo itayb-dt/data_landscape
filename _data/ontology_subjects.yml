@@ -9,3 +9,6 @@
 - name: Governance and quality
   color: "#7ee0a1"
   description: "Knowing where data came from, who uses it and whether it can be trusted."
+- name: Query engines
+  color: "#c78bff"
+  description: "The engines that plan and run queries, from embeddable libraries to full databases."

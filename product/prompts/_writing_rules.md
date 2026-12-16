@@ -66,7 +66,7 @@ Prefer one specific fact to three general statements. If a sentence would fit an
 
 ## 7. Titles are plain and cannot be misread
 
-A title says who did what, in one clear sentence. Test it by asking whether a reader could take it to mean something else. "Edelbyte raises $70M from the people who built Kusto" reads as if those people were the investors, so it is wrong. Put background and context in the article, not the title. Funding articles follow `<startup> raises <amount> to <what it does>`.
+A title says who did what, in one clear sentence. Test it by asking whether a reader could take it to mean something else. "Edelbyte raises $70M from the people who built Kusto" reads as if those people were the investors, so it is wrong. Put background and context in the article, not the title. Funding articles follow `<startup> raises <amount> to <what it does>`. If the amount is not public, leave it out of the title and the Technical Overview (the funding section says what is and is not known). A title is never about the investors, such as "X is backed by Y". See the Title section of the funding prompt.
 
 ## 8. Links to other articles on this site
 

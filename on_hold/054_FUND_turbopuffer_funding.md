@@ -1,12 +1,11 @@
 ---
-title: "turbopuffer is backed by Thrive and Lachy Groom, and the amount is not public"
+title: "turbopuffer raises funding to build vector and full-text search on object storage"
 ---
-# turbopuffer Is Backed by Thrive and Lachy Groom, and the Amount Is Not Public
+# turbopuffer Raises Funding to Build Vector and Full-Text Search on Object Storage
 
 ## Technical Overview
 
 - Startup: turbopuffer ([turbopuffer.com](https://turbopuffer.com/)), founded in 2023 by Simon Hørup Eskildsen and Justine Li, both ex-Shopify
-- Amount Raised: not published by the company, so I cannot confirm it
 - Funding Round: reported as a seed round in December 2025 ([BetaKit](https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/)). turbopuffer has not announced it.
 - Main Investors: Lachy Groom and Thrive Capital, named on turbopuffer's own [About page](https://turbopuffer.com/about)
 - Problem Area: Vector and full-text search on object storage

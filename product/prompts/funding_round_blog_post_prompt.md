@@ -23,7 +23,11 @@ Write a concise, insightful post that explains:
 - No invented facts, metrics, or investor names
 
 ## Title
-Keep it simple and informative: `<startup> raises <amount> to <what it does>`. Example: "Edelbyte raises $70M to build search and analytics for AI agents". Do not put the investors, the founders' past or the round name in the title if that could read as a different meaning (for example, "from the people who built X" sounds like they funded it). The round and the lead investor go in the Technical Overview.
+The title says what the startup does. It is not about who backed it or how much is known about the money.
+
+- Standard form: `<startup> raises <amount> to <what it does>`. Example: "Edelbyte raises $70M to build search and analytics for AI agents".
+- If the amount is not public, leave it out of the title. Write `<startup> raises funding to <what it does>`, or, when the company has announced nothing, just say what it does: "turbopuffer builds search for AI apps on object storage". Never write "undisclosed", "unknown" or "amount not public" in a title.
+- Do not put the investors, the founders' past or the round name in the title. Examples of what not to write: "X is backed by Thrive and Lachy Groom", "from the people who built Y" (it sounds like they funded it). The round and the lead investor go in the Technical Overview.
 
 ## Required Structure
 Use exactly these sections in this order:
@@ -53,6 +57,7 @@ Use exactly these sections in this order:
 - Explain the startup's product or architecture in practical terms.
 - Highlight differentiators (for example: semantic layer, knowledge graph, model orchestration, governance, deployment model, integrations).
 - Connect capabilities to measurable business outcomes when data is available.
+- Seed rounds: the article is about what the startup does. Spend most of the text on the problem and how the product works, and keep the funding part short, even when the facts about the money are thin. Do not build a seed article around who invested or how much.
 - Seed and Series A only: add a few sentences on the business model when the company or its site says how it plans to make money: open source core with a paid cloud or enterprise version, usage-based pricing, licensing, services. Say what is free, what is paid and who pays. No exact prices or price tables. If the company has not said how it will monetize, leave the point out and do not guess.
 
 4. **Competitive Landscape**

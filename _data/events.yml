@@ -987,3 +987,27 @@
     - {name: Sequoia}
   signal: Hex rewrote its platform around code and agents as the money came in. Users can ask from Hex or from outside agents like Claude and Codex.
   post: /blog_posts/fund/052_FUND_hex_100m_round.html
+
+- type: fund
+  date: 2026-12-16
+  # Announced Dec 16 in Databricks' own release. The company says it is raising $4B of "strategic funding" and names no series.
+  when: "Dec 16"
+  company: Databricks
+  abbr: DB
+  color: "#ff3621"
+  headline: Databricks raises $4B at a $236B valuation and launches Unity Ontology
+  stage: Strategic funding
+  amount: "$4B"
+  valuation: "$236B"
+  lead: TPG
+  area: Data and AI platform
+  investors:
+    - {name: TPG, lead: true}
+    - {name: Clearlake, lead: true}
+    - {name: J.P. Morgan Asset Management, lead: true}
+    - {name: T. Rowe Price, lead: true}
+    - {name: a16z}
+    - {name: Thrive Capital}
+    - {name: Coatue}
+  signal: The valuation is about 30 times the $8B revenue run-rate, up 24% from August. The release also launches Unity Ontology.
+  post: /blog_posts/fund/053_FUND_databricks_4b_round.html

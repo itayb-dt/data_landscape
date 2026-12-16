@@ -1,0 +1,11 @@
+# One entry per subject on the Ontology map: its dot colour and the card on the map's home panel.
+# A subject used by a term but missing here still shows, in a default colour.
+- name: Storage and formats
+  color: "#5b7cff"
+  description: "Where data lives and how files become tables: lakes, lakehouses, table formats and the split between storage and compute."
+- name: Analytics
+  color: "#ff9e7a"
+  description: "How data is queried to answer questions: analytical engines, warehouses and real-time analytics."
+- name: Governance and quality
+  color: "#7ee0a1"
+  description: "Knowing where data came from, who uses it and whether it can be trusted."

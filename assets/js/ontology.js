@@ -27,6 +27,7 @@ nodes.forEach(n => (n.related || []).forEach(r => {
   if (!nb[m.id].some(x => x.m === n)) nb[m.id].push({ m: n, reason: '' });
 }));
 const deg = n => nb[n.id].length;
+P('cap').textContent = (nodes.length + (nodes.length === 1 ? ' TERM' : ' TERMS') + ' \u00B7 ' + links.length + (links.length === 1 ? ' LINK' : ' LINKS') + ' \u00B7 ONE CONNECTED MAP');
 P('sub').textContent = nodes.length + (nodes.length === 1 ? ' term and ' : ' terms and ') + links.length + (links.length === 1 ? ' link' : ' links');
 
 const names = subjects.map(s => s.name), cluster = {};
@@ -60,6 +61,11 @@ let W, H, dpr = 1, yaw = .6, pitch = .25, zoom = 1, auto = true, drag = null, ho
 const hits = new Set();
 function resize() { dpr = window.devicePixelRatio || 1; W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; }
 addEventListener('resize', resize); resize();
+// mix a #rrggbb colour towards white by t (0 to 1)
+function lighten(hex, t) {
+  const n = parseInt(hex.slice(1), 16), m = v => Math.round(v + (255 - v) * t);
+  return 'rgb(' + m(n >> 16) + ',' + m((n >> 8) & 255) + ',' + m(n & 255) + ')';
+}
 function proj(n) {
   const co = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
   const nx = n.x - cx, ny = n.y - cy, nz = n.z - cz;
@@ -75,25 +81,28 @@ function drawFrame(t) {
   step(); if (auto && !drag) yaw += .0025;
   const tx = focusNode ? focusNode.x : 0, ty = focusNode ? focusNode.y : 0, tz = focusNode ? focusNode.z : 0;
   cx += (tx - cx) * .12; cy += (ty - cy) * .12; cz += (tz - cz) * .12;
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = '#0a0d1a'; ctx.fillRect(0, 0, W, H);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); const bg = ctx.createRadialGradient(W * .45, H * .5, 0, W * .45, H * .5, Math.max(W, H) * .8); bg.addColorStop(0, '#0a1230'); bg.addColorStop(1, '#040813'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
   nodes.forEach(n => n.p = proj(n));
   links.forEach(l => {
     if (!vis(l.s) || !vis(l.t)) return;
     const a = l.s.p, b = l.t.p, on = sel && (l.s === sel || l.t === sel);
-    ctx.strokeStyle = on ? 'rgba(255,214,200,.85)' : sel ? 'rgba(120,130,190,.08)' : 'rgba(130,145,210,.28)';
-    ctx.lineWidth = on ? 1.6 : 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    ctx.strokeStyle = on ? 'rgba(255,200,60,.95)' : sel ? 'rgba(90,150,140,.07)' : 'rgba(90,170,150,.38)';
+    ctx.lineWidth = on ? 1.8 : 1; ctx.setLineDash(on ? [2, 4] : []); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); ctx.setLineDash([]);
     const k = (l.p + t * .00018) % 1;
-    ctx.fillStyle = on ? '#fff' : sel ? 'rgba(255,255,255,.1)' : 'rgba(255,255,255,.7)';
-    ctx.beginPath(); ctx.arc(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k, on ? 2.4 : 1.6, 0, 7); ctx.fill();
+    ctx.fillStyle = on ? '#ffd166' : sel ? 'rgba(80,220,150,.1)' : 'rgba(80,220,150,.9)';
+    ctx.beginPath(); ctx.arc(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k, on ? 2.4 : 1.7, 0, 7); ctx.fill();
   });
   nodes.filter(vis).sort((a, b) => b.p.z - a.p.z).forEach(n => {
     const p = n.p, c = SUBJ[n.subject], on = !sel || n === sel || near.has(n.id), r = nodeR(n);
-    ctx.globalAlpha = on ? 1 : .18;
-    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 3); g.addColorStop(0, c + '66'); g.addColorStop(1, c + '00');
-    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, r * 3, 0, 7); ctx.fill();
-    ctx.fillStyle = n === sel ? '#fff' : c; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, 7); ctx.fill();
-    if (n === sel || n === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke(); }
-    if (n.kind === 'tool') { ctx.strokeStyle = '#e8eaf6'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 2, 0, 7); ctx.stroke(); }
+    ctx.globalAlpha = on ? 1 : .2;
+    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 2.6); g.addColorStop(0, c + '55'); g.addColorStop(1, c + '00');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, r * 2.6, 0, 7); ctx.fill();
+    const sph = ctx.createRadialGradient(p.x - r * .35, p.y - r * .4, r * .1, p.x, p.y, r);
+    sph.addColorStop(0, '#ffffff'); sph.addColorStop(.35, lighten(c, .55)); sph.addColorStop(1, lighten(c, .1));
+    ctx.fillStyle = sph; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, 7); ctx.fill();
+    if (n === sel) { ctx.strokeStyle = '#ffc83c'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, 7); ctx.stroke(); }
+    else if (n === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4, 0, 7); ctx.stroke(); }
+    if (n.kind === 'tool') { ctx.strokeStyle = 'rgba(232,234,246,.8)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 3, 0, 7); ctx.stroke(); }
     if (hits.has(n.id)) { ctx.strokeStyle = '#ffd166'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p.x, p.y, r + 9 * p.s + 4, 0, 7); ctx.stroke(); }
     ctx.globalAlpha = 1;
   });
@@ -113,13 +122,13 @@ function drawLabels() {
     const w = ctx.measureText(c.n.name).width, x = p.x - w / 2, y = p.y + c.r + 5, box = [x - 3, y - 2, x + w + 3, y + fs + 3];
     if (c.pr < 1e6 && placed.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) return;
     placed.push(box);
-    if (c.pr >= 1e6) { ctx.fillStyle = 'rgba(10,13,26,.85)'; ctx.fillRect(box[0], box[1], box[2] - box[0], box[3] - box[1]); }
-    ctx.globalAlpha = c.on ? 1 : .3; ctx.fillStyle = c.pr >= 1e6 ? '#fff' : '#d8dcf5'; ctx.fillText(c.n.name, p.x, y); ctx.globalAlpha = 1;
+    ctx.globalAlpha = c.on ? 1 : .3; ctx.fillStyle = 'rgba(6,10,24,.82)'; ctx.beginPath(); ctx.roundRect(box[0] - 3, box[1], box[2] - box[0] + 6, box[3] - box[1], 6); ctx.fill();
+    ctx.fillStyle = c.pr >= 1e6 ? '#fff' : '#e6ebff'; ctx.fillText(c.n.name, p.x, y); ctx.globalAlpha = 1;
   });
   ctx.textBaseline = 'alphabetic';
 }
 cv.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, moved: false }; cv.setPointerCapture(e.pointerId); });
-function pick(e, max) { let best = null, bd = max; nodes.filter(vis).forEach(n => { const d = Math.hypot(n.p.x - e.clientX, n.p.y - e.clientY); if (d < bd) { bd = d; best = n; } }); return best; }
+function pick(e, max) { const rc = cv.getBoundingClientRect(), mx = e.clientX - rc.left, my = e.clientY - rc.top; let best = null, bd = max; nodes.filter(vis).forEach(n => { const d = Math.hypot(n.p.x - mx, n.p.y - my); if (d < bd) { bd = d; best = n; } }); return best; }
 cv.addEventListener('pointermove', e => {
   if (!drag) { hover = pick(e, 20); cv.style.cursor = hover ? 'pointer' : 'grab'; return; }
   const dx = e.clientX - drag.x, dy = e.clientY - drag.y;

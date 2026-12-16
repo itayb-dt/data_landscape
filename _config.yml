@@ -8,6 +8,11 @@ markdown: kramdown
 plugins:
   - jekyll-relative-links
 
+collections:
+  ontology:
+    output: true
+    permalink: /ontology/:name/
+
 relative_links:
   enabled: true
   collections: false
@@ -24,6 +29,11 @@ exclude:
   - Gemfile.lock
 
 defaults:
+  - scope:
+      path: ""
+      type: ontology
+    values:
+      layout: ontology-term
   - scope:
       path: blog_posts
     values:

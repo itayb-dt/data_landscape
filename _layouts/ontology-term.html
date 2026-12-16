@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<article class="post cat-gen">
+  <div class="eyebrow"><a href="{{ '/ontology/' | relative_url }}">Ontology</a> · {{ page.subject }}</div>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <p class="term-summary">{{ page.summary }}</p>
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  {% if page.related %}
+  <section class="term-links">
+    <h2>Related terms</h2>
+    <ul>
+      {% for r in page.related %}
+        {% assign t = site.ontology | where: "slug", r.id | first %}
+        {% if t %}<li><a href="{{ t.url | relative_url }}">{{ t.title }}</a> <span>{{ r.reason }}</span></li>{% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if page.articles %}
+  <section class="term-links">
+    <h2>Seen in articles</h2>
+    <ul>
+      {% for a in page.articles %}<li><a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <p class="post-back"><a href="{{ '/ontology/' | relative_url }}">← Ontology</a></p>
+</article>

@@ -8,3 +8,4 @@ To publish one: move the article into its `blog_posts/` folder (for example `blo
 |---|---|
 | 031_FUND_tigris_data_25m_series_a.md | Waiting for My Take. Author wants to cover object storage at a higher level first (S3, catalogs, alternatives). |
 | 032_CNCPT_s3_object_storage.md | Concept draft, still a work in progress. First post of an object storage series. Committed but not published. |
+| 054_FUND_turbopuffer_funding.md | Written, not published. The company has not announced its round or amount, so the funding section lists the reports as is. Author to review the My Take first. |

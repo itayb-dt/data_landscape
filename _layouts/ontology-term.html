@@ -6,6 +6,15 @@ layout: default
   <h1 class="post-title">{{ page.title }}</h1>
   <p class="term-summary">{{ page.summary }}</p>
 
+  {% if page.kind == "tool" %}
+  <dl class="tool-facts">
+    {% if page.website %}<div><dt>Website</dt><dd><a href="{{ page.website }}" target="_blank" rel="noopener">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></dd></div>{% endif %}
+    <div><dt>Open source</dt><dd>{% if page.oss %}Yes{% else %}No{% endif %}</dd></div>
+    {% if page.license %}<div><dt>License</dt><dd>{{ page.license }}</dd></div>{% endif %}
+    {% if page.repo %}<div><dt>Repository</dt><dd><a href="{{ page.repo }}" target="_blank" rel="noopener">{{ page.repo | remove: "https://" | remove: "http://" }}</a></dd></div>{% endif %}
+  </dl>
+  {% endif %}
+
   <div class="post-body">
     {{ content }}
   </div>
@@ -17,6 +26,19 @@ layout: default
       {% for r in page.related %}
         {% assign t = site.ontology | where: "slug", r.id | first %}
         {% if t %}<li><a href="{{ t.url | relative_url }}">{{ t.title }}</a> <span>{{ r.reason }}</span></li>{% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if page.alternatives %}
+  <section class="term-links">
+    <h2>Alternatives</h2>
+    <ul>
+      {% for a in page.alternatives %}
+        {% if a.id %}{% assign t = site.ontology | where: "slug", a.id | first %}{% endif %}
+        <li>{% if t and a.id %}<a href="{{ t.url | relative_url }}">{{ a.name }}</a>{% elsif a.url %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}<span>{{ a.difference }}</span></li>
+        {% assign t = nil %}
       {% endfor %}
     </ul>
   </section>

@@ -6,8 +6,8 @@ title: "turbopuffer raises funding to build vector and full-text search on objec
 ## Technical Overview
 
 - Startup: turbopuffer ([turbopuffer.com](https://turbopuffer.com/)), founded in 2023 by Simon Hørup Eskildsen and Justine Li, both ex-Shopify
-- Funding Round: reported as a seed round in December 2025 ([BetaKit](https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/)). turbopuffer has not announced it.
-- Main Investors: Lachy Groom and Thrive Capital, named on turbopuffer's own [About page](https://turbopuffer.com/about)
+- Funding Round: New funding discussed on TBPN on [December 18, 2025](https://www.tbpndigest.com/story/2025-12-18/turbopuffers-simon-eskildsen-on-adding-thrive-capital-reaching-trillions-of-objects-and-building-a-concentrated-cap-table-like-a-team), when the CEO said a new investor had joined that morning. turbopuffer has not announced an amount or a round name. Aggregators call it a seed round.
+- Main Investors: Thrive Capital (new) and Lachy Groom (existing), who are named on turbopuffer's own [About page](https://turbopuffer.com/about)
 - Problem Area: Vector and full-text search on object storage
 
 ---
@@ -26,14 +26,14 @@ The company claims it is 10 times cheaper than the alternatives and states scale
 
 ## The Funding
 
-turbopuffer has not published an announcement of a funding round, an amount, a valuation or a revenue figure. The only statement on its own site is on the About page, in a founding memo dated October 4, 2023: "We're backed by Lachy Groom, Thrive, and most importantly, our team."
+There is no official funding amount. turbopuffer has not published a round size, a valuation or a revenue figure. Its own About page says only "We're backed by Lachy Groom, Thrive, and most importantly, our team." The round surfaced on December 18, 2025, when CEO Simon Eskildsen was a guest on TBPN and said "We got a new investor on board this morning." The [interview](https://www.tbpndigest.com/story/2025-12-18/turbopuffers-simon-eskildsen-on-adding-thrive-capital-reaching-trillions-of-objects-and-building-a-concentrated-cap-table-like-a-team) is about Thrive Capital joining, and gives no amount. He said the cap table is meant to be "few people, highly concentrated", and that the team had grown to 22 from five at the start of the year.
 
-What others report, as is and unconfirmed by the company:
+Numbers that others have suggested are below. None of them comes from the company's own pages, so take them with a grain of salt.
 
-- **December 2025 round.** [BetaKit](https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/) reports new funding with Thrive Capital as a new investor and Lachy Groom as an existing one. The amount is not disclosed. Aggregators such as Tracxn and Seedtable list it as a seed round.
-- **Total raised.** [Sacra](https://sacra.com/c/turbopuffer) reports that turbopuffer has raised less than $1M of primary capital in total as of May 2026, attributing it to the CEO. The company does not state this on its own pages.
-- **Valuation and early check.** A [TBPN digest](https://www.tbpndigest.com/story/2026-10-28/turbopuffer-hits-100m-arr-with-50-employees-after-seed-investor-accepted-a-shut-it-down-if-its-not-working-pitch) says Groom invested $700K at a $14M valuation. This is a single source.
-- **Revenue.** The same digest says turbopuffer passed $100M in annual recurring revenue with about 50 employees, from October 2026. Also a single source. The company has not stated a revenue figure.
+- **Total raised.** [Sacra](https://sacra.com/c/turbopuffer) reports that turbopuffer has raised less than $1M of primary capital in total as of May 2026, and attributes it to the CEO.
+- **First check and valuation.** A [TBPN digest](https://www.tbpndigest.com/story/2026-10-28/turbopuffer-hits-100m-arr-with-50-employees-after-seed-investor-accepted-a-shut-it-down-if-its-not-working-pitch) from October 2026 says Lachy Groom invested $700K at a $14M valuation. It names no source.
+- **Revenue.** The same digest says turbopuffer passed $100M in annual recurring revenue with about 50 employees. It also names no source, and the company has not stated a revenue figure. The one revenue milestone the company has said itself, in a podcast, is a million dollars in ARR about a year after launch.
+- **Round name.** [BetaKit](https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/) reports the new funding with Thrive as a new investor and Groom as an existing one, and does not give the amount. Aggregators such as Tracxn and Seedtable list it as a seed round.
 
 ---
 
@@ -57,6 +57,7 @@ Company
 - [turbopuffer home](https://turbopuffer.com/), [About](https://turbopuffer.com/about), [architecture](https://turbopuffer.com/docs/architecture), [launch post](https://turbopuffer.com/blog/turbopuffer), [pricing](https://turbopuffer.com/pricing), [customers](https://turbopuffer.com/customers)
 
 Funding reports
+- [TBPN: Simon Eskildsen on adding Thrive Capital, December 18, 2025](https://www.tbpndigest.com/story/2025-12-18/turbopuffers-simon-eskildsen-on-adding-thrive-capital-reaching-trillions-of-objects-and-building-a-concentrated-cap-table-like-a-team)
 - [BetaKit: Ex-Shopify engineers raise fresh financing to scale turbopuffer's AI search](https://betakit.com/ex-shopify-engineers-raise-fresh-financing-to-scale-turbopuffers-ai-search/)
 - [Sacra: turbopuffer](https://sacra.com/c/turbopuffer)
 - [TBPN digest, October 28, 2026](https://www.tbpndigest.com/story/2026-10-28/turbopuffer-hits-100m-arr-with-50-employees-after-seed-investor-accepted-a-shut-it-down-if-its-not-working-pitch)

@@ -1,9 +1,9 @@
 # Market Moves card for the on-hold turbopuffer article. Paste into _data/events.yml when it is published,
 # and move the article back to blog_posts/fund/.
-# The company has not announced the round. The date is the one Tracxn lists (Dec 19, 2025) and the round name is from aggregators; check BetaKit's article date before publishing.
+# The company has not announced the round or an amount. The date is the TBPN interview where the CEO said a new investor had joined that morning (Dec 18, 2025). The round name is from aggregators.
 - type: fund
-  date: 2025-12-19
-  when: "Dec 19"
+  date: 2025-12-18
+  when: "Dec 18"
   company: turbopuffer
   abbr: TP
   color: "#7dd3fc"

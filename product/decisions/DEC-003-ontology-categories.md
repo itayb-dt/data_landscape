@@ -6,7 +6,7 @@
 
 ## Context
 
-The Ontology mixes different sorts of things under one "subject": Apache DataFusion (a product), OLAP (an idea), open table formats and Parquet (formats). One flat list of subjects cannot say both *what kind of thing* a topic is and *what area of the data stack* it belongs to. With 50 topics planned, the scheme has to be settled before they are written.
+The Ontology mixes different sorts of things under one "subject": Apache DataFusion (a product), OLAP (an idea), open table formats and Parquet (formats). One flat list of subjects cannot say both *what kind of thing* a topic is and *what area of the data stack* it belongs to. The scheme has to hold up as the list grows, so it was tested against a sample of 50 likely topics before applying it.
 
 ## Decision
 
@@ -52,9 +52,9 @@ When a category has its own topic (Query engine, Open table format, Data catalog
 - The kind gets a shape, so it reads at a glance: a plain dot for a concept, a ring for a technology (as today), a diamond for a format, a hollow dot for an architecture.
 - The legend gets a second filter, by kind.
 
-## The first 50 topics
+## Test set: 50 sample topics
 
-The seven that already exist are marked *(exists)*.
+This list only tests that the categories hold up. It is not a plan, and these topics are not being written. Only the seven marked *(exists)* are on the site, and only they were categorized.
 
 | # | Topic | Kind | Subject | Category / is a |
 |---|---|---|---|---|
@@ -111,7 +111,7 @@ The seven that already exist are marked *(exists)*.
 
 Totals: 16 concepts, 5 architectures, 6 formats, 23 technologies.
 
-Left out to stay at 50, candidates for the next batch: MVCC, vectorized execution, reverse ETL, data contract, business intelligence, hybrid search, Redpanda, Neon, SQLMesh, LanceDB, Pinecone, ParadeDB, Hudi, Substrait.
+Also considered for the test: MVCC, vectorized execution, reverse ETL, data contract, business intelligence, hybrid search, Redpanda, Neon, SQLMesh, LanceDB, Pinecone, ParadeDB, Hudi, Substrait.
 
 ## Consequences
 

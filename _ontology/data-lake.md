@@ -1,5 +1,6 @@
 ---
 title: Data lake
+kind: architecture
 subject: Storage and formats
 summary: Cheap object storage holding raw files in open formats, read by many engines.
 related:

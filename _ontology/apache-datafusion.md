@@ -1,7 +1,9 @@
 ---
 title: Apache DataFusion
-kind: tool
-subject: Query engines
+kind: technology
+category: Query engine
+is_a: query-engine
+subject: Query engines and databases
 summary: An embeddable query engine written in Rust, on Apache Arrow, that other data systems are built on.
 website: https://datafusion.apache.org/
 oss: true

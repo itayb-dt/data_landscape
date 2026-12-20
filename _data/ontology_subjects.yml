@@ -1,14 +1,24 @@
-# One entry per subject on the Ontology map: its dot colour and the card on the map's home panel.
-# A subject used by a term but missing here still shows, in a default colour.
+# The seven areas of the data stack, in the order data flows. Each is a colour on the Ontology map
+# and a card on its home panel. See product/decisions/DEC-003-ontology-categories.md.
+# A subject used by a topic but missing here still shows, in a default colour.
 - name: Storage and formats
   color: "#5b7cff"
-  description: "Where data lives and how files become tables: lakes, lakehouses, table formats and the split between storage and compute."
-- name: Analytics
-  color: "#ff9e7a"
-  description: "How data is queried to answer questions: analytical engines, warehouses and real-time analytics."
+  description: "Where data lives and in what shape: object storage, lakes, lakehouses and the file and table formats."
+- name: Query engines and databases
+  color: "#c78bff"
+  description: "What runs queries and stores operational data: query engines, warehouses, analytical and transactional databases."
+- name: Data movement
+  color: "#4fd1c5"
+  description: "Getting data from one system to another, in batches or as a stream."
+- name: Transformation and orchestration
+  color: "#ffd166"
+  description: "Reshaping data into something useful, and scheduling the jobs that do it."
 - name: Governance and quality
   color: "#7ee0a1"
-  description: "Knowing where data came from, who uses it and whether it can be trusted."
-- name: Query engines
-  color: "#c78bff"
-  description: "The engines that plan and run queries, from embeddable libraries to full databases."
+  description: "Knowing what data exists, where it came from and whether it can be trusted."
+- name: Analytics and BI
+  color: "#ff9e7a"
+  description: "Answering questions with data and showing the results to people."
+- name: AI retrieval and search
+  color: "#f78fb3"
+  description: "Finding the right data for search, AI agents and models."

@@ -21,7 +21,7 @@ permalink: /ontology/
 <div class="intro">
 <h1>Ontology</h1>
 <p>The data landscape has so many subjects and products that it is hard to remember them all. This is my list of the main ones I read about and use at work, each with a short explanation, so I can find them again. It grows over time and is not complete.</p>
-<p>Every dot on the left is a term. Every line connects two related terms. Drag to rotate the map, scroll to zoom, and click a dot to read about it. A ring on a dot means a tool or product.</p>
+<p>Every dot on the left is a term, coloured by its area of the data stack. Its shape says what kind of thing it is: a dot for a concept, a hollow dot for an architecture, a diamond for a format and a ring for a technology. Every line connects two related terms. Drag to rotate the map, scroll to zoom, and click a dot to read about it.</p>
 </div>
 <div id="subjects"></div>
 </div>
@@ -35,7 +35,7 @@ permalink: /ontology/
 <script>
 window.ONTOLOGY={
 subjects:[{% for s in site.data.ontology_subjects %}{"name":{{ s.name | jsonify }},"color":{{ s.color | jsonify }},"description":{{ s.description | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
-topics:[{% for t in site.ontology %}{"id":{{ t.slug | jsonify }},"name":{{ t.title | jsonify }},"subject":{{ t.subject | jsonify }},"summary":{{ t.summary | jsonify }},"kind":{{ t.kind | jsonify }},"url":{{ t.url | relative_url | jsonify }},"website":{{ t.website | jsonify }},"oss":{{ t.oss | jsonify }},"license":{{ t.license | jsonify }},"repo":{{ t.repo | jsonify }},"related":{{ t.related | jsonify }},"alternatives":{{ t.alternatives | jsonify }},"articles":[{% for a in t.articles %}{"title":{{ a.title | jsonify }},"url":{{ a.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% unless forloop.last %},{% endunless %}{% endfor %}]
+topics:[{% for t in site.ontology %}{"id":{{ t.slug | jsonify }},"name":{{ t.title | jsonify }},"subject":{{ t.subject | jsonify }},"summary":{{ t.summary | jsonify }},"kind":{{ t.kind | jsonify }},"category":{{ t.category | jsonify }},"is_a":{{ t.is_a | jsonify }},"url":{{ t.url | relative_url | jsonify }},"website":{{ t.website | jsonify }},"oss":{{ t.oss | jsonify }},"license":{{ t.license | jsonify }},"repo":{{ t.repo | jsonify }},"related":{{ t.related | jsonify }},"alternatives":{{ t.alternatives | jsonify }},"articles":[{% for a in t.articles %}{"title":{{ a.title | jsonify }},"url":{{ a.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% unless forloop.last %},{% endunless %}{% endfor %}]
 };
 </script>
 <script src="{{ '/assets/js/ontology.js' | relative_url }}"></script>

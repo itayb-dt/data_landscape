@@ -1,6 +1,7 @@
 ---
 title: OLAP
-subject: Analytics
+kind: concept
+subject: Query engines and databases
 summary: Queries that scan and aggregate lots of data to answer questions, as opposed to handling many small transactions.
 related:
   - {id: storage-compute-separation, reason: Cloud analytics engines usually separate storage from compute}

@@ -1,5 +1,7 @@
 ---
 title: Open table format
+kind: format
+category: Table format
 subject: Storage and formats
 summary: A metadata layer that turns a pile of lake files into tables that many engines can use safely.
 related:

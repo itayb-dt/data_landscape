@@ -1,5 +1,6 @@
 ---
 title: Separation of storage and compute
+kind: architecture
 subject: Storage and formats
 summary: Data lives in one shared layer and queries run in another, so each scales on its own.
 related:

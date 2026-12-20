@@ -2,18 +2,18 @@
 layout: default
 ---
 <article class="post cat-gen">
-  <div class="eyebrow"><a href="{{ '/ontology/' | relative_url }}">Ontology</a> · {{ page.subject }}</div>
+  <div class="eyebrow"><a href="{{ '/ontology/' | relative_url }}">Ontology</a> · {{ page.subject }}{% if page.kind %} · {{ page.kind | capitalize }}{% endif %}{% if page.category %} · {{ page.category }}{% endif %}</div>
   <h1 class="post-title">{{ page.title }}</h1>
   <p class="term-summary">{{ page.summary }}</p>
 
-  {% if page.kind == "tool" %}
+  {% if page.kind == "technology" or page.kind == "format" %}{% if page.website or page.repo or page.license %}
   <dl class="tool-facts">
     {% if page.website %}<div><dt>Website</dt><dd><a href="{{ page.website }}" target="_blank" rel="noopener">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }}</a></dd></div>{% endif %}
     <div><dt>Open source</dt><dd>{% if page.oss %}Yes{% else %}No{% endif %}</dd></div>
     {% if page.license %}<div><dt>License</dt><dd>{{ page.license }}</dd></div>{% endif %}
     {% if page.repo %}<div><dt>Repository</dt><dd><a href="{{ page.repo }}" target="_blank" rel="noopener">{{ page.repo | remove: "https://" | remove: "http://" }}</a></dd></div>{% endif %}
   </dl>
-  {% endif %}
+  {% endif %}{% endif %}
 
   <div class="post-body">
     {{ content }}

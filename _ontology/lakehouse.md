@@ -1,5 +1,6 @@
 ---
 title: Lakehouse
+kind: architecture
 subject: Storage and formats
 summary: A data lake with tables, transactions and SQL on top, so one copy of the data serves analytics and AI.
 related:

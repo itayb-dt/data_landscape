@@ -1,5 +1,6 @@
 ---
 title: Data lineage
+kind: concept
 subject: Governance and quality
 summary: A map of where data comes from and which tables, jobs and reports depend on it.
 related:

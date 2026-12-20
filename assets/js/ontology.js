@@ -26,7 +26,18 @@ nodes.forEach(n => (n.related || []).forEach(r => {
   const m = byId[r.id]; if (!m || m === n) return;
   if (!nb[m.id].some(x => x.m === n)) nb[m.id].push({ m: n, reason: '' });
 }));
+// "is a" links: a member points to its category node, e.g. Apache Iceberg is a Open table format
+nodes.forEach(n => {
+  const m = n.is_a && byId[n.is_a]; if (!m || m === n) return;
+  if (!nb[n.id].some(x => x.m === m)) nb[n.id].push({ m, reason: 'Is a ' + m.name.toLowerCase() });
+  if (!nb[m.id].some(x => x.m === n)) nb[m.id].push({ m: n, reason: n.name + ' is one' });
+  const key = n.id < m.id ? n.id + '|' + m.id : m.id + '|' + n.id;
+  if (!seen.has(key)) { seen.add(key); links.push({ s: n, t: m, p: Math.random() }); }
+});
 const deg = n => nb[n.id].length;
+const KINDS = [['concept', 'Concept'], ['architecture', 'Architecture'], ['format', 'Format'], ['technology', 'Technology']];
+const KLABEL = Object.fromEntries(KINDS);
+const offKind = new Set();
 P('cap').textContent = (nodes.length + (nodes.length === 1 ? ' TERM' : ' TERMS') + ' \u00B7 ' + links.length + (links.length === 1 ? ' LINK' : ' LINKS') + ' \u00B7 ONE CONNECTED MAP');
 P('sub').textContent = nodes.length + (nodes.length === 1 ? ' term and ' : ' terms and ') + links.length + (links.length === 1 ? ' link' : ' links');
 
@@ -61,6 +72,12 @@ let W, H, dpr = 1, yaw = .6, pitch = .25, zoom = 1, auto = true, drag = null, ho
 const hits = new Set();
 function resize() { dpr = window.devicePixelRatio || 1; W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; }
 addEventListener('resize', resize); resize();
+// a diamond for a format, a circle for everything else
+function shapePath(kind, x, y, r) {
+  ctx.beginPath();
+  if (kind === 'format') { const d = r * 1.25; ctx.moveTo(x, y - d); ctx.lineTo(x + d, y); ctx.lineTo(x, y + d); ctx.lineTo(x - d, y); ctx.closePath(); }
+  else ctx.arc(x, y, r, 0, 7);
+}
 // mix a #rrggbb colour towards white by t (0 to 1)
 function lighten(hex, t) {
   const n = parseInt(hex.slice(1), 16), m = v => Math.round(v + (255 - v) * t);
@@ -73,7 +90,7 @@ function proj(n) {
   const f = 520 / (520 + z + 300), s = f * zoom * Math.min(W, H) / 520;
   return { x: W / 2 + x * s, y: H / 2 + y * s, s, z };
 }
-const vis = n => !off.has(n.subject);
+const vis = n => !off.has(n.subject) && !offKind.has(n.kind);
 const nodeR = n => (6 + Math.min(10, deg(n) * 1.8)) * n.p.s * 1.1;
 let drawErrs = 0;
 function draw(t) { try { drawFrame(t); } catch (e) { if (drawErrs++ < 3) console.error('draw failed', e); } requestAnimationFrame(draw); }
@@ -99,10 +116,11 @@ function drawFrame(t) {
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, r * 2.6, 0, 7); ctx.fill();
     const sph = ctx.createRadialGradient(p.x - r * .35, p.y - r * .4, r * .1, p.x, p.y, r);
     sph.addColorStop(0, '#ffffff'); sph.addColorStop(.35, lighten(c, .55)); sph.addColorStop(1, lighten(c, .1));
-    ctx.fillStyle = sph; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, 7); ctx.fill();
+    ctx.fillStyle = sph; shapePath(n.kind, p.x, p.y, r); ctx.fill();
+    if (n.kind === 'architecture') { ctx.fillStyle = 'rgba(6,10,24,.9)'; ctx.beginPath(); ctx.arc(p.x, p.y, r * .5, 0, 7); ctx.fill(); }
     if (n === sel) { ctx.strokeStyle = '#ffc83c'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, 7); ctx.stroke(); }
     else if (n === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4, 0, 7); ctx.stroke(); }
-    if (n.kind === 'tool') { ctx.strokeStyle = 'rgba(232,234,246,.8)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 3, 0, 7); ctx.stroke(); }
+    if (n.kind === 'technology') { ctx.strokeStyle = 'rgba(232,234,246,.8)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 3, 0, 7); ctx.stroke(); }
     if (hits.has(n.id)) { ctx.strokeStyle = '#ffd166'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p.x, p.y, r + 9 * p.s + 4, 0, 7); ctx.stroke(); }
     ctx.globalAlpha = 1;
   });
@@ -166,10 +184,10 @@ function selectTopic(n) {
   sel = n;
   if (!n) { bodyTok++; showView(false); auto = true; focusNode = null; near = new Set(); setHash(''); return; }
   setHash(n.id); auto = false; near = new Set(nb[n.id].map(x => x.m.id)); showView(true);
-  P('pm').textContent = n.subject + (n.kind === 'tool' ? ' · Tool' : '');
+  P('pm').textContent = [n.subject, KLABEL[n.kind], n.category].filter(Boolean).join(' \u00B7 ');
   P('pt').textContent = n.name; P('pd').textContent = n.summary || '';
   const facts = P('facts'); facts.innerHTML = ''; facts.style.display = 'none';
-  if (n.kind === 'tool') {
+  if ((n.kind === 'technology' || n.kind === 'format') && (n.website || n.repo || n.license)) {
     const add = (k, v) => { const d = mk('div'), dt = mk('dt'), dd = mk('dd'); dt.textContent = k; if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); d.append(dt, dd); facts.appendChild(d); };
     if (n.website) add('Website', ext(n.website, host(n.website)));
     add('Open source', n.oss ? 'Yes' : 'No');
@@ -197,7 +215,7 @@ function selectTopic(n) {
   if ((n.articles || []).length) { const ul = mk('ul'); n.articles.forEach(a => { const li = mk('li'); li.appendChild(ext(a.url, a.title)); ul.appendChild(li); }); art.appendChild(section('Seen in articles', ul)); }
 }
 function select(n) { try { selectTopic(n); } catch (e) { console.error('select failed', n && n.id, e); showView(true); P('pt').textContent = n ? n.name : ''; P('pd').textContent = 'This topic could not be displayed (' + e.message + ').'; } }
-function pickTopic(n) { if (off.has(n.subject)) toggleSubject(n.subject); select(n); focusNode = n; }
+function pickTopic(n) { if (offKind.has(n.kind)) { offKind.delete(n.kind); document.querySelectorAll('.leg.off').forEach(e => { if (e.querySelector('.nm') && e.querySelector('.nm').textContent === KLABEL[n.kind]) e.classList.remove('off'); }); } if (off.has(n.subject)) toggleSubject(n.subject); select(n); focusNode = n; }
 P('homebtn').onclick = () => select(null);
 // links inside an explanation that point to another term open that term on the map
 P('panel').addEventListener('click', e => {
@@ -227,7 +245,23 @@ names.forEach(k => {
   d.onclick = () => { const open = list.style.display === 'none'; list.style.display = open ? 'block' : 'none'; d.querySelector('.chev').textContent = open ? '▾' : '▸'; };
   wrap.append(d, list); P('legbody').appendChild(wrap);
 });
-{ const d = mk('div'); d.style.cssText = 'margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.1);color:#aeb4d6'; d.innerHTML = '<span style="display:inline-block;width:11px;height:11px;border-radius:50%;border:1.5px solid #e8eaf6;margin-right:8px;vertical-align:-2px"></span>Ring = a tool or product'; P('legbody').appendChild(d); }
+{
+  const box = mk('div'); box.style.cssText = 'margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.1)';
+  const h = mk('h4'); h.textContent = 'Kinds'; box.appendChild(h);
+  const icon = k => k === 'format' ? '<span style="display:inline-block;width:8px;height:8px;background:#cfd6ff;transform:rotate(45deg);margin:0 2px"></span>'
+    : k === 'architecture' ? '<span class="dot" style="background:#cfd6ff;box-shadow:inset 0 0 0 2.5px #cfd6ff,inset 0 0 0 9px #0f1324"></span>'
+    : k === 'technology' ? '<span class="dot" style="background:#cfd6ff;box-shadow:0 0 0 2px #0f1324,0 0 0 3.2px #e8eaf6"></span>'
+    : '<span class="dot" style="background:#cfd6ff"></span>';
+  KINDS.forEach(([k, label]) => {
+    const n = nodes.filter(x => x.kind === k).length;
+    const d = mk('div', 'leg'); d.title = 'Hide or show on the map';
+    d.innerHTML = '<span class="chev"></span>' + icon(k) + '<span class="nm"></span><span style="margin-left:auto;opacity:.6;padding-left:14px"></span>';
+    d.querySelector('.nm').textContent = label; d.lastChild.textContent = n;
+    d.onclick = () => { offKind.has(k) ? offKind.delete(k) : offKind.add(k); d.classList.toggle('off', offKind.has(k)); if (sel && !vis(sel)) select(null); if (hover && !vis(hover)) hover = null; };
+    box.appendChild(d);
+  });
+  P('legbody').appendChild(box);
+}
 {
   const set = h => { P('legend').style.display = h ? 'none' : 'block'; P('legpill').style.display = h ? 'block' : 'none'; try { localStorage.setItem('ontoLegendHidden', h ? '1' : ''); } catch (e) {} };
   P('legx').onclick = () => set(true); P('legpill').onclick = () => set(false);
@@ -257,7 +291,7 @@ const q = P('q'), res = P('res'); let results = [], act = -1;
 function searchTopics(text) {
   const toks = text.toLowerCase().split(/\s+/).filter(Boolean); if (!toks.length) return [];
   return nodes.map(n => {
-    const nm = n.name.toLowerCase(), meta = n.subject.toLowerCase(), ds = (n.summary || '').toLowerCase(); let sc = 0;
+    const nm = n.name.toLowerCase(), meta = [n.subject, KLABEL[n.kind], n.category].filter(Boolean).join(' ').toLowerCase(), ds = (n.summary || '').toLowerCase(); let sc = 0;
     for (const t of toks) { if (nm.split(/[^a-z0-9]+/).some(w => w.startsWith(t))) sc += 0; else if (nm.includes(t) || n.id.includes(t)) sc += 1; else if (meta.includes(t)) sc += 2; else if (ds.includes(t)) sc += 3; else return null; }
     return { n, sc };
   }).filter(Boolean).sort((a, b) => a.sc - b.sc || a.n.name.localeCompare(b.n.name)).slice(0, 8).map(x => x.n);
@@ -270,7 +304,7 @@ function showResults() {
   results.forEach((n, i) => {
     const d = mk('div', 'rs' + (i === act ? ' on' : '')); d.setAttribute('role', 'option');
     d.innerHTML = '<span class="dot" style="background:' + SUBJ[n.subject] + '"></span><b></b><small></small>';
-    d.querySelector('b').textContent = n.name; d.querySelector('small').textContent = n.subject;
+    d.querySelector('b').textContent = n.name; d.querySelector('small').textContent = [KLABEL[n.kind], n.category].filter(Boolean).join(' \u00B7 ') || n.subject;
     d.onmousedown = e => { e.preventDefault(); chooseResult(n); }; res.appendChild(d);
   });
 }

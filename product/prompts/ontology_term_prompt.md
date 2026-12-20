@@ -1,5 +1,7 @@
 # Prompt: how to write an ontology term
 
+Use this for a **concept** (an idea or technique, such as OLAP or change data capture) or an **architecture** (a layout of a whole system, such as a lakehouse or RAG). For a technology or a format, use `ontology_tool_prompt.md`. The categories are explained in `product/decisions/DEC-003-ontology-categories.md`.
+
 Read `_writing_rules.md` first. It wins over this file.
 
 One term is one file in `_ontology/<slug>.md`. The slug is the term in lowercase with hyphens, and it is the id other terms link to.
@@ -7,7 +9,8 @@ One term is one file in `_ontology/<slug>.md`. The slug is the term in lowercase
 ## Front matter
 
 - `title`: the term as people say it.
-- `subject`: the group it belongs to on the index page. Reuse an existing subject when one fits.
+- `kind`: `concept` or `architecture`.
+- `subject`: one of the seven areas in `_data/ontology_subjects.yml` (Storage and formats, Query engines and databases, Data movement, Transformation and orchestration, Governance and quality, Analytics and BI, AI retrieval and search). Do not invent a new one without the author.
 - `summary`: one sentence, shown in the index. It must stand alone.
 - `related`: other terms, each with a `reason` that says how they connect (`{id: slug, reason: ...}`).
 - `articles`: site articles that use the term (`{title, url}`). Add one only when the article clearly covers it.

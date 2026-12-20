@@ -1,6 +1,6 @@
 # DEC-003: How Ontology topics are categorized
 
-- **Status:** Proposed
+- **Status:** Accepted (2026-12-20)
 - **Date:** 2026-12-19
 - **Related:** [REQ-003 Ontology](../requirements/REQ-003-ontology.md), [concept term prompt](../prompts/ontology_term_prompt.md), [tool topic prompt](../prompts/ontology_tool_prompt.md)
 

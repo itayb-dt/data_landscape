@@ -1,8 +1,8 @@
-# Prompt: how to write an ontology tool topic
+# Prompt: how to write an ontology technology or format topic
 
-Use this for a product, engine, library or service such as Apache DataFusion, DuckDB or Debezium. For a concept such as "lakehouse", use `ontology_term_prompt.md`. Read `_writing_rules.md` first. It wins over this file.
+Use this for a **technology** (software you install, run or buy, such as Apache DataFusion, DuckDB or Debezium) or a **format** (a specification that several tools implement, such as Parquet, Apache Iceberg or MCP). For a concept or an architecture, use `ontology_term_prompt.md`. The categories are explained in `product/decisions/DEC-003-ontology-categories.md`. Read `_writing_rules.md` first. It wins over this file.
 
-One tool is one file in `_ontology/<slug>.md`, with `kind: tool` in the front matter.
+One topic is one file in `_ontology/<slug>.md`. A topic is about the product or the spec, never the company: funding and acquisitions belong in Market Moves.
 
 ## Pick the variant
 
@@ -16,8 +16,10 @@ Decide which variant fits, from the tool's own site and repository, before you w
 ## Front matter
 
 - `title`: the name people use, for example `Apache DataFusion`.
-- `kind: tool`
-- `subject`: the group on the index page. Reuse an existing one when it fits.
+- `kind`: `technology` or `format`. If a project ships both a spec and libraries (Iceberg, Arrow), it is a `format`: the spec is what matters.
+- `category`: the specific type, from the list in DEC-003, for example `Query engine`, `Data warehouse`, `Streaming platform`, `Table format`, `File format`, `Protocol`. Add a new one only when none fits.
+- `is_a`: the slug of the category's own topic when one exists, for example `query-engine`, `open-table-format`, `data-catalog`, `vector-database`, `data-warehouse`. The map draws it as a link.
+- `subject`: one of the seven areas in `_data/ontology_subjects.yml`. Do not invent a new one without the author.
 - `summary`: one sentence that says what it is and what it is for. It stands alone in the index.
 - `website`: the official site.
 - `oss`: `true` or `false`. `true` only for the OSI-approved case (variant 1).

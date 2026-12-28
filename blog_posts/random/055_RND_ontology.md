@@ -1,6 +1,8 @@
 ---
 title: "What an ontology is, and why everyone is shipping one"
 published: 2026-12-21
+image: /assets/images/ontology/nvidia-tables-and-concepts.jpg
+summary: "Databricks and NVIDIA both shipped an ontology in the same week. What an ontology is, how it differs from a semantic layer, a metric store and a topology, and how to run one in production."
 ---
 # What an Ontology Is, and Why Everyone Is Shipping One
 

@@ -22,6 +22,8 @@ Example: [001 — About This Blog](../blog_posts/general/001_about_this_blog.md)
 
 Opinions and observations that don't fit a funding round, an acquisition or a product review. Listed under Random Thoughts on the site.
 
+Every Random Thought needs at least one image in the article, and two front matter fields for the list page: `image:` (the path of one of the article's images, shown as a thumbnail) and `summary:` (one or two sentences shown under the title).
+
 Example: [014 — The Unstoppable Rise of PostgreSQL](../blog_posts/random/014_RND_unstoppable_rise_of_postgresql.md)
 
 ---

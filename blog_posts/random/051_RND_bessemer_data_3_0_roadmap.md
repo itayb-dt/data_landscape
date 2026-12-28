@@ -1,6 +1,8 @@
 ---
 title: "Bessemer's Data 3.0 roadmap, and what it says about where investors are looking"
 published: 2026-12-14
+image: /assets/images/bessemer/data-architecture-evolution.png
+summary: "Bessemer's Data 3.0 roadmap names the layers and startups the firm is watching. What it says, and how its bets look today."
 ---
 # Bessemer's Data 3.0 Roadmap, and What It Says About Where Investors Are Looking
 

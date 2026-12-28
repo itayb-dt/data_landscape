@@ -9,6 +9,15 @@ permalink: /random/
   <p class="sub">Opinions and observations that don't fit a funding round, an acquisition or a product review.</p>
 </section>
 {% assign posts = site.pages | where: "category", "Random Thoughts" | sort: "path" | reverse | sort: "published" | reverse %}
-<section class="group">
-  {% for p in posts %}<a href="{{ p.url | relative_url }}">{{ p.title }}{% if p.published %}<span class="d">{{ p.published | date: "%b %d, %Y" }}</span>{% endif %}</a>{% endfor %}
+<section class="thoughts">
+  {% for p in posts %}
+  <a class="thought" href="{{ p.url | relative_url }}">
+    {% if p.image %}<img class="thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="thumb"></span>{% endif %}
+    <span class="tx">
+      <span class="tt">{{ p.title }}</span>
+      {% if p.summary %}<span class="ts">{{ p.summary }}</span>{% endif %}
+      {% if p.published %}<span class="td">{{ p.published | date: "%b %d, %Y" }}</span>{% endif %}
+    </span>
+  </a>
+  {% endfor %}
 </section>

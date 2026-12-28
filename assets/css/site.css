@@ -327,3 +327,15 @@ a.row.go:hover .chev{color:var(--accent);transform:translateX(4px)}
 #about-tabs .tab:hover{color:var(--text)}
 #about-tabs .tab.on{background:none;box-shadow:none;color:var(--text);border-bottom-color:var(--accent)}
 #about-site > :first-child,#about-me > :first-child{margin-top:0}
+
+/* Random Thoughts list: image, title, short summary, no cards */
+.thoughts{margin:26px 0 60px;max-width:900px;border-top:1px solid var(--line)}
+.thought{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line);color:var(--text)}
+.thought:hover{text-decoration:none}
+.thought .thumb{display:block;width:180px;height:112px;object-fit:cover;object-position:center top;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.thought .tx{display:flex;flex-direction:column;gap:6px;min-width:0}
+.thought .tt{font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.25;color:var(--accent)}
+.thought:hover .tt{text-decoration:underline;text-underline-offset:3px}
+.thought .ts{font-size:15px;line-height:1.55;color:#3F3F3F}
+.thought .td{font-size:13px;color:var(--muted)}
+@media (max-width:640px){.thought{grid-template-columns:110px 1fr;gap:14px}.thought .thumb{width:110px;height:72px}.thought .tt{font-size:18px}}

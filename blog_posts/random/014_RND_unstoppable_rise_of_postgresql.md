@@ -2,6 +2,8 @@
 title: "The unstoppable rise of PostgreSQL"
 show_title: true
 published: 2026-10-28
+image: /assets/images/mariadb-stock.png
+summary: "PostgreSQL went from an academic database to the default choice for new applications. Why it won, and where its limits are."
 ---
 If you're building an application today, the question isn't if you should use a relational database, but which one. For a growing majority of developers, the answer is unequivocally PostgreSQL. Once considered a niche, academic database, PostgreSQL (or "PG") has surged to become the leading open-source relational database, leaving its rivals in the dust.
 

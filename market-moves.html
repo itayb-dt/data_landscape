@@ -88,10 +88,10 @@ wide: true
     {% elsif m.type == "merge" %}
     <div class="card merge">
       <div class="card-top">
-        <div class="co">{% assign lg = site.data.logos[m.company_a] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company_a }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color_a }}">{{ m.abbr_a }}</div>{% endif %}<div><div class="r">Merging</div><div class="n">{{ m.company_a }}</div></div></div>
-        <div class="arrow">+</div>
-        <div class="co">{% assign lg = site.data.logos[m.company_b] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company_b }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color_b }}">{{ m.abbr_b }}</div>{% endif %}<div><div class="r">Merging</div><div class="n">{{ m.company_b }}</div></div></div>
-        <dl class="hfacts">{% for f in m.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}</dl>
+        <div class="co">{% assign lg = site.data.logos[m.company_a] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company_a }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color_a }}">{{ m.abbr_a }}</div>{% endif %}<div class="n">{{ m.company_a }}</div></div>
+        <span class="verb">merges with</span>
+        <div class="co">{% assign lg = site.data.logos[m.company_b] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company_b }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color_b }}">{{ m.abbr_b }}</div>{% endif %}<div class="n">{{ m.company_b }}</div></div>
+        <i class="pill merge kind">Merger</i>
       </div>
       <div class="card-main">
         <div class="hl"><h2>{{ m.headline }}</h2><a class="more" href="{{ m.post | relative_url }}">Read full analysis →</a></div>
@@ -103,8 +103,9 @@ wide: true
     {% elsif m.type == "shut" %}
     <div class="card shut">
       <div class="card-top">
-        <div class="co"><div class="logo" style="background:{{ m.color }}">{{ m.abbr }}</div><div><div class="r">Shut down</div><div class="n">{{ m.company }}</div></div></div>
-        <dl class="hfacts">{% for n in m.nums %}<div><dt>{{ n.label }}</dt><dd>{{ n.value }}</dd></div>{% endfor %}<div><dt>Status</dt><dd>{{ m.stage }}</dd></div></dl>
+        <div class="co"><div class="logo" style="background:{{ m.color }}">{{ m.abbr }}</div><div class="n">{{ m.company }}</div></div>
+        <i class="pill shut kind">Shutdown</i>
+        <dl class="hfacts nums">{% for n in m.nums %}<div><dt>{{ n.label }}</dt><dd>{{ n.value }}</dd></div>{% endfor %}</dl>
       </div>
       <div class="card-main">
         <div class="hl"><h2>{{ m.headline }}</h2><a class="more" href="{{ m.post | relative_url }}">Read full analysis →</a></div>

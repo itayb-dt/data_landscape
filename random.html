@@ -14,9 +14,8 @@ permalink: /random/
   <a class="thought" href="{{ p.url | relative_url }}">
     {% if p.image %}<img class="thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="thumb"></span>{% endif %}
     <span class="tx">
-      <span class="tt">{{ p.title }}</span>
+      <span class="th"><span class="tt">{{ p.title }}</span>{% if p.published %}<span class="td">{{ p.published | date: "%b %d, %Y" }}</span>{% endif %}</span>
       {% if p.summary %}<span class="ts">{{ p.summary }}</span>{% endif %}
-      {% if p.published %}<span class="td">{{ p.published | date: "%b %d, %Y" }}</span>{% endif %}
     </span>
   </a>
   {% endfor %}

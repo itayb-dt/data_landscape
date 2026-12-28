@@ -2,7 +2,7 @@
 title: "About"
 show_title: true
 ---
-<p class="disclaimer" style="color:#ff5a5a;font-weight:700;border-left:3px solid #ff5a5a;background:rgba(255,90,90,.1);padding:10px 14px;border-radius:0 8px 8px 0"><strong style="color:#ff5a5a">These are my personal opinions. They do not represent Dynatrace in any way.</strong></p>
+<p class="disclaimer"><strong>These are my personal opinions. They do not represent Dynatrace in any way.</strong></p>
 
 <div class="tabs" id="about-tabs">
   <span class="tab on" data-t="site">About this site</span>

@@ -71,10 +71,12 @@ wide: true
     {% if m.type == "acq" %}
     <div class="card">
       <div class="card-top">
-        <div class="co">{% assign lg = site.data.logos[m.acquirer] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.acquirer }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.acquirer_color }}">{{ m.acquirer_abbr }}</div>{% endif %}<div><div class="r">Acquirer</div><div class="n">{{ m.acquirer }}</div></div></div>
-        <div class="arrow">→</div>
-        <div class="co">{% assign lg = site.data.logos[m.target] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.target }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.target_color }}">{{ m.target_abbr }}</div>{% endif %}<div><div class="r">Startup</div><div class="n">{{ m.target }}</div></div></div>
-        <dl class="hfacts">{% for f in m.facts %}{% unless f.label == "Open source" %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endunless %}{% endfor %}</dl>
+        <div class="co">{% assign lg = site.data.logos[m.acquirer] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.acquirer }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.acquirer_color }}">{{ m.acquirer_abbr }}</div>{% endif %}<div class="n">{{ m.acquirer }}</div></div>
+        <span class="verb">acquires</span>
+        <div class="co">{% assign lg = site.data.logos[m.target] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.target }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.target_color }}">{{ m.target_abbr }}</div>{% endif %}<div class="n">{{ m.target }}</div></div>
+        <i class="pill acq kind">Acquisition</i>
+        {% assign val = m.facts | where: "label", "Value" | first %}
+        <dl class="hfacts cols"><div class="wide"><dt>Amount</dt><dd>{% if val %}{{ val.value }}{% else %}Undisclosed{% endif %}</dd></div></dl>
       </div>
       <div class="card-main">
         <div class="hl"><h2>{{ m.headline }}</h2><a class="more" href="{{ m.post | relative_url }}">Read full analysis →</a></div>

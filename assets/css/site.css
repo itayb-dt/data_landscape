@@ -248,11 +248,14 @@ a.row.go:hover .chev{color:var(--accent);transform:translateX(4px)}
 .card-main .signal{padding:8px 12px;font-size:13px}
 .card-main .signal b{display:inline;margin-right:8px}
 @media (max-width:820px){.why3{grid-template-columns:1fr}.hfacts{margin-left:0;justify-content:flex-start}}
-/* Funding cards: company names, a type tag, then fixed-width fact columns so they line up on every card */
+/* Funding and acquisition cards: company names, a type tag, then fixed-width fact columns so they line up on every card */
 .card .co .n{font-size:16px}
+.card-top .verb{font-size:13px;color:var(--muted);letter-spacing:.3px}
 .card-top .kind{margin-left:auto;flex:none;width:104px;padding:4px 0;font-size:12.5px;font-weight:600}
 .card-top .pill.fund.kind{background:color-mix(in srgb,var(--fund) 10%,var(--panel))}
+.card-top .pill.acq.kind{background:color-mix(in srgb,var(--acq) 10%,var(--panel))}
 .card-top .hfacts.cols{margin-left:28px;display:grid;grid-template-columns:110px 200px;gap:20px;flex:none}
+.card-top .hfacts.cols .wide{grid-column:1/-1}
 .card-top .hfacts.cols dd{font-size:14px}
 @media (max-width:820px){.card-top{flex-wrap:wrap}.card-top .kind{margin-left:0}.card-top .hfacts.cols{margin-left:0;grid-template-columns:auto auto}}
 

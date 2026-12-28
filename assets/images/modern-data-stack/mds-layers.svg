@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect width="1200" height="420" fill="#FBF8F3"/>
+<text x="40" y="58" font-family="Georgia, serif" font-size="30" font-weight="600" fill="#1A1A1A">The modern data stack</text>
+<text x="40" y="86" font-size="16" fill="#5F5F5F">Five layers, each a separate cloud tool, connected by SQL and APIs</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2D5446"/></marker><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C9785D"/></marker></defs>
+<rect x="40.0" y="140" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="1.5"/>
+<text x="138.0" y="176" text-anchor="middle" font-size="13" fill="#C9785D" font-weight="600" letter-spacing="1.2">1</text>
+<text x="138.0" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#1A1A1A">Sources</text>
+<text x="138.0" y="240" text-anchor="middle" font-size="14" fill="#5F5F5F">Salesforce, Stripe,</text>
+<text x="138.0" y="260" text-anchor="middle" font-size="14" fill="#5F5F5F">Postgres, events</text>
+<line x1="242.0" y1="215.0" x2="265.0" y2="215.0" stroke="#2D5446" stroke-width="2" marker-end="url(#a)"/>
+<rect x="271.0" y="140" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="1.5"/>
+<text x="369.0" y="176" text-anchor="middle" font-size="13" fill="#C9785D" font-weight="600" letter-spacing="1.2">2</text>
+<text x="369.0" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#1A1A1A">Ingestion</text>
+<text x="369.0" y="240" text-anchor="middle" font-size="14" fill="#5F5F5F">Fivetran, Airbyte,</text>
+<text x="369.0" y="260" text-anchor="middle" font-size="14" fill="#5F5F5F">Stitch</text>
+<line x1="473.0" y1="215.0" x2="496.0" y2="215.0" stroke="#2D5446" stroke-width="2" marker-end="url(#a)"/>
+<rect x="502.0" y="140" width="196" height="150" rx="14" fill="#2D5446" stroke="#2D5446" stroke-width="1.5"/>
+<text x="600.0" y="176" text-anchor="middle" font-size="13" fill="#DCE7E1" font-weight="600" letter-spacing="1.2">3</text>
+<text x="600.0" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#FFFFFF">Warehouse</text>
+<text x="600.0" y="240" text-anchor="middle" font-size="14" fill="#DCE7E1">Snowflake, BigQuery,</text>
+<text x="600.0" y="260" text-anchor="middle" font-size="14" fill="#DCE7E1">Redshift, Databricks</text>
+<line x1="704.0" y1="215.0" x2="727.0" y2="215.0" stroke="#2D5446" stroke-width="2" marker-end="url(#a)"/>
+<rect x="733.0" y="140" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="1.5"/>
+<text x="831.0" y="176" text-anchor="middle" font-size="13" fill="#C9785D" font-weight="600" letter-spacing="1.2">4</text>
+<text x="831.0" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#1A1A1A">Transformation</text>
+<text x="831.0" y="240" text-anchor="middle" font-size="14" fill="#5F5F5F">dbt</text>
+<line x1="935.0" y1="215.0" x2="958.0" y2="215.0" stroke="#2D5446" stroke-width="2" marker-end="url(#a)"/>
+<rect x="964.0" y="140" width="196" height="150" rx="14" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="1.5"/>
+<text x="1062.0" y="176" text-anchor="middle" font-size="13" fill="#C9785D" font-weight="600" letter-spacing="1.2">5</text>
+<text x="1062.0" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#1A1A1A">BI</text>
+<text x="1062.0" y="240" text-anchor="middle" font-size="14" fill="#5F5F5F">Looker, Tableau,</text>
+<text x="1062.0" y="260" text-anchor="middle" font-size="14" fill="#5F5F5F">Metabase, Power BI</text>
+<path d="M1062.0 296 V350 H138.0 V300" fill="none" stroke="#C9785D" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<text x="600.0" y="342" text-anchor="middle" font-size="15" fill="#C9785D" font-weight="600">Reverse ETL: Census, Hightouch sync results back to the business tools</text>
+</svg>

@@ -1,6 +1,8 @@
 ---
 title: 'What does "the modern data stack" actually mean?'
 published: 2026-10-28
+image: /assets/images/modern-data-stack/mds-layers.svg
+summary: "Ask five data engineers what the modern data stack is and you get five answers. Where the term came from, its five layers, and where it stands today."
 ---
 # What Does "The Modern Data Stack" Actually Mean?
 
@@ -29,6 +31,11 @@ The term "Modern Data Stack" crystallized around 2019–2021 as a shorthand for 
 The MDS is not a single product. It is an architectural pattern — a set of composable, cloud-native tools that each do one job well and connect to each other via standard interfaces (mostly SQL and APIs).
 
 The canonical MDS has five layers:
+
+<figure class="shot">
+  <img src="{{ '/assets/images/modern-data-stack/mds-layers.svg' | relative_url }}" alt="The five layers of the modern data stack: sources, ingestion, warehouse, transformation and BI, with reverse ETL sending results back to the business tools" loading="lazy">
+  <figcaption>The five layers of the modern data stack, with example tools, and reverse ETL closing the loop.</figcaption>
+</figure>
 
 ### 1. Sources
 Where data originates: SaaS applications (Salesforce, HubSpot, Stripe, Shopify), product databases (PostgreSQL, MySQL), event streams (Segment, Amplitude), and marketing platforms (Google Ads, Facebook Ads).

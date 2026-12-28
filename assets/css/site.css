@@ -291,7 +291,7 @@ body.view-compact .timeline{display:none}
 .ridge.r4{fill:#2D5446;height:26vh;animation-duration:45s;animation-direction:alternate-reverse}
 @keyframes sway{from{transform:translateX(-1.6%)}to{transform:translateX(1.6%)}}
 .landing-page header{background:rgba(251,248,243,.8)}
-.land-hero{padding:76px 0 26px;max-width:720px;min-height:calc(100vh - 190px)}
+.land-hero{padding:72px 0 8px;max-width:720px}
 .land-hero h1{font-size:52px;font-weight:600;line-height:1.08;margin:0 0 18px}
 .land-lead{font-size:18px;line-height:1.6;color:#2A2A2A;margin:0 0 24px}
 .land-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}

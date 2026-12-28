@@ -4,7 +4,7 @@ published: 2026-05-02
 ---
 # definity Raises $12M to Use AI Agents to Optimize and Protect Spark Data Pipelines
 
-<p class="disclaimer" style="color:#ff5a5a;font-weight:700;border-left:3px solid #ff5a5a;background:rgba(255,90,90,.1);padding:10px 14px;border-radius:0 8px 8px 0"><strong style="color:#ff5a5a">Disclosure: Dynatrace, where I work, took part in this funding round. I am not involved in the investment in any way. Everything here is my personal opinion and does not represent Dynatrace.</strong></p>
+<p class="disclaimer"><strong>Disclosure: Dynatrace, where I work, took part in this funding round. I am not involved in the investment in any way. Everything here is my personal opinion and does not represent Dynatrace.</strong></p>
 
 <figure class="shot">
   <img src="{{ '/assets/images/definity/hero.png' | relative_url }}" alt="definity homepage: Agentic Data Engineering for Lakehouse and Spark" loading="lazy">

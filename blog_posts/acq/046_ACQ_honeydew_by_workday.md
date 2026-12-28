@@ -2,7 +2,7 @@
 title: "Workday to acquire Honeydew, a semantic layer for AI and BI"
 published: 2026-11-18
 ---
-<p class="disclaimer" style="color:#ff5a5a;font-weight:700;border-left:3px solid #ff5a5a;background:rgba(255,90,90,.1);padding:10px 14px;border-radius:0 8px 8px 0"><strong style="color:#ff5a5a">Disclosure: I am an investor in Honeydew. Everything here is my personal opinion and does not represent Dynatrace.</strong></p>
+<p class="disclaimer"><strong>Disclosure: I am an investor in Honeydew. Everything here is my personal opinion and does not represent Dynatrace.</strong></p>
 
 Workday [announced on November 18, 2026](https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence) that it intends to acquire Honeydew, a startup that gives AI agents and BI tools the same business definitions. The price was not disclosed. The one thing that matters: Workday wants its AI agents to compute a number the same way every time, and not to improvise it.
 

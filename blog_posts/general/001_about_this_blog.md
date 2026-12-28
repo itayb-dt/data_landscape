@@ -23,6 +23,14 @@ The second subject is Random Thoughts, my own views on the data market as a whol
 
 I usually write about an announcement a few days after it happens, enough time to read the primary sources and separate signal from noise. When something develops later, I add a dated entry under Updates at the bottom of the article instead of rewriting it. In a world of instant hot takes, I'd rather be accurate than first.
 
+## Avoid AI Slop
+
+Yes, I use AI, and I want to be clear about how much. I decide what to write about and what goes into each article: the facts that matter, the angle and, of course, the My Take. AI writes most of the text, and I review and edit every article before it goes live. English is not my first language, so this works better for the reader than my own drafts would.
+
+The rules are the same as for any writer. Facts come from the company's announcement or a trusted outlet, with links. Numbers nobody has confirmed stay out. The opinions are mine.
+
+The hardest part is length. I try to keep each article short, but not so short that it stops being useful. It is always a balance, and I don't always get it right.
+
 </div>
 
 <div id="about-me" markdown="1">
@@ -33,7 +41,9 @@ I'm Itay Braun and I live in Israel. I started my career as a solution architect
 - **Metis:** co-founder and CTO. It built AI-powered database observability, and [Dynatrace acquired it in 2025](https://devops.com/dynatrace-acquires-metis-revolutionizing-database-observability-with-ai/).
 - **Today:** principal product manager at Dynatrace, building our database observability app.
 
-I've been on both sides of an acquisition, and I believe you learn the most from your mistakes. Find me on [LinkedIn](https://www.linkedin.com/in/itay-braun/) and [X](https://x.com/itaybraun).
+I've been on both sides of an acquisition, and I believe you learn the most from your mistakes.
+
+Find me on [LinkedIn](https://www.linkedin.com/in/itay-braun/) and [X](https://x.com/itaybraun).
 
 </div>
 

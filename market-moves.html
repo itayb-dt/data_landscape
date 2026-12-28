@@ -114,8 +114,9 @@ wide: true
     {% else %}
     <div class="card fund">
       <div class="card-top">
-        <div class="co">{% assign lg = site.data.logos[m.company] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color }}">{{ m.abbr }}</div>{% endif %}<div><div class="r">Raised</div><div class="n">{{ m.company }}</div></div></div>
-        <dl class="hfacts"><div><dt>Amount</dt><dd>{{ m.amount }}</dd></div><div><dt>Round</dt><dd>{{ m.stage }}</dd></div><div><dt>Lead</dt><dd>{{ m.lead }}</dd></div></dl>
+        <div class="co">{% assign lg = site.data.logos[m.company] %}{% if lg %}<img class="logo" src="{{ '/assets/logos/' | append: lg | relative_url }}" alt="{{ m.company }} logo" width="44" height="44" loading="lazy">{% else %}<div class="logo" style="background:{{ m.color }}">{{ m.abbr }}</div>{% endif %}<div class="n">{{ m.company }}</div></div>
+        <i class="pill fund kind">Funding</i>
+        <dl class="hfacts cols"><div><dt>Amount</dt><dd>{{ m.amount }}</dd></div><div><dt>Round</dt><dd>{{ m.stage }}</dd></div></dl>
       </div>
       <div class="card-main">
         <div class="hl"><h2>{{ m.headline }}</h2><a class="more" href="{{ m.post | relative_url }}">Read full analysis →</a></div>

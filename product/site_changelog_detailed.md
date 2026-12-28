@@ -4,7 +4,19 @@ For the author only. This folder is not published. Every change to the site, new
 
 To update: add the new commits at the top under their date. `git log --format="%ad|%h|%s" --date=short` lists them.
 
-## 2026-12-28 (this commit)
+## 2026-12-29
+
+- `25586e9` Simplify merger and shutdown cards: type tags, no role labels, no Status or merger facts
+- `f87a6db` Simplify acquisition cards to 'X acquires Y' with an Acquisition tag and only the Amount
+- `bc4316f` Simplify funding cards: add a Funding tag, align Amount and Round columns, drop Lead and the Raised label
+- `5b7b216` Align the Market Moves search box with the subtitle and give it a green outline and search icon
+- `65ffe6c` Color article titles and headings by article type, and drop inline disclaimer colors in the Honeydew and definity articles
+- `93e0206` Make Random Thoughts rows shorter: smaller thumbnail, date on the title line, two-line summary, one-line subtitle
+- `fb16ea1` Show Random Thoughts as a list with a thumbnail, a green serif title and a short summary, and require image and summary on each post
+- `57758e4` Add a five-layer diagram to the modern data stack post
+- `64d5987` Add a public changelog page linked in the footer and a detailed changelog for the author
+
+## 2026-12-28
 
 - Home page: remove the personal-opinions line under the buttons, and remove the full-screen hero so the cards follow the text.
 - Market Moves compact view: make each row with an article one link, with a › at the end and a hover state, instead of an Analysis button.

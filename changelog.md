@@ -14,6 +14,10 @@ Data/Landscape is a side project that keeps growing. This page lists the main ch
 ## December 2026
 
 - **A new light design.** Warm off-white background, black serif headings and one deep green accent, inspired by modern editorial sites.
+- **Simpler Market Moves cards.** Each card names the move in plain words, such as "Workday acquires Honeydew", with a colored tag for its type and the key numbers in aligned columns.
+- **A clearer search box** on Market Moves, with an outline and a search icon.
+- **Random Thoughts as a list.** Each thought shows an image from the post, its title and a short summary.
+- **Colored articles.** Article titles and headings take the color of their type, for example orange for acquisitions.
 - **Clickable Market Moves rows.** In the compact view, a whole row now opens its analysis.
 - **The Ontology.** An interactive 3D map of the terms and tools I use most. Each topic has a short explanation, its kind (concept, architecture, format or technology), related topics, alternatives and the articles that mention it.
 - **A main page.** A home page with an animated landscape, the latest moves and a way into each section. Market Moves moved to its own page.

@@ -1011,3 +1011,24 @@
     - {name: Coatue}
   signal: The valuation is about 30 times the $8B revenue run-rate, up 24% from August. The release also launches Unity Ontology.
   post: /blog_posts/fund/053_FUND_databricks_4b_round.html
+
+- type: fund
+  date: 2026-04-17
+  # Announced Apr 17 on TextQL's blog and in Fortune. TextQL calls it a strategic round and names no series. No valuation.
+  when: "Apr 17"
+  company: TextQL
+  abbr: TQ
+  color: "#1f5c45"
+  headline: TextQL raises $17M to build an AI analyst on top of a company ontology
+  stage: Strategic round
+  amount: "$17M"
+  lead: Blackstone Innovations Investments
+  area: AI analyst over enterprise data
+  investors:
+    - {name: Blackstone Innovations Investments, lead: true}
+    - {name: HOF}
+    - {name: Neo}
+    - {name: DCM}
+    - {name: Dropbox Ventures}
+  signal: Text-to-SQL alone gives wrong numbers on real warehouses. TextQL sells the layer that records what the data means, and runs it inside the customer's network.
+  post: /blog_posts/fund/056_FUND_textql_17m_strategic_round.html

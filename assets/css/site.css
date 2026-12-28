@@ -25,7 +25,8 @@ nav a.on{color:var(--text);border-bottom:2px solid var(--accent);padding-bottom:
 .site-foot a:hover,.site-foot a.on{color:var(--text)}
 
 .hero{padding:40px 0 0}
-.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero-row{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.hero-row .sub{flex:1 1 480px}
 .hero-row .search{flex:0 1 340px;margin:0}
 .hero-row .results{left:auto;right:0}
 .eyebrow{color:var(--clay);font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase}
@@ -259,8 +260,9 @@ a.row.go:hover .chev{color:var(--accent);transform:translateX(4px)}
 
 /* search */
 .search{position:relative;max-width:360px;margin:18px 0 6px}
-.search input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);font:inherit;font-size:14px;padding:7px 12px}
-.search input:focus{outline:none;border-color:var(--accent)}
+.search input{width:100%;height:42px;background:var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232D5446' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E") no-repeat 13px center;border:1.5px solid var(--accent);border-radius:10px;color:var(--text);font:inherit;font-size:14px;padding:0 14px 0 38px}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 .results{position:absolute;left:0;right:0;top:calc(100% + 6px);min-width:420px;max-height:70vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(26,26,26,.12);padding:6px}
 .results[hidden]{display:none}
 .results a{display:block;padding:9px 12px;border-radius:8px;color:var(--text)}

@@ -42,6 +42,14 @@ The Series A was the spin-out of ClickHouse, Inc. from Yandex. The Series D was 
 
 ---
 
+## About ClickHouse
+
+ClickHouse is a column-oriented, open source database built for fast analytical queries over very large tables, and it also sells the managed ClickHouse Cloud. It suits live dashboards inside applications, observability data and AI workloads that query data many times a minute. The full background is in our [Series D article]({{ '/blog_posts/fund/039_FUND_clickhouse_400m_series_d.html' | relative_url }}).
+
+What changed since the Series D is the size of the product line. ClickHouse bought Langfuse, for LLM observability, together with that round. In November 2026 its Managed Postgres became generally available, and on the same day it [acquired Xata]({{ '/blog_posts/acq/037_ACQ_xata_by_clickhouse.html' | relative_url }}), a Postgres platform known for instant database branching. It now pitches itself as one stack for analytics, transactions, observability and security, no longer only as a fast analytical database.
+
+---
+
 ## My Take
 
 ClickHouse is doing very well, and it is a great example of how to build a company around open source. The [database itself](https://github.com/ClickHouse/ClickHouse) is open source under Apache 2.0 and very popular, with more than 50,000 stars on GitHub. The money comes from ClickHouse Cloud, the commercial service, which has closed-source parts of its own.

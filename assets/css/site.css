@@ -139,6 +139,8 @@ img.logo{object-fit:cover;background:#fff}
 .post-body h3{font-size:18px;margin:28px 0 8px;color:var(--cat);letter-spacing:.2px}
 .post-body p{margin:0 0 16px}
 .post-body strong{color:var(--text)}
+/* Key numbers in an article (amount, valuation) take the color of the article type */
+.post-body .num{color:var(--cat);font-weight:600}
 .post-body a{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 .post-body a:hover{text-decoration:none;border-bottom-color:var(--accent)}
 .post-body ul,.post-body ol{padding-left:22px}

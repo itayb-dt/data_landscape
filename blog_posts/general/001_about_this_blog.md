@@ -15,9 +15,15 @@ Data/Landscape follows the main moves in the data and AI market: who buys whom, 
 
 ## What You'll Find Here
 
-Funding rounds and acquisitions come first. Each article starts with the facts from the announcement, with links to the original sources, and leaves out numbers nobody has confirmed. Vendor claims are labeled as claims. Then I try to understand why it happened: what problem the company solves, what the buyer or the investors are betting on, and what it says about where the market is going.
+[Market Moves]({{ '/market-moves/' | relative_url }}) comes first. Each article starts with the facts from the announcement, with links to the original sources, and leaves out numbers nobody has confirmed. Vendor claims are labeled as claims. What comes after the facts depends on the move:
 
-The second subject is Random Thoughts, my own views on the data market as a whole, bigger than any single event.
+- **Acquisitions:** who bought whom, and mainly why. What the acquired company does, and where it fits with the buyer's products.
+- **Large funding rounds:** what the money says about the company and the category it competes in.
+- **Early funding rounds:** here the amount matters less. The article is about the thesis: the new idea, the problem behind it, and why now.
+
+[Random Thoughts]({{ '/random/' | relative_url }}) are my own views on the data market as a whole, bigger than any single event.
+
+I'm also experimenting with an [Ontology]({{ '/ontology/' | relative_url }}) of the more technical terms: concepts, architectures, formats and technologies, and how they relate to each other. The site is mostly written at the business level, but my role also requires me to dive into the technical details, and this is where they go.
 
 ## On Timing and Perspective
 

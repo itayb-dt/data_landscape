@@ -29,6 +29,8 @@ layout: default
     {% assign catf = ev.facts | where: "label", "Category" | first %}
     {% capture announced %}{% if ann %}{{ ann.value }}{% else %}{{ ev.when }} {{ ev.date | date: "%Y" }}{% endif %}{% endcapture %}
     <p class="post-date">{% if page.published %}{{ page.published | date: "%b %d, %Y" }}{% else %}{{ announced }}{% endif %}</p>
+    {% comment %}Funding articles carry their own "The Round" section, so the facts block is not repeated for them.{% endcomment %}
+    {% unless ev.type == "fund" %}
     <ul class="post-facts">
       {% if ev.type == "acq" %}
         <li><b>Amount:</b> {{ ev.value }}</li>
@@ -49,6 +51,7 @@ layout: default
       </li>
       {% endif %}
     </ul>
+    {% endunless %}
   {% elsif page.published %}
     <p class="post-date">{{ page.published | date: "%b %d, %Y" }}</p>
   {% endif %}

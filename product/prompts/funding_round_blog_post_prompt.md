@@ -31,7 +31,7 @@ The title says what the startup does. It is not about who backed it or how much 
 
 ## Required Structure
 
-New structure since December 2026. The samples are [Databricks](../../blog_posts/fund/053_FUND_databricks_4b_round.md) and [ClickHouse Series E](../../blog_posts/fund/050_FUND_clickhouse_500m_series_e.md). Older funding articles still use the previous structure (Technical Overview first) until they are migrated. The page layout no longer shows a facts block above funding articles, so the article must carry its own.
+New structure since December 2026. The samples are [Databricks](../../blog_posts/fund/053_FUND_databricks_4b_round.md), [ClickHouse Series E](../../blog_posts/fund/050_FUND_clickhouse_500m_series_e.md) and [Eon](../../blog_posts/fund/049_FUND_eon_250m_round.md), which shows the About section. Older funding articles still use the previous structure (Technical Overview first) until they are migrated. The page layout no longer shows a facts block above funding articles, so the article must carry its own.
 
 Every block of text sits under a heading. No paragraph or image comes before "The Round".
 
@@ -71,16 +71,26 @@ A subsection under The Round, after What was announced. Always include it. Use a
 - One or two sentences under the table are fine when they add something (a spin-out, an acquisition announced with the round).
 - This section is an exception to rule 3 of the writing rules: if there is no reliable information about earlier rounds, keep the heading and say so plainly, for example "TextQL's earlier rounds were not announced by the company or reported by a trusted outlet." Do not fill the table from aggregators.
 
-### 2. New Product: {{name}} (one section per launch, optional)
+### 2. About {{company}} (background)
 
-When the company launches a product or feature together with the round, give it its own `## New Product: <name>` section after The Round: what it is, the problem it solves, how it works, and its architecture image if the company published one. If nothing was launched, leave the section out.
+For readers who do not know the company. It opens with one or two sentences on what the company is, then these subsections:
 
-### 3. Stage-specific sections (under review)
+- `### The problem`: the pain point, with concrete examples.
+- `### How they solve it`: the products in practical terms, with customer results where the company published them.
+- `### Competitive landscape`: the main competitors and where the company is stronger or weaker. Leave it out if there are no sourced facts.
+
+The background does not change much between rounds, so it is written once per company. When we already have an article about the same company, keep this section short: two or three sentences on what the company does, a link to the earlier article for the full background, and only what changed since then (new products, new markets, a changed pitch). Do not rewrite the problem and the solution again.
+
+### 3. New Product: {{name}} (one section per launch, optional)
+
+When the company launches a product or feature together with the round, give it its own `## New Product: <name>` section after About: what it is, the problem it solves, how it works, and its architecture image if the company published one. If nothing was launched, leave the section out.
+
+### 4. Stage-specific sections (under review)
 
 The rest of the structure is still being decided. Until then:
 
-- Seed and Series A (the idea, why now, the thesis): use The Problem, How They Solve It, Competitive Landscape, Founder Background and Summary, as described below.
-- Series B and later (the company): The Round, any New Product sections and My Take can be enough. Add Competitive Landscape only with sourced facts.
+- Seed and Series A (the idea, why now, the thesis): the About section carries The Problem, How They Solve It and Competitive Landscape, as described below. Founder Background and Summary are still separate sections for now.
+- Series B and later (the company): The Round, About, any New Product sections and My Take.
 
 **The Problem**
 - Explain the core technical/business pain point.
@@ -109,12 +119,12 @@ The rest of the structure is still being decided. Until then:
 - Seed and Series A: end with a short Summary, 3 to 5 sentences. It must say something, not repeat the facts above it. Make one point about the problem or the market: why this problem is getting bigger, what the existing players do about it today, and how new companies like this one try to change it. Example: "At petabyte scale, cost is the big issue. Every extra query adds to the bill, and AI agents multiply the queries. New players are trying to end that trade-off." It is not a My Take: no verdict on whether the company will win. Do not restate the amount or the investors. Do not title it "Why This Round Matters": every round matters, and the early ones most of all.
 - Series B and later: keep Why This Round Matters. Give a forward-looking but grounded interpretation, and explain what this may signal for customers, partners and the category.
 
-### 4. My Take (last, before Updates)
+### 5. My Take (last, before Updates)
 
 - Written in the author's voice. If it is drafted for the author, follow [rule 9 in the writing rules](_writing_rules.md) on Israeli founders. Opinions only, no new facts without sources.
 
 
-### 5. Updates (optional)
+### 6. Updates (optional)
 
 Dated entries for later developments, as in other articles.
 

@@ -36,6 +36,8 @@ If you have no valuation, no price, no customer name, no license, no date: leave
 
 One exception: when the company itself said something was not disclosed, and that is part of the story, state it as a plain fact about the company: "Databricks did not disclose the price." That is a fact about the deal, not about your research.
 
+A second exception: the Previous rounds section of a funding article is always kept. When nothing reliable is known about earlier rounds, it says so in one plain sentence. See the funding prompt.
+
 ## 4. Conflicting sources
 
 Use the primary source (the company announcement). If the conflict changes the meaning of the article, ask the author in your chat message. Do not describe the conflict in the article.
@@ -66,7 +68,7 @@ Prefer one specific fact to three general statements. If a sentence would fit an
 
 ## 7. Titles are plain and cannot be misread
 
-A title says who did what, in one clear sentence. Test it by asking whether a reader could take it to mean something else. "Edelbyte raises $70M from the people who built Kusto" reads as if those people were the investors, so it is wrong. Put background and context in the article, not the title. Funding articles follow `<startup> raises <amount> to <what it does>`. If the amount is not public, leave it out of the title and the Technical Overview (the funding section says what is and is not known). A title is never about the investors, such as "X is backed by Y". See the Title section of the funding prompt.
+A title says who did what, in one clear sentence. Test it by asking whether a reader could take it to mean something else. "Edelbyte raises $70M from the people who built Kusto" reads as if those people were the investors, so it is wrong. Put background and context in the article, not the title. Funding articles follow `<startup> raises <amount> to <what it does>`. If the amount is not public, leave it out of the title and write `Undisclosed` in The Round section. A title is never about the investors, such as "X is backed by Y". See the Title section of the funding prompt.
 
 ## 8. Links to other articles on this site
 

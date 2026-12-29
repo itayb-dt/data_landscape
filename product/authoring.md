@@ -58,7 +58,7 @@ Example: [004 — Separation of Storage and Compute](../blog_posts/cncpt/004_CNC
 
 Analyzes a startup funding announcement in the data/AI space. Covers the problem the startup addresses, how its technology solves it, how it compares to competitors, and why the round matters strategically.
 
-Structure: technical overview (startup, round, investors) → the problem → how they solve it → competitive landscape → previous rounds → founder background (optional) → why this round matters.
+Structure (new, being tested on Databricks 053 and ClickHouse 050): The Round (round, amount, valuation, investors, announcement link) with the subsections What was announced and Previous rounds → New Product: <name> for each launch (optional) → stage-specific sections (under review) → My Take → Updates (optional). Amount and valuation are shown in green with `<span class="num">`. Older articles still use the previous structure until they are migrated.
 
 ---
 

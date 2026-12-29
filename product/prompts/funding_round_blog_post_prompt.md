@@ -27,61 +27,96 @@ The title says what the startup does. It is not about who backed it or how much 
 
 - Standard form: `<startup> raises <amount> to <what it does>`. Example: "Edelbyte raises $70M to build search and analytics for AI agents".
 - If the amount is not public, leave it out of the title. Write `<startup> raises funding to <what it does>`, or, when the company has announced nothing, just say what it does: "turbopuffer builds search for AI apps on object storage". Never write "undisclosed", "unknown" or "amount not public" in a title.
-- Do not put the investors, the founders' past or the round name in the title. Examples of what not to write: "X is backed by Thrive and Lachy Groom", "from the people who built Y" (it sounds like they funded it). The round and the lead investor go in the Technical Overview.
+- Do not put the investors, the founders' past or the round name in the title. Examples of what not to write: "X is backed by Thrive and Lachy Groom", "from the people who built Y" (it sounds like they funded it). The round and the lead investor go in The Round section.
 
 ## Required Structure
-Use exactly these sections in this order:
 
-1. **Technical Overview (Short, Semi-Structured)**
-- Start with this exact format:
+New structure since December 2026. The samples are [Databricks](../../blog_posts/fund/053_FUND_databricks_4b_round.md) and [ClickHouse Series E](../../blog_posts/fund/050_FUND_clickhouse_500m_series_e.md). Older funding articles still use the previous structure (Technical Overview first) until they are migrated. The page layout no longer shows a facts block above funding articles, so the article must carry its own.
+
+Every block of text sits under a heading. No paragraph or image comes before "The Round".
+
+### 1. The Round (always first)
+
+Start with this exact list. Keep the labels and the order. Wrap the amount and the valuation in `<span class="num">`, which shows them in the color of the article type (green for funding).
 
 ```md
-## Technical Overview
-- Startup: {{startup_name}} ({{startup_website}})
-- Amount Raised: {{amount_raised}}
-- Funding Round: {{funding_round}}
-- Main Investors: {{main_investors}}
-- Problem Area: {{problem_area}}
+## The Round
+
+- **Round:** {{round name, as the company calls it; "Strategic funding, no series named" when there is no letter}}
+- **Amount:** <span class="num">{{amount}}</span>
+- **Valuation:** <span class="num">{{valuation}}</span>
+- **Investors:** {{lead first, marked (lead), then the main others}}
+- **Announcement:** [{{company}}, {{Month D, YYYY}}]({{URL of the announcement, ideally the company's own}})
 ```
 
-- Keep this section short (5-8 lines total).
-- If amount is not public, write `Undisclosed`.
-- If investor list is partial, write `Main investors (known): ...`.
+- If the amount or the valuation is not public, write `Undisclosed` without the span.
+- Do not add other lines (no "Startup", no "Problem Area").
 
-2. **The Problem**
+#### What was announced (a `###` heading in the article)
+
+A subsection under The Round. Put the announcement image here, then the text about the round: what the company says, what the money is for, customers and quotes. Revenue, run-rate and growth are usually not public. When they are, they go here, in the text. This is also the place for a short observation the title and the list do not already say, for example how fast this round came after the previous one, or that the company stopped naming its rounds. Do not repeat the title or the list.
+
+#### Previous rounds (a `###` heading in the article)
+
+A subsection under The Round, after What was announced. Always include it. Use a table of the earlier rounds only, without the current one:
+
+```md
+| Date | Round | Amount | Valuation | Lead | Source |
+|---|---|---|---|---|---|
+| Mon YYYY | Series X | $... | $... or empty | ... | [Company](url) |
+```
+
+- Mark a valuation that the company did not confirm as "reported".
+- Link an earlier round to our own article about it when there is one.
+- One or two sentences under the table are fine when they add something (a spin-out, an acquisition announced with the round).
+- This section is an exception to rule 3 of the writing rules: if there is no reliable information about earlier rounds, keep the heading and say so plainly, for example "TextQL's earlier rounds were not announced by the company or reported by a trusted outlet." Do not fill the table from aggregators.
+
+### 2. New Product: {{name}} (one section per launch, optional)
+
+When the company launches a product or feature together with the round, give it its own `## New Product: <name>` section after The Round: what it is, the problem it solves, how it works, and its architecture image if the company published one. If nothing was launched, leave the section out.
+
+### 3. Stage-specific sections (under review)
+
+The rest of the structure is still being decided. Until then:
+
+- Seed and Series A (the idea, why now, the thesis): use The Problem, How They Solve It, Competitive Landscape, Founder Background and Summary, as described below.
+- Series B and later (the company): The Round, any New Product sections and My Take can be enough. Add Competitive Landscape only with sourced facts.
+
+**The Problem**
 - Explain the core technical/business pain point.
 - Describe why existing workflows or tools are insufficient.
 - Include concrete examples of where teams get blocked.
 
-3. **How They Solve It**
+**How They Solve It**
 - Explain the startup's product or architecture in practical terms.
 - Highlight differentiators (for example: semantic layer, knowledge graph, model orchestration, governance, deployment model, integrations).
 - Connect capabilities to measurable business outcomes when data is available.
 - Seed rounds: the article is about what the startup does. Spend most of the text on the problem and how the product works, and keep the funding part short, even when the facts about the money are thin. Do not build a seed article around who invested or how much.
 - Seed and Series A only: add a few sentences on the business model when the company or its site says how it plans to make money: open source core with a paid cloud or enterprise version, usage-based pricing, licensing, services. Say what is free, what is paid and who pays. No exact prices or price tables. If the company has not said how it will monetize, leave the point out and do not guess.
 
-4. **Competitive Landscape**
+**Competitive Landscape**
 - Identify the main competitors in the same segment.
 - Explain where the startup is stronger/weaker (speed, accuracy, integration depth, enterprise readiness, pricing model, etc.).
 - Avoid absolute claims like "best" unless supported.
 
-5. **Previous Rounds and Capital Trajectory**
-- Summarize known prior rounds (seed, Series A, etc.) with dates and amounts if available.
-- Explain how this round changes scale, hiring, product roadmap, or go-to-market.
-- If prior data is missing, leave it out.
-
-6. **Founder Background (Short) - seed and Series A only**
+**Founder Background (Short) - seed and Series A only**
 - Include this section only when the round is a pre-seed, seed or Series A. At this stage the founders are a large part of what investors are buying.
 - Name the founders, their roles, and what they did before: prior companies and exits, deep domain research, major platform leadership. Use trusted sources only.
 - From Series B on, leave this section out and do not talk about the founders anywhere else in the article.
 - If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it. Keep this section itself brief and factual.
 
-7. **Summary** (seed and Series A) or **Why This Round Matters** (Series B and later)
+**Summary** (seed and Series A) or **Why This Round Matters** (Series B and later)
 - Seed and Series A: end with a short Summary, 3 to 5 sentences. It must say something, not repeat the facts above it. Make one point about the problem or the market: why this problem is getting bigger, what the existing players do about it today, and how new companies like this one try to change it. Example: "At petabyte scale, cost is the big issue. Every extra query adds to the bill, and AI agents multiply the queries. New players are trying to end that trade-off." It is not a My Take: no verdict on whether the company will win. Do not restate the amount or the investors. Do not title it "Why This Round Matters": every round matters, and the early ones most of all.
 - Series B and later: keep Why This Round Matters. Give a forward-looking but grounded interpretation, and explain what this may signal for customers, partners and the category.
 
-8. **My Take** (optional, the author's view, added after the Summary or Why This Round Matters)
+### 4. My Take (last, before Updates)
+
 - Written in the author's voice. If it is drafted for the author, follow [rule 9 in the writing rules](_writing_rules.md) on Israeli founders. Opinions only, no new facts without sources.
+
+
+### 5. Updates (optional)
+
+Dated entries for later developments, as in other articles.
 
 ## Content Requirements
 - Validate factual details before using them.

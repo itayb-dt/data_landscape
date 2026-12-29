@@ -13,16 +13,11 @@ Data/Landscape is a side project that keeps growing. This page lists the main ch
 
 ## December 2026
 
-- **A new light design.** Warm off-white background, black serif headings and one deep green accent, inspired by modern editorial sites.
-- **Simpler Market Moves cards.** Each card names the move in plain words, such as "Workday acquires Honeydew", with a colored tag for its type and the key numbers in aligned columns.
-- **A clearer search box** on Market Moves, with an outline and a search icon.
-- **Random Thoughts as a list.** Each thought shows an image from the post, its title and a short summary.
-- **Colored articles.** Article titles and headings take the color of their type, for example orange for acquisitions.
-- **Clickable Market Moves rows.** In the compact view, a whole row now opens its analysis.
-- **The Ontology.** An interactive 3D map of the terms and tools I use most. Each topic has a short explanation, its kind (concept, architecture, format or technology), related topics, alternatives and the articles that mention it.
-- **A main page.** A home page with an animated landscape, the latest moves and a way into each section. Market Moves moved to its own page.
-- **Navigation and layout.** The tabs sit next to the logo, every page has the same width, and a footer stays at the bottom.
-- **About in two tabs.** About this site and About me, with a section on how AI is used to write the articles.
+- **A new light design.** Warm off-white background, black serif headings and one deep green accent.
+- **A home page** with an animated landscape, the latest moves and a way into each section.
+- **The Ontology.** An interactive 3D map of the technical terms and tools I use most, with a short explanation of each, how they relate and the articles that mention them.
+- **Easier to read and navigate.** Simpler Market Moves cards that name the move in plain words, clickable rows in the compact view, a clearer search box, Random Thoughts as a list with images and summaries, article headings in the color of their type, and the same layout and navigation on every page.
+- **About in two tabs**, About this site and About me, including how AI is used to write the articles.
 
 ## November 2026
 

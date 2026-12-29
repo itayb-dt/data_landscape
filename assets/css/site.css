@@ -146,7 +146,8 @@ img.logo{object-fit:cover;background:#fff}
 .post-body ul,.post-body ol{padding-left:22px}
 .post-body li{margin-bottom:6px}
 .post-body li::marker{color:var(--cat)}
-.post-body hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+/* Section headings already have an underline, so the --- separators between sections are not shown */
+.post-body hr{display:none}
 .post-body blockquote{margin:20px 0;padding:14px 18px;border-left:3px solid var(--cat);background:var(--cat-bg);border-radius:0 10px 10px 0;color:var(--text)}
 .post-body blockquote p{margin:0}
 .post-body img{max-width:100%;border-radius:12px;border:1px solid var(--line)}

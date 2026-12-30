@@ -31,11 +31,28 @@ permalink: /ontology/
 <div class="pad" id="homeview">
 <div class="intro">
 <h1>Ontology</h1>
-<p>The data landscape has so many subjects and products that it is hard to remember them all. This is my list of the main ones I read about and use at work, each with a short explanation, so I can find them again. It grows over time and is not complete.</p>
-<p>Every dot on the left is a term, coloured by its area of the data stack. Its shape says what kind of thing it is: a dot for a concept, a hollow dot for an architecture, a diamond for a format and a ring for a technology. Every line connects two related terms. Drag to rotate the map, scroll to zoom, and click a dot to read about it.</p>
+<div class="tabs" id="onto-tabs">
+  <span class="tab on" data-t="why">Why an ontology</span>
+  <span class="tab" data-t="how">How to read it</span>
 </div>
+<div id="onto-why">
+<p>The data world is full of technical terms: concepts, architectures, formats and products, and new ones appear every month. This is my map of the main ones, each with a short explanation and its links to the others.</p>
+<p>It is written for a different reader than the rest of the site. The articles are high level and business oriented. This part is much more technical, mainly for data engineers who want to see the products and technologies and how they work together.</p>
+<p>I build it for myself first. As the product manager of the database app at Dynatrace, I have to understand the products our customers run in depth, predict what they will use next, and have a good observability solution ready for it. Build it for yourself, and they will come.</p>
+<p>It grows over time and is not complete.</p>
+</div>
+<div id="onto-how" style="display:none">
+<p>Every dot on the left is a term, colored by its area of the data stack, listed under Subjects below. Its shape says what kind of thing it is: a dot for a concept, a hollow dot for an architecture, a diamond for a format and a ring for a technology. Every line connects two related terms.</p>
+<p>Drag to rotate the map, scroll to zoom, and click a dot to read about it. You can also search for a term, or open a subject below to list its terms.</p>
 <div id="subjects"></div>
 </div>
+</div>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('#onto-tabs .tab'),panels={why:document.getElementById('onto-why'),how:document.getElementById('onto-how')};
+  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===t)});for(var k in panels)panels[k].style.display=k===t.dataset.t?'block':'none';});});
+})();
+</script>
 <div class="pad" id="topicview" style="display:none">
 <div class="meta" id="pm"></div><h3 id="pt"></h3><p id="pd"></p>
 <dl class="facts" id="facts" style="display:none"></dl>

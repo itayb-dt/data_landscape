@@ -14,18 +14,14 @@ related:
   - {id: data-lake, reason: Most data lake files are Parquet}
   - {id: lakehouse, reason: A lakehouse keeps its data in Parquet files}
   - {id: apache-datafusion, reason: It reads and writes Parquet}
-alternatives:
-  - {name: Apache ORC, url: "https://orc.apache.org/", difference: "A columnar file format from the Hadoop world, used mostly with Hive"}
-  - {name: Vortex, url: "https://vortex.dev/", difference: "A newer columnar file format built for fast random access and pluggable encodings, now a Linux Foundation project"}
-  - {name: Lance, url: "https://github.com/lance-format/lance", difference: "A columnar format for multimodal AI data, with fast random access and vector search"}
-  - {name: Nimble, url: "https://github.com/facebookincubator/nimble", difference: "Meta's columnar file format for very wide tables used in machine learning"}
 articles:
   - {title: "Supabase brings in the Hydra team, maintainers of pg_duckdb", url: /blog_posts/acq/030_ACQ_hydra_by_supabase.html}
   - {title: "Databricks acquires Tabular", url: /blog_posts/acq/038_ACQ_tabular_by_databricks.html}
+  - {title: "LanceDB raises $57.5M to build a data platform for multimodal AI", url: /blog_posts/fund/047_FUND_lancedb_57m_series_b.html}
 ---
 ## What it is
 
-Apache Parquet is an open file format for tables. It stores data by column, not by row (see [column store]({{ '/ontology/column-store/' | relative_url }})), compresses it, and keeps a small index of what is inside at the end of the file. It was created at Twitter and Cloudera in 2013, based on Google's Dremel paper, and is now an Apache project. Almost every analytical engine reads and writes it: Spark, DuckDB, ClickHouse, Snowflake, BigQuery and [DataFusion]({{ '/ontology/apache-datafusion/' | relative_url }}), among others. Tables in [Iceberg and Delta Lake]({{ '/ontology/open-table-format/' | relative_url }}) are made of Parquet files.
+Apache Parquet is an open file format for tables. It stores data by column, not by row (see [column store]({{ '/ontology/column-store/' | relative_url }})), compresses it, and keeps a small index of what is inside at the end of the file. It was created at Twitter and Cloudera in 2013, based on Google's Dremel paper, and is now an Apache project. Almost every analytical engine reads and writes it: Spark, DuckDB, ClickHouse, Snowflake, BigQuery and [DataFusion]({{ '/ontology/apache-datafusion/' | relative_url }}), among others. Tables in [Iceberg and Delta Lake]({{ '/ontology/open-table-format/' | relative_url }}) are made of Parquet files. In observability, InfluxDB 3 [stores its time series](https://docs.influxdata.com/influxdb3/core/reference/internals/storage-engine/) and Grafana Tempo [stores its traces](https://grafana.com/docs/tempo/latest/operations/schema/) as Parquet files.
 
 Parquet is a file, not a database. There is no server, no transactions and no updates. A program writes a file once, and many programs read it.
 
@@ -69,6 +65,13 @@ Each page is first **encoded**, a way to write values in fewer bits that uses wh
 
 The codecs are Snappy, gzip, zstd, LZ4, Brotli and LZO. Zstd and Snappy are the common choices.
 
+Here is one example from the monitoring file: the instance column of one row group. The file is sorted by time, so each instance name repeats 50 times in a row, once per metric.
+
+<figure class="shot">
+  <img src="{{ '/assets/images/ontology/parquet-encoding-example.svg' | relative_url }}" alt="The instance column of one row group, 122,880 rows: 1.72 MB written plain, 5.7 KB after dictionary and run-length encoding, and 277 bytes after zstd compression" loading="lazy">
+  <figcaption>From 1.72 MB to 277 bytes: dictionary and run-length encoding do most of the work, and zstd finishes it. Measured with DuckDB and PyArrow.</figcaption>
+</figure>
+
 ## How filtering works, without indexes
 
 Parquet has no index in the database sense, no B-tree that points to a row. A reader finds data in three ways, from the cheapest:
@@ -96,22 +99,22 @@ A Parquet file cannot be changed in place. The footer at the end describes the w
 
 Systems that ingest a stream, such as metrics arriving every minute, keep new rows in memory or in a log and write them as a Parquet file every few seconds or minutes. That creates many small files, which are slow to query, so a background job later **compacts** them into larger, sorted files. For updates and deletes, [table formats]({{ '/ontology/open-table-format/' | relative_url }}) add files that list the deleted rows, and merge them when the data is rewritten. Parquet is built for data that is written once and read many times, which fits logs, metrics and traces well.
 
-## Real-world use in observability
+## Alternatives
 
-- **InfluxDB 3,** the time series database, [writes and stores its data as Parquet](https://docs.influxdata.com/influxdb3/core/reference/internals/storage-engine/).
-- **Grafana Tempo,** the tracing backend, stores traces in object storage, and [Parquet is its only block format](https://grafana.com/docs/tempo/latest/operations/schema/) in Tempo 3.
-- **Grafana Pyroscope,** the continuous profiling database, [keeps profiles in a Parquet table](https://grafana.com/docs/pyroscope/latest/reference-pyroscope-architecture/block-format/) inside each block.
-- **Amazon VPC Flow Logs** can be [delivered to S3 as Parquet](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-s3-path.html), with hourly folders as an option, the partitioning described above.
-- **Amazon Security Lake** [converts the security logs it collects to Parquet](https://docs.aws.amazon.com/security-lake/latest/userguide/what-is-security-lake.html), in the OCSF schema.
+Parquet's strength is that everything reads it, and that is hard to replace. The alternatives below are worth knowing, but each wins in a narrower job.
 
-## Vortex, a newer columnar format
-
-[Vortex](https://vortex.dev/) is an open source columnar file format (Apache-2.0). It was created by the startup Spiral, which donated it to the Linux Foundation, where it is an incubation project of LF AI & Data. It keeps Parquet's basic idea, data stored by column in a file, and changes what Parquet makes hard:
+**Vortex.** [Vortex](https://vortex.dev/) is an open source columnar file format (Apache-2.0). It was created by the startup Spiral, which donated it to the Linux Foundation, where it is an incubation project of LF AI & Data. It keeps Parquet's basic idea, data stored by column in a file, and changes what Parquet makes hard:
 
 - **Encodings are pluggable.** New encodings can be added without changing the format, and they can be stacked, for example a dictionary whose codes are then compressed again. It uses recent research encodings: FastLanes for integers, FSST for strings and ALP for floating point numbers.
 - **Compute on compressed data.** Some operations, such as filters, run on the encoded data without decoding it first.
 - **Random access.** Reading a few rows from the middle of a file is much cheaper than in Parquet, which has to decode whole pages. This matters for AI workloads that fetch single rows.
 
-The project's own benchmarks show scans several times faster than Parquet and much faster random access, with files of a similar size. These are its own figures. The file format has been stable, with backward compatibility, since version 0.36.
+The project's own benchmarks show scans several times faster than Parquet and much faster random access, with files of a similar size. These are its own figures. The file format has been stable, with backward compatibility, since version 0.36. Parquet also keeps absorbing new ideas: ALP, one of the encodings Vortex uses, is now in preview in the Parquet specification.
 
-Parquet's strength is that everything reads it, and that is hard to replace. It also keeps absorbing new ideas: ALP, one of the encodings Vortex uses, is now in preview in the Parquet specification.
+**The others:**
+
+- **[Apache ORC](https://orc.apache.org/)** is the other columnar format from the Hadoop era, with a similar design of stripes, which are like row groups, and a footer. It is still used with Hive and Trino, but Parquet became the default almost everywhere else.
+- **[Lance](https://github.com/lance-format/lance)** is a columnar format built for AI data, such as images, embeddings and documents, with fast random access and vector search. It comes from LanceDB, [which we covered]({{ '/blog_posts/fund/047_FUND_lancedb_57m_series_b.html' | relative_url }}).
+- **[Nimble](https://github.com/facebookincubator/nimble)** is Meta's columnar format, meant as a replacement for Parquet and ORC in tables with thousands of columns, such as machine learning features.
+
+Two formats are often mentioned next to Parquet but do a different job. Apache Avro is row based and is used for messages and streaming, one record at a time. Apache Arrow is a columnar format for data in memory, and Parquet is how that data is usually stored on disk.

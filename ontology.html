@@ -53,6 +53,7 @@ permalink: /ontology/
   tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===t)});for(var k in panels)panels[k].style.display=k===t.dataset.t?'block':'none';});});
 })();
 </script>
+</div>
 <div class="pad" id="topicview" style="display:none">
 <div class="meta" id="pm"></div><h3 id="pt"></h3><p id="pd"></p>
 <dl class="facts" id="facts" style="display:none"></dl>

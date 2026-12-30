@@ -2,23 +2,23 @@
 # and a card on its home panel. See product/decisions/DEC-003-ontology-categories.md.
 # A subject used by a topic but missing here still shows, in a default colour.
 - name: Storage and formats
-  color: "#5b7cff"
+  color: "#3F63D9"
   description: "Where data lives and in what shape: object storage, lakes, lakehouses and the file and table formats."
 - name: Query engines and databases
-  color: "#c78bff"
+  color: "#7B4FA0"
   description: "What runs queries and stores operational data: query engines, warehouses, analytical and transactional databases."
 - name: Data movement
-  color: "#4fd1c5"
+  color: "#2A9D8F"
   description: "Getting data from one system to another, in batches or as a stream."
 - name: Transformation and orchestration
-  color: "#ffd166"
+  color: "#C99A2E"
   description: "Reshaping data into something useful, and scheduling the jobs that do it."
 - name: Governance and quality
-  color: "#7ee0a1"
+  color: "#2E7D5B"
   description: "Knowing what data exists, where it came from and whether it can be trusted."
 - name: Analytics and BI
-  color: "#ff9e7a"
+  color: "#C9785D"
   description: "Answering questions with data and showing the results to people."
 - name: AI retrieval and search
-  color: "#f78fb3"
+  color: "#C2547E"
   description: "Finding the right data for search, AI agents and models."

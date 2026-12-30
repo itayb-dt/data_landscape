@@ -7,7 +7,7 @@ const mk = (t, c) => { const e = document.createElement(t); if (c) e.className =
 
 const subjects = G.subjects.slice();
 const subjByName = Object.fromEntries(subjects.map(s => [s.name, s]));
-G.topics.forEach(t => { if (!subjByName[t.subject]) { const s = { name: t.subject, color: '#9db2ff', description: '' }; subjects.push(s); subjByName[t.subject] = s; } });
+G.topics.forEach(t => { if (!subjByName[t.subject]) { const s = { name: t.subject, color: '#5F5F5F', description: '' }; subjects.push(s); subjByName[t.subject] = s; } });
 const SUBJ = Object.fromEntries(subjects.map(s => [s.name, s.color]));
 
 const nodes = G.topics.map(t => ({ ...t, x: (Math.random() - .5) * 200, y: (Math.random() - .5) * 200, z: (Math.random() - .5) * 200, vx: 0, vy: 0, vz: 0 }));
@@ -98,30 +98,30 @@ function drawFrame(t) {
   step(); if (auto && !drag) yaw += .0025;
   const tx = focusNode ? focusNode.x : 0, ty = focusNode ? focusNode.y : 0, tz = focusNode ? focusNode.z : 0;
   cx += (tx - cx) * .12; cy += (ty - cy) * .12; cz += (tz - cz) * .12;
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); const bg = ctx.createRadialGradient(W * .45, H * .5, 0, W * .45, H * .5, Math.max(W, H) * .8); bg.addColorStop(0, '#0a1230'); bg.addColorStop(1, '#040813'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); const bg = ctx.createRadialGradient(W * .45, H * .5, 0, W * .45, H * .5, Math.max(W, H) * .8); bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(1, '#F4EFE7'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
   nodes.forEach(n => n.p = proj(n));
   links.forEach(l => {
     if (!vis(l.s) || !vis(l.t)) return;
     const a = l.s.p, b = l.t.p, on = sel && (l.s === sel || l.t === sel);
-    ctx.strokeStyle = on ? 'rgba(255,200,60,.95)' : sel ? 'rgba(90,150,140,.07)' : 'rgba(90,170,150,.38)';
+    ctx.strokeStyle = on ? 'rgba(201,120,93,.95)' : sel ? 'rgba(45,84,70,.06)' : 'rgba(45,84,70,.28)';
     ctx.lineWidth = on ? 1.8 : 1; ctx.setLineDash(on ? [2, 4] : []); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); ctx.setLineDash([]);
     const k = (l.p + t * .00018) % 1;
-    ctx.fillStyle = on ? '#ffd166' : sel ? 'rgba(80,220,150,.1)' : 'rgba(80,220,150,.9)';
+    ctx.fillStyle = on ? '#C9785D' : sel ? 'rgba(45,84,70,.08)' : 'rgba(45,84,70,.7)';
     ctx.beginPath(); ctx.arc(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k, on ? 2.4 : 1.7, 0, 7); ctx.fill();
   });
   nodes.filter(vis).sort((a, b) => b.p.z - a.p.z).forEach(n => {
     const p = n.p, c = SUBJ[n.subject], on = !sel || n === sel || near.has(n.id), r = nodeR(n);
-    ctx.globalAlpha = on ? 1 : .2;
-    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 2.6); g.addColorStop(0, c + '55'); g.addColorStop(1, c + '00');
+    ctx.globalAlpha = on ? 1 : .18;
+    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 2.6); g.addColorStop(0, c + '30'); g.addColorStop(1, c + '00');
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, r * 2.6, 0, 7); ctx.fill();
     const sph = ctx.createRadialGradient(p.x - r * .35, p.y - r * .4, r * .1, p.x, p.y, r);
-    sph.addColorStop(0, '#ffffff'); sph.addColorStop(.35, lighten(c, .55)); sph.addColorStop(1, lighten(c, .1));
+    sph.addColorStop(0, lighten(c, .55)); sph.addColorStop(.45, lighten(c, .15)); sph.addColorStop(1, c);
     ctx.fillStyle = sph; shapePath(n.kind, p.x, p.y, r); ctx.fill();
-    if (n.kind === 'architecture') { ctx.fillStyle = 'rgba(6,10,24,.9)'; ctx.beginPath(); ctx.arc(p.x, p.y, r * .5, 0, 7); ctx.fill(); }
-    if (n === sel) { ctx.strokeStyle = '#ffc83c'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, 7); ctx.stroke(); }
-    else if (n === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4, 0, 7); ctx.stroke(); }
-    if (n.kind === 'technology') { ctx.strokeStyle = 'rgba(232,234,246,.8)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 3, 0, 7); ctx.stroke(); }
-    if (hits.has(n.id)) { ctx.strokeStyle = '#ffd166'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p.x, p.y, r + 9 * p.s + 4, 0, 7); ctx.stroke(); }
+    if (n.kind === 'architecture') { ctx.fillStyle = '#FBF8F3'; ctx.beginPath(); ctx.arc(p.x, p.y, r * .5, 0, 7); ctx.fill(); }
+    if (n === sel) { ctx.strokeStyle = '#C9785D'; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, 7); ctx.stroke(); }
+    else if (n === hover) { ctx.strokeStyle = '#1A1A1A'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4, 0, 7); ctx.stroke(); }
+    if (n.kind === 'technology') { ctx.strokeStyle = 'rgba(26,26,26,.45)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 * p.s + 3, 0, 7); ctx.stroke(); }
+    if (hits.has(n.id)) { ctx.strokeStyle = '#C9785D'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p.x, p.y, r + 9 * p.s + 4, 0, 7); ctx.stroke(); }
     ctx.globalAlpha = 1;
   });
   drawLabels();
@@ -136,12 +136,12 @@ function drawLabels() {
   const placed = []; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
   cands.forEach(c => {
     const p = c.n.p, fs = Math.min(14, Math.max(10, 12 * p.s));
-    ctx.font = `${c.pr >= 1e6 ? '600 ' : ''}${fs}px -apple-system,sans-serif`;
+    ctx.font = `${c.pr >= 1e6 ? '600 ' : ''}${fs}px Inter,-apple-system,sans-serif`;
     const w = ctx.measureText(c.n.name).width, x = p.x - w / 2, y = p.y + c.r + 5, box = [x - 3, y - 2, x + w + 3, y + fs + 3];
     if (c.pr < 1e6 && placed.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) return;
     placed.push(box);
-    ctx.globalAlpha = c.on ? 1 : .3; ctx.fillStyle = 'rgba(6,10,24,.82)'; ctx.beginPath(); ctx.roundRect(box[0] - 3, box[1], box[2] - box[0] + 6, box[3] - box[1], 6); ctx.fill();
-    ctx.fillStyle = c.pr >= 1e6 ? '#fff' : '#e6ebff'; ctx.fillText(c.n.name, p.x, y); ctx.globalAlpha = 1;
+    ctx.globalAlpha = c.on ? 1 : .3; ctx.fillStyle = 'rgba(255,255,255,.88)'; ctx.beginPath(); ctx.roundRect(box[0] - 3, box[1], box[2] - box[0] + 6, box[3] - box[1], 6); ctx.fill();
+    ctx.fillStyle = c.pr >= 1e6 ? '#1A1A1A' : '#3A3A3A'; ctx.fillText(c.n.name, p.x, y); ctx.globalAlpha = 1;
   });
   ctx.textBaseline = 'alphabetic';
 }
@@ -246,12 +246,12 @@ names.forEach(k => {
   wrap.append(d, list); P('legbody').appendChild(wrap);
 });
 {
-  const box = mk('div'); box.style.cssText = 'margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.1)';
+  const box = mk('div'); box.style.cssText = 'margin-top:8px;padding-top:8px;border-top:1px solid var(--line)';
   const h = mk('h4'); h.textContent = 'Kinds'; box.appendChild(h);
-  const icon = k => k === 'format' ? '<span style="display:inline-block;width:8px;height:8px;background:#cfd6ff;transform:rotate(45deg);margin:0 2px"></span>'
-    : k === 'architecture' ? '<span class="dot" style="background:#cfd6ff;box-shadow:inset 0 0 0 2.5px #cfd6ff,inset 0 0 0 9px #0f1324"></span>'
-    : k === 'technology' ? '<span class="dot" style="background:#cfd6ff;box-shadow:0 0 0 2px #0f1324,0 0 0 3.2px #e8eaf6"></span>'
-    : '<span class="dot" style="background:#cfd6ff"></span>';
+  const icon = k => k === 'format' ? '<span style="display:inline-block;width:8px;height:8px;background:#5F5F5F;transform:rotate(45deg);margin:0 2px"></span>'
+    : k === 'architecture' ? '<span class="dot" style="background:#5F5F5F;box-shadow:inset 0 0 0 2.5px #5F5F5F,inset 0 0 0 9px #fff"></span>'
+    : k === 'technology' ? '<span class="dot" style="background:#5F5F5F;box-shadow:0 0 0 2px #fff,0 0 0 3.2px #5F5F5F"></span>'
+    : '<span class="dot" style="background:#5F5F5F"></span>';
   KINDS.forEach(([k, label]) => {
     const n = nodes.filter(x => x.kind === k).length;
     const d = mk('div', 'leg'); d.title = 'Hide or show on the map';

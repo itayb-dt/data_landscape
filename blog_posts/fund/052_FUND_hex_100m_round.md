@@ -77,3 +77,11 @@ CEO Barry McCardel calls Hex 4.0 "truly a from-scratch rewrite for the era of ag
 </figure>
 
 Hex measured the new engine on its own internal dashboards, which load 4 to 12 times faster. Hex 4.0 is in public beta for users with an editor role or higher, and existing projects keep working. StubHub and Ro were alpha testers.
+
+## My Take
+
+There is one question every software company is asking itself today: how will the agentic world affect us? For BI tools, the near future is clear. There will still be demand and real use cases for them. The question is what happens two years from now.
+
+Maybe people will start expecting custom dashboards, made for them on the spot, and Hex can help there. But we also need to remember that a large part of the work, maybe most of it, will be done by agents. That raises a question for any tool like this: do agents need it, or will they analyze the data directly and, every now and then, show humans what they found in a custom UI?
+
+I honestly don't know how this will look. I do know it is a huge question, and everybody is asking it these days.

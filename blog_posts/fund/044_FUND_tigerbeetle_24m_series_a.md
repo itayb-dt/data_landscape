@@ -4,36 +4,52 @@ published: 2024-07-26
 ---
 # TigerBeetle Raises $24M to Build a Database for Financial Transactions
 
+## The Round
+
+- **Round:** Series A
+- **Amount:** <span class="num">$24M</span>
+- **Valuation:** Undisclosed
+- **Investors:** Spark Capital (lead), Amplify Partners and Coil
+- **Announcement:** [TechCrunch, July 23, 2024](https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions/)
+
+### What was announced
+
 <figure class="shot">
   <img src="{{ '/assets/images/tigerbeetle/hero.png' | relative_url }}" alt="TigerBeetle: The Financial Transactions Database" loading="lazy">
   <figcaption>The TigerBeetle banner. Source: <a href="https://tigerbeetle.com/">TigerBeetle</a>.</figcaption>
 </figure>
 
-## Technical Overview
+The round closed on May 30, 2024, according to the [company timeline](https://tigerbeetle.com/company), 16 months after the seed. CEO Joran Dirk Greef told TechCrunch that the round was brought forward from later in the year. The money goes to engineering, go-to-market and a cloud platform that was still under development. TechCrunch reported about eight employees at the time, with plans to double the team by 2025.
 
-- Startup: TigerBeetle ([tigerbeetle.com](https://tigerbeetle.com/)), spun out of Coil in 2022
-- Amount Raised: $24M
-- Funding Round: Series A, closed May 30, 2024 according to the [company timeline](https://tigerbeetle.com/company) and [reported by TechCrunch on July 23, 2024](https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions/)
-- Main Investors: Spark Capital (lead), Amplify Partners and Coil
-- Problem Area: Recording the movement of money and other things of value at high volume, without errors
+### Previous rounds
+
+| Date | Round | Amount | Valuation | Lead | Source |
+|---|---|---|---|---|---|
+| Jan 2023 | Seed | $6.4M | | Amplify Partners, with Coil as an equal partner | [TigerBeetle](https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement) |
+
+Total raised is more than $30M.
 
 ---
 
-## The Problem
+## About TigerBeetle
+
+TigerBeetle is an open source database (Apache 2.0) built for one job: recording the movement of money and other things of value. It was spun out of Coil, a web payments company, in August 2022.
+
+Founder and CEO Joran Dirk Greef started building it while consulting for Coil, after a safety and performance analysis of Mojaloop, a payments switch supported by the Gates Foundation. He had earlier consulted for Microsoft on protections against zero-day exploits. TigerBeetle became a company after customers asked Coil for enterprise support.
+
+### The problem
 
 Every payment, wallet top-up, usage bill or stock trade comes down to the same operation: take an amount from one account and add it to another. Accountants have a rule for this, double-entry bookkeeping: every debit has an equal and opposite credit, so nothing appears or disappears.
 
-Most companies record this in a general-purpose database such as Postgres. The database stores rows. The rules of bookkeeping (no negative balances, no double spending, both sides of a transfer or neither) are written by the company's own developers in application code. TigerBeetle's founder describes the result in [the seed announcement](https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement) as ledgers built from "Postgres and duct tape", where one transfer of money needs several round trips to the database.
+Most companies record this in a general-purpose database such as Postgres. The database stores rows. The rules of bookkeeping (no negative balances, no double spending, both sides of a transfer or neither) are written by the company's own developers in application code. Greef describes the result in [the seed announcement](https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement) as ledgers built from "Postgres and duct tape", where one transfer of money needs several round trips to the database.
 
 That works until volume grows. Imagine a payments company where every transaction also pays a fee into one company account. Every transfer wants to update that same account, and a normal database makes them wait for each other, one at a time. TigerBeetle says that high-volume payment switches and large startups were hitting this wall because of lock contention on "hot accounts". Making the database bigger does not fix a queue that is about one row.
 
 The other half of the problem is trust. When a bug in the accounting code loses money, the cost is not a slow page but a reconciliation failure, and in a regulated business, much worse.
 
----
+### How they solve it
 
-## How They Solve It
-
-TigerBeetle is an open source database (Apache 2.0) built for one job: online transaction processing of financial data. In the company's words, it is "a specialized transactions database". Instead of tables and SQL, it has two things, accounts and transfers, and one rule built into the engine: every debit has an equal and opposite credit.
+In the company's words, TigerBeetle is "a specialized transactions database". Instead of tables and SQL, it has two things, accounts and transfers, and one rule built into the engine: every debit has an equal and opposite credit.
 
 What that means in practice, from the [company's description](https://tigerbeetle.com/):
 
@@ -42,34 +58,17 @@ What that means in practice, from the [company's description](https://tigerbeetl
 - **It is tested by simulation.** The company says it tests TigerBeetle in a simulator that can replay failures deterministically, for a system whose main promise is that it does not lose money.
 - **It sits next to the general database, not instead of it.** The company's advice is to keep a general-purpose database for everything else, and to use TigerBeetle only for the part that moves money. Data can be streamed to an analytics system.
 
-The company claims large speed advantages over general-purpose databases. Those are its own figures, and this article leaves them out.
+The company also claims large speed advantages over general-purpose databases, based on its own benchmarks.
 
-The use cases go beyond banks. CEO Joran Dirk Greef told [TechCrunch](https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions/) that it is "ideal for use cases where you need to count anything of value", from usage-based billing with spend caps to energy smart meters, gaming and instant payments. The company says it has had paying customers since day one. At the time of the round, its managed cloud service was available by invitation only.
+The use cases go beyond banks. Greef told TechCrunch that it is "ideal for use cases where you need to count anything of value", from usage-based billing with spend caps to energy smart meters, gaming and instant payments. The company says it has had paying customers since day one. At the time of the round, its managed cloud service was available by invitation only.
 
----
+### Competitive landscape
 
-## Competitive Landscape
+Defining who is your competitor is sometimes not so trivial. I see a competitor here if a company would use it to keep its ledger instead of TigerBeetle.
 
-TigerBeetle's main competitor is not another product but the default: a general-purpose SQL database such as Postgres, plus a ledger written by the company's own developers. For many companies that is good enough, and it keeps all the data in one familiar place. TigerBeetle has to convince them that money movement is special enough to deserve its own database.
+By that definition, the main competitor is not another product but the default: a general-purpose SQL database such as Postgres, plus a ledger written by the company's own developers. For many companies that is good enough, and it keeps all the data in one familiar place. TigerBeetle has to convince them that money movement is special enough to deserve its own database.
 
 It also has to win trust. A new database that holds money is judged on correctness and years of operation, not on features. Open source helps with that, because anyone can read the code.
-
----
-
-## Previous Rounds and Capital Trajectory
-
-- Seed - Jan 2023 - $6.4M, led by Amplify Partners with Coil as equal partners - [TigerBeetle](https://tigerbeetle.com/blog/2023-01-30-series-seed-announcement)
-- Series A - May 2024 - $24M, led by Spark Capital with Amplify Partners and Coil - [TigerBeetle](https://tigerbeetle.com/company), [TechCrunch](https://techcrunch.com/2024/07/23/tigerbeetle-is-building-database-software-optimized-for-financial-transactions/)
-
-Total raised is more than $30M. TechCrunch quotes Greef saying the round was brought forward from later in the year, and that the money goes to engineering, go-to-market and the cloud platform that is under development. TechCrunch reported about eight employees at the time, with plans to double the team by 2025.
-
----
-
-## Founder Background
-
-Joran Dirk Greef, founder and CEO, was consulting for Coil, a web payments company, when he did a safety and performance analysis of Mojaloop, a payments switch supported by the Gates Foundation. He says in the seed announcement that he gave up the startup he was working on and joined Coil full time to build TigerBeetle as Apache 2.0 open source. TechCrunch adds that he had earlier consulted for Microsoft on protections against zero-day exploits, and that TigerBeetle became a company after customers asked Coil for enterprise support.
-
-Two engineers from Coil, known by their GitHub names, joined him when it was spun out in August 2022.
 
 ---
 

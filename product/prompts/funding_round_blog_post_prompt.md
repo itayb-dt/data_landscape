@@ -73,11 +73,11 @@ A subsection under The Round, after What was announced. Always include it. Use a
 
 ### 2. About {{company}} (background)
 
-For readers who do not know the company. It opens with one or two sentences on what the company is, then these subsections:
+For readers who do not know the company. It opens with one or two sentences on what the company is. For seed and Series A rounds, a short paragraph on the founders follows (see Founders below). Then these subsections:
 
 - `### The problem`: the pain point, with concrete examples.
 - `### How they solve it`: the products in practical terms, with customer results where the company published them.
-- `### Competitive landscape`: the main competitors and where the company is stronger or weaker. Leave it out if there are no sourced facts.
+- `### Competitive landscape`: who counts as a competitor and why, the main competitors, and where the company is stronger or weaker. See Competitive Landscape below.
 
 The background does not change much between rounds, so it is written once per company. When we already have an article about the same company, keep this section short: two or three sentences on what the company does, a link to the earlier article for the full background, and only what changed since then (new products, new markets, a changed pitch). Do not rewrite the problem and the solution again.
 
@@ -89,7 +89,7 @@ When the company launches a product or feature together with the round, give it 
 
 The rest of the structure is still being decided. Until then:
 
-- Seed and Series A (the idea, why now, the thesis): the About section carries The Problem, How They Solve It and Competitive Landscape, as described below. Founder Background and Summary are still separate sections for now.
+- Seed and Series A (the idea, why now, the thesis): the About section carries a short paragraph on the founders, The Problem, How They Solve It and Competitive Landscape, as described below. Summary is still a separate section for now. The sample is [TigerBeetle](../../blog_posts/fund/044_FUND_tigerbeetle_24m_series_a.md).
 - Series B and later (the company): The Round, About, any New Product sections and My Take.
 
 **The Problem**
@@ -105,15 +105,18 @@ The rest of the structure is still being decided. Until then:
 - Seed and Series A only: add a few sentences on the business model when the company or its site says how it plans to make money: open source core with a paid cloud or enterprise version, usage-based pricing, licensing, services. Say what is free, what is paid and who pays. No exact prices or price tables. If the company has not said how it will monetize, leave the point out and do not guess.
 
 **Competitive Landscape**
+- This is our own analysis, not the company's. Do not leave it out because the company names no competitors.
+- Always open with the definition of a competitor for this company: "Defining who is your competitor is sometimes not so trivial. I see a competitor here if ..." The definition is usually: sells to the same buyer, does the same job, and a customer would pick it instead of this company, not next to it. Then apply it. The sample is [Hex](../../blog_posts/fund/052_FUND_hex_100m_round.md).
+- No table. Keep it to two short paragraphs.
 - Identify the main competitors in the same segment.
 - Explain where the startup is stronger/weaker (speed, accuracy, integration depth, enterprise readiness, pricing model, etc.).
 - Avoid absolute claims like "best" unless supported.
 
-**Founder Background (Short) - seed and Series A only**
-- Include this section only when the round is a pre-seed, seed or Series A. At this stage the founders are a large part of what investors are buying.
-- Name the founders, their roles, and what they did before: prior companies and exits, deep domain research, major platform leadership. Use trusted sources only.
-- From Series B on, leave this section out and do not talk about the founders anywhere else in the article.
-- If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it. Keep this section itself brief and factual.
+**Founders (seed and Series A only)**
+- No heading of its own. It is one short paragraph, two or three sentences, inside About, right after the opening sentences on what the company is.
+- At this stage the founders are a large part of what investors are buying. Name the founders, their roles, and only the parts of their past that matter for this company: prior companies and exits, deep domain research, major platform leadership. Leave out the rest of the CV. Use trusted sources only.
+- From Series B on, leave the paragraph out.
+- If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it.
 
 **Summary** (seed and Series A) or **Why This Round Matters** (Series B and later)
 - Seed and Series A: end with a short Summary, 3 to 5 sentences. It must say something, not repeat the facts above it. Make one point about the problem or the market: why this problem is getting bigger, what the existing players do about it today, and how new companies like this one try to change it. Example: "At petabyte scale, cost is the big issue. Every extra query adds to the bill, and AI agents multiply the queries. New players are trying to end that trade-off." It is not a My Take: no verdict on whether the company will win. Do not restate the amount or the investors. Do not title it "Why This Round Matters": every round matters, and the early ones most of all.

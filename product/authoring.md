@@ -58,7 +58,7 @@ Example: [004 — Separation of Storage and Compute](../blog_posts/cncpt/004_CNC
 
 Analyzes a startup funding announcement in the data/AI space. Covers the problem the startup addresses, how its technology solves it, how it compares to competitors, and why the round matters strategically.
 
-Structure (new, being tested on Databricks 053, ClickHouse 050 and Eon 049): The Round (round, amount, valuation, investors, announcement link) with the subsections What was announced and Previous rounds → About <company> with The problem, How they solve it and Competitive landscape (short with a link when we already wrote about the company) → New Product: <name> for each launch (optional) → stage-specific sections (under review) → My Take → Updates (optional). Amount and valuation are shown in green with `<span class="num">`. Older articles still use the previous structure until they are migrated.
+Structure (new, being tested on Databricks 053, ClickHouse 050, Eon 049, Hex 052 and TigerBeetle 044): The Round (round, amount, valuation, investors, announcement link) with the subsections What was announced and Previous rounds → About <company>, with a short founders paragraph for seed and Series A, then The problem, How they solve it and Competitive landscape, which opens with who counts as a competitor (short with a link when we already wrote about the company) → New Product: <name> for each launch (optional) → stage-specific sections (under review) → My Take → Updates (optional). Amount and valuation are shown in green with `<span class="num">`. Older articles still use the previous structure until they are migrated.
 
 ---
 

@@ -112,10 +112,12 @@ The rest of the structure is still being decided. Until then:
 - Explain where the startup is stronger/weaker (speed, accuracy, integration depth, enterprise readiness, pricing model, etc.).
 - Avoid absolute claims like "best" unless supported.
 
-**Founders (seed and Series A only)**
+**Founders (seed and Series A)**
+- In the first rounds, seed and Series A, try to write about the founders. At this stage they are a large part of what investors are buying.
 - No heading of its own. It is one short paragraph, two or three sentences, inside About, right after the opening sentences on what the company is.
-- At this stage the founders are a large part of what investors are buying. Name the founders, their roles, and only the parts of their past that matter for this company: prior companies and exits, deep domain research, major platform leadership. Leave out the rest of the CV. Use trusted sources only.
-- From Series B on, leave the paragraph out.
+- Name the founders, their roles, and only the parts of their past that matter for this company: prior companies and exits, deep domain research, major platform leadership. Leave out the rest of the CV. Use trusted sources only.
+- Leave the paragraph out when it adds no clear value, for example when nothing in the founders' past explains the company, or when trusted sources say little about them.
+- From Series B on, there is usually no need to mention the founders. The company speaks for itself by then. Mention them only when it adds something clear, such as a founder's earlier company that explains the product.
 - If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it.
 
 **Summary** (seed and Series A) or **Why This Round Matters** (Series B and later)

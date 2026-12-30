@@ -17,7 +17,7 @@ One term is one file in `_ontology/<slug>.md`. The slug is the term in lowercase
 
 ## Body
 
-Short: 100 to 180 words, three small paragraphs at most.
+Aim for short: 100 to 250 words, three small paragraphs at most. A very technical concept can be much longer when the reader needs the internals, the trade-offs or a diagram to understand it, as in [column store](../../_ontology/column-store.md).
 
 1. What it is, in plain words, with a concrete example if that helps.
 2. Why it exists or what it gives you.

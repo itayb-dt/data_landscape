@@ -96,8 +96,10 @@ h4{margin:0 0 6px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase
 .article img{max-width:100%;border-radius:12px;border:1px solid var(--line)}
 .article figure{margin:22px 0}.article figcaption{margin-top:8px;font-size:12.5px;color:var(--muted)}
 .article code{background:var(--panel2);padding:2px 5px;border-radius:5px;font-size:.9em}
-.article table{border-collapse:collapse;margin:0 0 14px;font-size:14.5px}
-.article th,.article td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+.article table{border-collapse:collapse;margin:0 0 14px;font-size:13.5px;display:block;overflow-x:auto}
+.article pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;font-size:12.5px;line-height:1.55;margin:0 0 14px}
+.article pre code{background:none;padding:0;font-size:inherit}
+.article th,.article td{border:1px solid var(--line);padding:5px 8px;text-align:left;white-space:nowrap}
 .article th{background:var(--panel2);font-weight:600}
 .state{color:var(--muted)}
 #rel,#alt,#arts{margin-top:22px}

@@ -1032,3 +1032,29 @@
     - {name: Dropbox Ventures}
   signal: Text-to-SQL alone gives wrong numbers on real warehouses. TextQL sells the layer that records what the data means, and runs it inside the customer's network.
   post: /blog_posts/fund/056_FUND_textql_17m_strategic_round.html
+
+- type: fund
+  date: 2026-06-04
+  # Announced Jun 4 in Supabase's own post. $10B is pre-money; CNBC reports $10.5B including the new money.
+  when: "Jun 4"
+  company: Supabase
+  abbr: SB
+  color: "#3ecf8e"
+  headline: Supabase raises $500M Series F at a $10B valuation as AI tools launch most of its databases
+  stage: Series F
+  amount: "$500M"
+  valuation: "$10B"
+  lead: GIC
+  area: Postgres development platform
+  investors:
+    - {name: GIC, lead: true}
+    - {name: Georgian}
+    - {name: Salesforce Ventures}
+    - {name: Stripe}
+    - {name: Accel}
+    - {name: Y Combinator}
+    - {name: Craft Ventures}
+    - {name: Felicis}
+    - {name: Coatue}
+  signal: More than 60% of new Supabase databases are launched by AI tools. Supabase became the default backend for coding agents and AI app builders.
+  post: /blog_posts/fund/058_FUND_supabase_500m_series_f.html

@@ -120,9 +120,9 @@ The rest of the structure is still being decided. Until then:
 - From Series B on, there is usually no need to mention the founders. The company speaks for itself by then. Mention them only when it adds something clear, such as a founder's earlier company that explains the product.
 - If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it.
 
-**Summary** (seed and Series A) or **Why This Round Matters** (Series B and later)
+**Summary** (seed and Series A only)
 - Seed and Series A: end with a short Summary, 3 to 5 sentences. It must say something, not repeat the facts above it. Make one point about the problem or the market: why this problem is getting bigger, what the existing players do about it today, and how new companies like this one try to change it. Example: "At petabyte scale, cost is the big issue. Every extra query adds to the bill, and AI agents multiply the queries. New players are trying to end that trade-off." It is not a My Take: no verdict on whether the company will win. Do not restate the amount or the investors. Do not title it "Why This Round Matters": every round matters, and the early ones most of all.
-- Series B and later: keep Why This Round Matters. Give a forward-looking but grounded interpretation, and explain what this may signal for customers, partners and the category.
+- Series B and later: no Summary and no "Why This Round Matters" section. What the round signals goes in What was announced (facts) or My Take (opinion). The sample is [Hex](../../blog_posts/fund/052_FUND_hex_100m_round.md).
 
 ### 5. My Take (last, before Updates)
 

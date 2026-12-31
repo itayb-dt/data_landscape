@@ -42,7 +42,7 @@ Supabase says the money goes to three things: open source Postgres tools, suppor
 
 ## About Supabase
 
-Supabase was founded in 2020 by Paul Copplestone (CEO) and Ant Wilson (CTO). It is often described as a database company, but it sells a full backend for an application. Every project gets a dedicated Postgres database, and the rest of the backend is built in or around it. Supabase also invests in Postgres itself: it [acquired OrioleDB]({{ '/blog_posts/acq/029_ACQ_oriole_by_supabase.html' | relative_url }}), a new storage engine for Postgres, and [brought in the Hydra team]({{ '/blog_posts/acq/030_ACQ_hydra_by_supabase.html' | relative_url }}), maintainers of pg_duckdb.
+Supabase was founded in 2020. It is often described as a database company, but it sells a full backend for an application. Every project gets a dedicated Postgres database, and the rest of the backend is built in or around it. Supabase also invests in Postgres itself: it [acquired OrioleDB]({{ '/blog_posts/acq/029_ACQ_oriole_by_supabase.html' | relative_url }}), a new storage engine for Postgres, and [brought in the Hydra team]({{ '/blog_posts/acq/030_ACQ_hydra_by_supabase.html' | relative_url }}), maintainers of pg_duckdb.
 
 ### The problem
 

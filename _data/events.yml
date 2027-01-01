@@ -51,6 +51,24 @@
   signal: Most companies record money movement in a general database with their own accounting code. TigerBeetle is a database built only for that job.
   post: /blog_posts/fund/044_FUND_tigerbeetle_24m_series_a.html
 
+- type: fund
+  date: 2021-11-09
+  # Series A per TechTarget, VentureBeat and Amplify (Nov 9, 2021). A May 2025 Form D shows $4M more sold, round not named; it is an Update in the article.
+  when: "Nov 9"
+  company: Datafold
+  abbr: DF
+  color: "#5b4ee6"
+  headline: Datafold raises $20M to test data before a change breaks it
+  stage: Series A
+  amount: "$20M"
+  lead: NEA
+  area: Data testing and data diff
+  investors:
+    - {name: NEA, lead: true}
+    - {name: Amplify Partners}
+  signal: A SQL review shows the code, not what it does to the data. Datafold compares the table before and after each change, before it is merged.
+  post: /blog_posts/fund/060_FUND_datafold_20m_series_a.html
+
 - type: acq
   date: 2026-11-18
   # Workday did not disclose the price. Announced as an intent to acquire.

@@ -66,7 +66,7 @@ If the company gives no reason, say so, then give the reporters' view and the an
 ### 5. `## My Take` (required)
 The author's own view, in first person.
 - Use the author's opinion when they give one, close to their wording.
-- When they have not given one, draft it from the blog's recurring themes (a new database vendor needs a clear business justification, "just use Postgres" is often right, data is complicated) and hand it over as a draft for the author to rewrite. Never present a draft as final.
+- When they have not given one, draft it from the blog's recurring themes (a new database vendor needs a clear business justification, "just use Postgres" is often right, data is complicated) and tell the author in the chat message that it is a draft to rewrite. Never write a draft label or any note to the author in the article (see rule 10 of the writing rules).
 - Short: two to four small paragraphs.
 - Do not invent facts. Mention only facts that are sourced in the article.
 

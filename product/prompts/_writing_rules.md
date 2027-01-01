@@ -83,3 +83,13 @@ Not good reasons: both articles mention the same technology, the same investor o
 ## 9. Israeli founders get a mention in My Take
 
 When the founders are Israeli, or the company was founded in Israel, add a few warm words about that in My Take: it is the author's community and a source of pride. Keep it short and specific (for example, a team coming out of the Israeli tech scene, or building from Tel Aviv), with no flattery. Base it on facts from trusted sources, such as the company's own announcement or Israeli business press. Do not assume nationality from a name. If a My Take is not drafted for the author, mention the Israeli connection to the author in chat instead.
+
+## 10. Nothing in the article is addressed to the author
+
+The article is published as the author's own writing. It never contains a note, label or question for the author, the editor or the reviewer. Banned anywhere in an article or in `_data/events.yml`:
+
+- "Draft for the author to rewrite / confirm / review", or any other "draft" label.
+- "TODO", "TBD", "to be confirmed", "placeholder", "[confirm]" or similar markers.
+- Questions or suggestions to the author, such as "consider adding ..." or "the author may want to ...".
+
+When a section (usually My Take) is drafted without the author's input, write it as final text in the author's voice, and say in your chat message that it is a draft for the author to rewrite. The note goes in the chat, never in the file. Before reporting an article as done, search it for "draft", "author", "TODO" and "TBD".

@@ -58,9 +58,3 @@ Customers know it as **Azure Data Explorer**, the name under which Microsoft off
 Defining who is your competitor is sometimes not so trivial. I see a competitor here if a company would keep its logs, telemetry and event data in it, and run its search and analytics there instead of on Edelbyte.
 
 By that definition, the press release names the big three: Snowflake, Databricks and ClickHouse, where companies run analytics today. On the search side, it is the log search engines, such as Elasticsearch and OpenSearch. The most direct competitor may be the founders' own earlier work: Kusto is still sold by Microsoft, as Azure Data Explorer and as Eventhouse in Fabric. Edelbyte's pitch against all of them is the same: a platform designed for AI workloads from the start can keep more history and answer more questions for the same money.
-
----
-
-## Summary
-
-At petabyte scale, cost is the big issue. Every extra query and every extra month of history adds to the bill, and AI agents multiply both. Today companies answer by keeping less data or asking fewer questions. Edelbyte is one of the new players trying to end that trade-off, and it is built by the team that made a data engine for exactly this kind of data at Microsoft.

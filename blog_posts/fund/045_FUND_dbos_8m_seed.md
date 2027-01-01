@@ -68,12 +68,6 @@ The team describes itself as a joint group of MIT and Stanford computer scientis
 
 ---
 
-## Summary
-
-Every application that spans more than one step has to survive failure, and today most teams pay for that with their own retry and clean-up code. Durable execution turns it into a platform feature, and AI agents, which run long, call many tools and wait for people, make the need more visible. DBOS is a seed-stage bet from the people who built Postgres that the right foundation for it is a database.
-
----
-
 ## My Take
 
 Durable execution is clearly important. Anything that runs for more than a few seconds, and an AI agent more than most, needs to survive a crash. I am less sure about the business.

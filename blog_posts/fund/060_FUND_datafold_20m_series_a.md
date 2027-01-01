@@ -78,12 +78,6 @@ The other competitor is hand-written tests: Great Expectations, or the tests bui
 
 ---
 
-## Summary
-
-Data teams now work like software teams: code in Git, reviews, CI. What they lack is a way to see what a change does to the data itself, since a SQL diff says little about the rows it produces. Observability tools find problems after they reach production. Datafold is one of a few young companies betting that the better place to catch them is the code review, where fixing them is cheap.
-
----
-
 ## Updates
 
 *Late additions, published after the original article and not part of the official announcements.*

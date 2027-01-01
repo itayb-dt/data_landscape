@@ -80,9 +80,3 @@ This is Keewano's first disclosed round. The $12M seed is a meaningful size for 
 ## Founder Background
 
 CTO Pavel Bibergal previously ran data infrastructure at Plarium, a large cross-platform gaming company. Gaming generates some of the densest per-entity event streams anywhere — millions of players, thousands of events per session, years of behavioral history. Bibergal's team started building with agents and LLMs roughly two years ago, hit the same wall everyone hits (too many tokens, too much latency, too little context), and built KeewanoDB to solve it. That is a credible origin story: the product came from the problem, not the other way around.
-
----
-
-## Summary
-
-An AI agent needs the sequence of events behind a customer, a transaction or a device, and a warehouse stores totals, not sequences. Today teams rebuild the timeline with queries they had to design in advance, then paste it into a prompt, which is slow and costs a lot of tokens. New players like Keewano store the event history of each entity in a form an agent can read directly. The open question is whether that becomes its own category, or whether warehouses and vector stores grow to cover it.

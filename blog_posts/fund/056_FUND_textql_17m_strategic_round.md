@@ -74,12 +74,6 @@ Ethan Ding, CEO, co-founded TextQL in 2022 with Mark Hay. Before that, Ding was 
 
 ---
 
-## Summary
-
-Every employee can now ask a data question, and agents ask many more than people do. Text-to-SQL on its own breaks on real warehouses, and semantic layers only cover what a data team had time to model. The warehouses and BI vendors are adding chat on top of what they already have. TextQL and a few others are betting that the hard part is the layer under the chat: a map of what the company's data means, which the agent uses and keeps updated.
-
----
-
 ## My Take
 
 When text-to-SQL took off after ChatGPT, I thought it was a bad base for a startup. Turning a question into SQL is exactly what the frontier models get better at with every release, and every warehouse vendor can ship it as a feature. Vanna is a good example. It was an open source text-to-SQL library, MIT licensed, with close to 24,000 stars on GitHub. In March 2026 the repository was archived, and its site says the hosted services have shut down (the current status of Vanna is not really clear to me). Waii took the other exit: [Salesforce bought it]({{ '/blog_posts/acq/002_ACQ_waii_by_salesforce.html' | relative_url }}) for Tableau's semantic engine.

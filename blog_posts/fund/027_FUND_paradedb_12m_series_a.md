@@ -51,12 +51,6 @@ The round brings the total raised to $14M. The founders are Philippe Noël and M
 
 ---
 
-## Summary
-
-Most applications start in Postgres, and search is usually the first thing that sends a team to a second system. In practice that means Elasticsearch next to Postgres and a sync job that breaks when data updates fast. Companies like ParadeDB try to put the search inside Postgres, so the second system and the sync disappear.
-
----
-
 ## My Take
 
 ParadeDB is the kind of company I find easier to believe in. It does not ask you to adopt a new database. It adds search and analytics to Postgres, where people already are. "Just use Postgres" is right more often than not, and ParadeDB's job is to make it right more often.

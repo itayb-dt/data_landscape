@@ -70,12 +70,6 @@ The company says it "came to life from our own experiences leading enterprise da
 
 ---
 
-## Summary
-
-Spark bills grow with the data, and most of the tooling around Spark reports after the job has finished. That works while people run the pipelines. When agents start running them, being told afterwards is too late: someone has to be able to change or stop the job while it runs. definity is one of the new players that put that control inside the pipeline.
-
----
-
 ## My Take
 
 Spark is not going away, and neither are Spark bills. A company that makes the bill smaller has an easy pitch, because a saving is easier to prove than a feature.

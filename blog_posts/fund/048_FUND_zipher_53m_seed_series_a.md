@@ -77,12 +77,6 @@ Yoav Gill Ben Ephraim, CTO and co-founder, previously worked at Spott, Microsoft
 
 ---
 
-## Summary
-
-Data jobs used to be written by people, who chose the settings once and moved on. When software writes the jobs, the number of jobs grows with no one watching the bill, and tuning by hand cannot keep up. The vendors in this space are now trying to take the decision away from the engineer and give it to an agent, which is told only the deadline and the budget.
-
----
-
 ## My Take
 
 It is hard to fully understand what Zipher does. From the outside, the pitch is autonomy: give it the jobs, a deadline and a budget, and it works out the rest.

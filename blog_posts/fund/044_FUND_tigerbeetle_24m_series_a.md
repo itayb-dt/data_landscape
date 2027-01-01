@@ -72,12 +72,6 @@ It also has to win trust. A new database that holds money is judged on correctne
 
 ---
 
-## Summary
-
-Money movement is the oldest data problem there is, and most companies still solve it with a general database and their own accounting code. That is fine until volume or risk grows: a busy account turns into a queue, and a bug turns into lost money. TigerBeetle is a bet that this one job is important enough to have a database designed only for it, sitting beside the general-purpose database instead of replacing it.
-
----
-
 ## My Take
 
 Most database companies try to be the one database for everything. TigerBeetle does the opposite: it is a database for one use case, counting things of value, and it is built only for that. I usually say that a new database needs a very good reason to exist, because Postgres is the default and keeps getting better.

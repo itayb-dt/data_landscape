@@ -53,12 +53,6 @@ The company says this takes the total Series A to $38M and total investment to d
 
 ---
 
-## Summary
-
-An AI application mixes many kinds of data: business records, relationships, vectors and event logs. Teams cover that with several databases and glue between them, and every connection adds latency and cost. SurrealDB is one of the new databases that sell a single engine for all of it, and the default they have to beat is Postgres.
-
----
-
 ## My Take
 
 A Series A that totals $38M, with the second part raised two years later, looks to me like a Series B. If they call it the same round, who am I to argue. The label matters because it tells you where the company stands: after $44M in total, it is no longer an early experiment.

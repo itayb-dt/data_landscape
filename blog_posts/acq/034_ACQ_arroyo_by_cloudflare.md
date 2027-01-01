@@ -43,8 +43,6 @@ The announcement states no terms and no team size.
 
 ## My Take
 
-*Draft for the author to rewrite.*
-
 This is a platform play, not a database play. Cloudflare has been assembling a data stack out of its own parts: storage in R2, tables in Iceberg, compute in Workers. Streaming ingestion was the missing entry point, and SQL processing is the next one. I expect Cloudflare to use Arroyo to make the simple case very simple: events in, a few lines of SQL, a queryable table out, with no cluster to run.
 
 I don't expect it to replace Flink for heavy workloads. The people who gain most are teams already on Workers who would never have set up a streaming system. A small deeptech team with an open source engine and no hosted business of scale had a clear way out here, and joining a platform that already has the storage and the customers looks like a sensible outcome.

@@ -38,8 +38,6 @@ For existing GX Cloud users the practical meaning is clear: it is no longer publ
 
 ## My Take
 
-*Draft for the author to confirm.*
-
 GX started as a good idea, but it is a feature, not a company. Data quality through rules and quality gates is useful, yet hard to justify at this scale: more than $60M raised, against a product that ends up folded into someone else's platform. I would call this practically the end of Great Expectations as a startup. The brand lives on as an open source project.
 
 How much demand is there for that project? As of November 9, 2026, GX Core has about 11.9k stars on GitHub, according to the repository page, now under the Fivetran organisation. The package shows around 19 million downloads a month on [PyPI Stats](https://pypistats.org/packages/great-expectations). Those downloads are real usage, but they include automated installs in CI jobs, so they say more about how widely the library is embedded than about how many people pay for anything. Plenty of use, and little willingness to pay for the cloud on top, is the pattern that makes a startup hard to build on an open source library.

@@ -60,6 +60,14 @@ VentureBeat describes how it is used:
 
 The idea behind the diff is simple and that is its strength: it needs no rules written in advance, so it catches the mistakes nobody expected.
 
+### The open source data-diff
+
+In 2022, Datafold released [data-diff](https://github.com/datafold/data-diff) as open source under the MIT license. It compares tables within one database or across two different databases, for example a source system and the warehouse it copies to. It became one of the best known tools in the space, with about 3,000 stars on GitHub and more than 300 forks.
+
+On May 17, 2024, Datafold stopped developing it and archived the repository. The README says that "Datafold is no longer actively supporting or developing open source data-diff", and the company [explained the decision](https://www.datafold.com/blog/sunsetting-open-source-data-diff) in a blog post. A community fork, [reladiff](https://github.com/erezsh/reladiff), continues the code.
+
+The diff stayed at the center of the company while the product around it changed. Datafold now sells data migrations to Databricks, Snowflake and Google Cloud, and [checks them](https://www.datafold.com/blog/the-datafold-migration-agent-2-0/) the same way: "Each table is compared with the legacy system, value by value."
+
 ### Competitive landscape
 
 Defining who is your competitor is sometimes not so trivial. I see a competitor here if a data team would use it instead of Datafold to know that its data is right.
@@ -79,12 +87,6 @@ Data teams now work like software teams: code in Git, reviews, CI. What they lac
 ## Updates
 
 *Late additions, published after the original article and not part of the official announcements.*
-
-### 2022 to 2024: data-diff, the open source version
-
-In 2022, Datafold released [data-diff](https://github.com/datafold/data-diff) as open source under the MIT license. The tool compares tables within one database or across two different databases, which is useful when moving data from one system to another. It became popular: the repository has about 3,000 stars on GitHub and more than 300 forks.
-
-On May 17, 2024, Datafold stopped developing it. The repository is archived, and the README says that "Datafold is no longer actively supporting or developing open source data-diff". The company [explained the decision](https://www.datafold.com/blog/sunsetting-open-source-data-diff) in a blog post. A community fork, [reladiff](https://github.com/erezsh/reladiff), continues the code.
 
 ### May 2025: More money on top of the A
 

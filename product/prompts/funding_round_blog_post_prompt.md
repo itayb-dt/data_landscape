@@ -85,12 +85,17 @@ The background does not change much between rounds, so it is written once per co
 
 When the company launches a product or feature together with the round, give it its own `## New Product: <name>` section after About: what it is, the problem it solves, how it works, and its architecture image if the company published one. If nothing was launched, leave the section out.
 
-### 4. Stage-specific sections (under review)
+### 4. One structure for every round
 
-The rest of the structure is still being decided. Until then:
+Every funding article, from seed to late stage, has the same sections in the same order:
 
-- Seed and Series A (the idea, why now, the thesis): the About section carries a short paragraph on the founders, The Problem, How They Solve It and Competitive Landscape, as described below. Summary is still a separate section for now. The sample is [TigerBeetle](../../blog_posts/fund/044_FUND_tigerbeetle_24m_series_a.md).
-- Series B and later (the company): The Round, About, any New Product sections and My Take.
+1. `## The Round`, with `### What was announced` and `### Previous rounds`
+2. `## About {{company}}`, with `### The problem`, `### How they solve it` and `### Competitive landscape`
+3. `## New Product: {{name}}` (only when something launched with the round)
+4. `## My Take` (only when the author gives one)
+5. `## Updates` (only when there are later developments)
+
+There is no Summary and no "Why This Round Matters" section, at any stage. What the round signals goes in What was announced (facts) or My Take (opinion). When the author gives no My Take, the article ends after About, New Product or Updates. Do not replace a missing My Take with a summary or closing paragraph. The stage changes only what goes inside the sections: the founders paragraph and the business model are for seed and Series A, as described below. The sample is [Hex](../../blog_posts/fund/052_FUND_hex_100m_round.md).
 
 **The Problem**
 - Explain the core technical/business pain point.
@@ -120,13 +125,9 @@ The rest of the structure is still being decided. Until then:
 - From Series B on, there is usually no need to mention the founders. The company speaks for itself by then. Mention them only when it adds something clear, such as a founder's earlier company that explains the product.
 - If a founder's previous project explains the product (for example, an engine they built at a big company), explain that project in How They Solve It, in plain words, including what it is called today. Say plainly that the new product is an assumption based on their past work when the company has not described it.
 
-**Summary** (seed and Series A only)
-- Seed and Series A: end with a short Summary, 3 to 5 sentences. It must say something, not repeat the facts above it. Make one point about the problem or the market: why this problem is getting bigger, what the existing players do about it today, and how new companies like this one try to change it. Example: "At petabyte scale, cost is the big issue. Every extra query adds to the bill, and AI agents multiply the queries. New players are trying to end that trade-off." It is not a My Take: no verdict on whether the company will win. Do not restate the amount or the investors. Do not title it "Why This Round Matters": every round matters, and the early ones most of all.
-- Series B and later: no Summary and no "Why This Round Matters" section. What the round signals goes in What was announced (facts) or My Take (opinion). The sample is [Hex](../../blog_posts/fund/052_FUND_hex_100m_round.md).
+### 5. My Take (optional, last before Updates)
 
-### 5. My Take (last, before Updates)
-
-- Written in the author's voice. If it is drafted for the author, follow [rule 9 in the writing rules](_writing_rules.md) on Israeli founders. Opinions only, no new facts without sources.
+- Only when the author gives one, or asks for a draft. Written in the author's voice. If it is drafted for the author, follow [rule 9 in the writing rules](_writing_rules.md) on Israeli founders. Opinions only, no new facts without sources.
 
 
 ### 6. Updates (optional)

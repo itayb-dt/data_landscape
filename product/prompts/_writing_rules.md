@@ -93,3 +93,20 @@ The article is published as the author's own writing. It never contains a note, 
 - Questions or suggestions to the author, such as "consider adding ..." or "the author may want to ...".
 
 When a section (usually My Take) is drafted without the author's input, write it as final text in the author's voice, and say in your chat message that it is a draft for the author to rewrite. The note goes in the chat, never in the file. Before reporting an article as done, search it for "draft", "author", "TODO" and "TBD".
+
+## 11. Updates are about this event only
+
+An `## Updates` entry follows the story of the article itself: what happened to this deal, this round or this product later. Good reasons for an update:
+
+- The deal closed in a way that matters, fell through or changed terms.
+- The buyer shipped what the deal was for, or shut down the product it bought (for example, Databricks ships the Postgres it bought with Neon).
+- The company in the article raised again, was acquired or shut down.
+- A number or plan in the article turned out different (revenue, a product launch the announcement promised).
+
+Not a reason for an update:
+
+- The same company made another deal in a different area, even a similar-sized one. Databricks buying Neon (Postgres) is not an update to Databricks buying Tabular (table formats). Two deals by the same buyer are a coincidence unless the second one clearly continues the first.
+- General news about the buyer, its market or its competitors.
+- Anything that needs "see also" to explain why it is there.
+
+If you are not sure the connection is strong, leave the update out and mention it to the author in chat.

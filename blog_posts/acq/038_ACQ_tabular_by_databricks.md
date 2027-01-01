@@ -56,13 +56,3 @@ For Tabular customers and the Iceberg project, the announcement states nothing. 
 $1 billion is a lot of money. Is there real business value in it? I'm not sure the numbers alone explain it. Tabular was a small company with a young product, and nothing that has been published shows revenue anywhere near that scale. What Databricks bought is strategic: the Iceberg creators, and with them some control over a standard that its customers care about.
 
 I'm not fully convinced by the price, if it is true. But I look at Databricks, and these people seem to know what they are doing. They have a record of paying for the ground their platform stands on, and the table format is that ground. I would not bet against them on this one.
-
----
-
-## Updates
-
-*Late additions, published after the original article and not part of the official announcements.*
-
-### May 2025: Another reported $1 billion for a small team
-
-On May 14, 2025, Databricks [agreed to acquire Neon](https://www.databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems), a serverless Postgres company, for a price reported at about $1 billion. See my [Neon article]({{ '/blog_posts/acq/015_ACQ_neon_by_databricks.html' | relative_url }}).

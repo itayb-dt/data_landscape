@@ -54,7 +54,26 @@ Start with this exact list. Keep the labels and the order. Wrap the amount and t
 
 #### What was announced (a `###` heading in the article)
 
-A subsection under The Round. Put the announcement image here, then the text about the round: what the company says, what the money is for, customers and quotes. Revenue, run-rate and growth are usually not public. When they are, they go here, in the text. This is also the place for a short observation the title and the list do not already say, for example how fast this round came after the previous one, or that the company stopped naming its rounds. Do not repeat the title or the list.
+A subsection under The Round. It holds the facts of the round and nothing else: what this round changes or reveals. It does not explain what the company does. The samples are [Eon](../../blog_posts/fund/049_FUND_eon_250m_round.md) and [Edelbyte](../../blog_posts/fund/040_FUND_edelbyte_70m_seed_series_a.md).
+
+What goes here, in this order, each only when known:
+
+1. Timing and valuation: how long since the previous round, and how the valuation moved.
+2. Numbers the company disclosed: revenue or run-rate, growth, customer count, employees. Mark them as the company's figures.
+3. What the money is for, in one sentence.
+4. Board or investor changes, in one clause (for example, a new board member).
+5. A short observation about the round itself, when there is one: the round was brought forward, the company stopped naming its rounds.
+6. A pointer to a product launched with the round: "Hex also released Hex 4.0, described below."
+
+What does not go here, and where it goes instead:
+
+- The problem, the pitch, how the company describes itself: `### The problem` or `### How they solve it`.
+- Quotes from the CEO or the founders about the problem, the market or the product: `### The problem` or `### How they solve it`. They are good material, in the right section.
+- Quotes from the investors about the company or the founders: `### The problem` or `### How they solve it`, where they support a point. Leave them out when they are only praise.
+- Named customers, customer results, product lists: `### How they solve it`.
+- Product diagrams and screenshots: `### How they solve it`. The only images here are the announcement image or a chart of the numbers in point 2.
+
+A quote stays here only when it is about the round: why the company raised now, or what the money is for. Keep the section to 40 to 120 words. Do not repeat the title or The Round list.
 
 #### Previous rounds (a `###` heading in the article)
 

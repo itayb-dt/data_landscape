@@ -25,13 +25,9 @@ dbt Labs credits it with:
 - local execution of a query plan;
 - "the highest-fidelity lineage on the market".
 
-These are dbt Labs' claims about SDF, not independent measurements. SDF's own announcement posts now redirect to dbt Labs, so I could not read SDF's side of the story.
+These are dbt Labs' claims about SDF, not independent measurements. SDF's own announcement posts now redirect to dbt Labs.
 
 According to dbt Labs, SDF [emerged from stealth in June 2024](https://www.getdbt.com/blog/dbt-labs-acquires-sdf-labs). It was founded by Lukas Schulte (CEO) and Wolfram Schulte (CTO), a father and son. Wolfram was hired at Meta to build the system that tracked personal data across the company's data pipelines. The team includes database researchers from Microsoft Research and Meta.
-
-### Funding history
-
-Seed - June 2024 - about $9M - [VCBacked](https://www.vcbacked.co/company/sdf), an aggregator. Reports name investors including Founders' Co-op, RTP Ventures, Two Sigma Ventures and Sequoia, and disagree on who led. I could not confirm it from a primary source. No later round found.
 
 ## Understanding the Acquisition
 

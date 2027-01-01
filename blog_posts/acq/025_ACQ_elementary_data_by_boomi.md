@@ -23,7 +23,7 @@ The company says over 1.1 million downloads a month. Its own post claims [more t
 
 ### Funding history
 
-Seed - By end of 2022 - $8.5M total - [Calcalist](https://www.calcalistech.com/ctechnews/article/b1zgj8mnzg), from TLV Partners, Cowboy Ventures, Y Combinator and angel investors. No later round found.
+Seed - By end of 2022 - $8.5M total - [Calcalist](https://www.calcalistech.com/ctechnews/article/b1zgj8mnzg), from TLV Partners, Cowboy Ventures, Y Combinator and angel investors.
 
 ## Understanding the Acquisition
 

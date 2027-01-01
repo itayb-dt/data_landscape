@@ -89,7 +89,7 @@ The feature the acquisition pointed to has shipped as a public beta, which is th
 - **Security.** Queries are defined on the backend and sealed, so a client cannot forge or change them. Row-level security is not supported yet.
 - **Replaces Electric's shapes.** The docs describe live SQL queries as [a drop-in replacement for Electric's role](https://neon.com/docs/realtime/overview), where shapes were used before.
 
-The live-query pattern behind Trigger.dev and Otto, a database change reaching the browser at once, is now a feature of the database itself. I found no named Neon Realtime customers yet, which is normal for a beta. Existing Electric users such as Trigger.dev run on Electric's own engine.
+The live-query pattern behind Trigger.dev and Otto, a database change reaching the browser at once, is now a feature of the database itself. Existing Electric users such as Trigger.dev run on Electric's own engine.
 
 It is free during the beta, though compute and egress are billed. It runs in four AWS regions, the protocol is still changing, and no benchmarks are published. It works on Neon, not yet on Lakebase inside Databricks.
 

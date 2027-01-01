@@ -9,7 +9,7 @@ published: 2026-01-19
 - Startup: ClickHouse ([clickhouse.com](https://clickhouse.com/))
 - Amount Raised: $400M
 - Funding Round: Series D, [announced January 16, 2026](https://www.businesswire.com/news/home/20260116008883/en)
-- Valuation: $15B, according to [SiliconANGLE](https://siliconangle.com/2026/01/16/database-maker-clickhouse-raises-400m-acquires-ai-observability-startup-langfuse/) and other press coverage. I could not read the press release itself, so I treat the valuation as reported, not confirmed.
+- Valuation: $15B, as reported by [SiliconANGLE](https://siliconangle.com/2026/01/16/database-maker-clickhouse-raises-400m-acquires-ai-observability-startup-langfuse/).
 - Main Investors: Dragoneer (lead), with GIC, Index Ventures, Khosla Ventures, Lightspeed Venture Partners, Bessemer Venture Partners, and accounts advised by T. Rowe Price and WCM Investment Management. Bessemer comes from press coverage, not from the SiliconANGLE list.
 - Problem Area: Real-time analytics, now extended to AI observability and transactional Postgres
 - Announced with the round: the acquisition of Langfuse, and a managed Postgres service
@@ -47,7 +47,7 @@ Large rounds often come with a product story. This one came with two moves, both
 
 ### Use of the money
 
-I could not read the press release, so I do not quote ClickHouse on this. Press coverage says the money goes to expanding in real-time analytics, data warehousing, observability and AI and machine learning. Treat that as a summary by journalists.
+According to press coverage, the money goes to expanding in real-time analytics, data warehousing, observability and AI and machine learning.
 
 ---
 
@@ -55,7 +55,7 @@ I could not read the press release, so I do not quote ClickHouse on this. Press 
 
 - Series A - Sep 2021 - about $50M, led by Index Ventures and Benchmark, with Yandex participating - [ClickHouse](https://clickhouse.com/blog/en/2021/clickhouse-inc/), [Business Wire](https://businesswire.com/news/home/20210920005219/en/ClickHouse-Inc.-Announces-Incorporation-Along-With-$50M-In-Series-A-Funding). This was the spin-out of ClickHouse, Inc. from Yandex.
 - Series B - Oct 2021 - $250M at a $2B valuation, led by Coatue and Altimeter, with Index, Benchmark, Yandex, Almaz and Lead Edge, and new investors Lightspeed, Redpoint and FirstMark - [ClickHouse](https://clickhouse.com/blog/click-house-raises-a-250m-series-b-at-a-2b-valuationand-we-are-hiring), [Business Wire](https://www.businesswire.com/news/home/20211028005287/en). The date comes from the Business Wire release number and its search listing, not from the blog post.
-- Series C - May 2025 - $350M at $6.35B, led by Khosla Ventures - [Business Wire](https://www.businesswire.com/news/home/20250529254399/en/ClickHouse-Raises-%24350-Million-Series-C-to-Power-Analytics-for-the-AI-Era), [Bloomberg](https://bloomberg.com/news/articles/2025-05-29/khosla-led-deal-values-data-startup-clickhouse-at-6-35-billion). Press summaries also list Index, Lightspeed, Benchmark, Coatue, BOND, IVP, Battery and Bessemer, and a $100M credit facility next to the equity. I could not open the release, so the investor list is secondary.
+- Series C - May 2025 - $350M at $6.35B, led by Khosla Ventures - [Business Wire](https://www.businesswire.com/news/home/20250529254399/en/ClickHouse-Raises-%24350-Million-Series-C-to-Power-Analytics-for-the-AI-Era), [Bloomberg](https://bloomberg.com/news/articles/2025-05-29/khosla-led-deal-values-data-startup-clickhouse-at-6-35-billion).
 - Series D - Jan 2026 - $400M at a reported $15B, led by Dragoneer.
 
 Adding the four rounds gives about $1.05B raised in equity, which matches the lowest tracker estimate. Other trackers show more, up to about $1.15B over more rounds, and one lists the Series D at $475M. I use the figure that most coverage agrees on. I did not verify possible extensions of earlier rounds.

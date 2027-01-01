@@ -232,7 +232,6 @@
     - {label: Announced, value: "Jun 4, 2024"}
     - {label: Value, value: ">$1B (CNBC, unconfirmed)"}
     - {label: Category, value: Open table format}
-    - {label: Raised, value: "~$37M (aggregators)"}
   links:
     - {label: Databricks announcement, src: databricks.com, abbr: DB, color: "#ff6b5b", url: "https://www.databricks.com/blog/databricks-tabular"}
     - {label: CNBC on the price, src: cnbc.com, abbr: CN, color: "#6ea8fe", url: "https://www.cnbc.com/2024/06/04/databricks-is-buying-data-optimization-startup-tabular.html"}
@@ -257,7 +256,6 @@
     - {label: Announced, value: "Nov 9, 2026"}
     - {label: Value, value: Undisclosed}
     - {label: Category, value: Postgres branching}
-    - {label: Raised, value: "~$35M (aggregators)"}
     - {label: Open source, value: "pgstream and platform, Apache 2.0"}
   links:
     - {label: ClickHouse announcement, src: clickhouse.com, abbr: CH, color: "#faff69", url: "https://clickhouse.com/blog/managed-postgres-ga-xata-acquisition"}

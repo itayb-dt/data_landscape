@@ -27,7 +27,7 @@ I do not see it as one. The core is the same: company and people data, plus sign
 - Series B - Jul 2020 - $31M - [SiliconANGLE](https://siliconangle.com/2020/07/28/data-discovery-startup-explorium-raises-31m-series-b-funding/)
 - Series C - May 2021 - $75M, led by Insight Partners - [Insight Partners](https://www.insightpartners.com/ideas/explorium-closes-75m-series-c-amid-soaring-demand-for-external-data/)
 
-I found no round after 2021.
+The Series C was the last round the company announced.
 
 ## Understanding the Shutdown
 

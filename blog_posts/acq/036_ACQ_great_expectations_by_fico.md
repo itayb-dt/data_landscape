@@ -18,12 +18,11 @@ According to its own announcement, GX Cloud "will no longer be publicly availabl
 
 ### Funding history
 
-- Series A - May 2021 - $21M - [reported by aggregators](https://www.employbl.com/companies/Superconductive/funding-rounds). I could not find the original announcement.
 - Series B - Feb 2022 - $40M - [Superconductive press release](https://prnewswire.com/news-releases/superconductive-raises-40m-in-series-b-funding-to-revolutionize-the-speed-and-integrity-of-data-collaboration-301479510.html), led by Tiger Global, with Index Ventures, CRV and Root Ventures participating. [TechCrunch's coverage](https://techcrunch.com/?p=2268908) puts the total raised at $64.5M, which implies an earlier seed round of a few million dollars.
 
 ## Understanding the Acquisition
 
-GX says FICO will "incorporate it into the FICO platform as the foundation for its next-generation data quality". FICO is a public analytics company best known for credit scores and decision software. Data quality fits its business: if a model decides who gets a loan, the data feeding it has to be checked. This is GX's description of the plan. I could not read FICO's own announcement, so the FICO side, including quotes, is not covered here.
+GX says FICO will "incorporate it into the FICO platform as the foundation for its next-generation data quality". FICO is a public analytics company best known for credit scores and decision software. Data quality fits its business: if a model decides who gets a loan, the data feeding it has to be checked. This is GX's description of the plan.
 
 The deal covers GX Cloud. The open source project goes elsewhere: GX says Fivetran will become the new steward of the GX community and GX Core, which will continue as an open source, community-driven project. The announcement does not name the price, the closing date or the team's future.
 

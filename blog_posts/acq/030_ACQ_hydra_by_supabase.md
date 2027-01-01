@@ -29,10 +29,6 @@ Supabase says Joe Sciarrino, Hydra's co-creator, will "build Supabase Warehouse:
   <figcaption>Supabase's Open Warehouse Architecture: Postgres kept in sync with Iceberg. Source: <a href="https://supabase.com/blog/hydra-joins-supabase">Supabase</a>.</figcaption>
 </figure>
 
-### Funding history
-
-Reported: about $3.1M in seed funding, roughly $3.6M in total, per aggregator sites. I could not confirm it from a primary source.
-
 ## Understanding the Acquisition
 
 This looks more like an acqui-hire than a company purchase. The post names one person, Joe, and says the team is "joining". It does not say whether the Hydra company itself was bought, or what happens to its product and customers. That is my reading, not something either side has stated.

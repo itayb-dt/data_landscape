@@ -2,7 +2,7 @@
 title: "Databricks acquires Responsive to bring object-storage-native database engineering to Lakebase"
 published: 2026-10-29
 ---
-Responsive [announced on October 9, 2026](https://www.responsive.dev/) that it is joining Databricks, "to accelerate Lakebase and Neon development". The price was not disclosed, and I found no separate Databricks post, so the facts here come from Responsive's own announcement. The three founders, Apurva Mehta, Almog Gavra and Rohan Desai, are joining. The open source project they built, SlateDB, stays independent.
+Responsive [announced on October 9, 2026](https://www.responsive.dev/) that it is joining Databricks, "to accelerate Lakebase and Neon development". The price was not disclosed. The three founders, Apurva Mehta, Almog Gavra and Rohan Desai, are joining. The open source project they built, SlateDB, stays independent.
 
 <figure class="shot">
   <img src="{{ '/assets/images/responsive/hero.png' | relative_url }}" alt="Responsive and Databricks logos" loading="lazy">

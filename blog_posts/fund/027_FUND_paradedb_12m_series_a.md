@@ -47,7 +47,7 @@ Where it runs matters, because an extension only helps if your database allows i
 - Seed - 2023 - about $2M, implied by the $14M total, not stated - [ParadeDB](https://www.paradedb.com/blog/series-a-announcement)
 - Series A - Jul 2025 - $12M, led by Craft Ventures - [ParadeDB](https://www.paradedb.com/blog/series-a-announcement), [Craft Ventures](https://www.craftventures.com/articles/why-we-invested-in-paradedb)
 
-The round brings the total raised to $14M. The founders are Philippe Noël and Ming Ying. I found no round after July 2025.
+The round brings the total raised to $14M. The founders are Philippe Noël and Ming Ying.
 
 ---
 

@@ -101,4 +101,4 @@ The smartest move, in my view, is the partnerships with the AI app builders. Lov
 
 ### October 2026: Supabase acquires Turso
 
-On October 2, 2026, Supabase announced it is acquiring Turso, the company behind the SQLite rewrite of the same name. The details are in [my article on the acquisition]({{ '/blog_posts/acq/022_ACQ_turso_by_supabase.html' | relative_url }}). Press reports at the time mentioned a new $150M round alongside it; Supabase's own post does not.
+On October 2, 2026, Supabase announced it is acquiring Turso, the company behind the SQLite rewrite of the same name. The details are in [my article on the acquisition]({{ '/blog_posts/acq/022_ACQ_turso_by_supabase.html' | relative_url }}).

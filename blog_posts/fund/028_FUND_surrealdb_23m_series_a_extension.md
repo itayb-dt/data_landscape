@@ -46,7 +46,7 @@ Its edge is having the models in one engine and one query language. The risk is 
 ## Previous Rounds and Capital Trajectory
 
 - Seed - amount and date not stated - included in the $44M total
-- Series A - 2024 - the company's arithmetic implies about $15M ($38M less $23M). A [press report](https://pulse2.com/surrealdb-multi-model-database-company-raises-20-million) said $20M, led by FirstMark and Georgian. I could not reconcile the two.
+- Series A - 2024 - the company's arithmetic implies about $15M ($38M less $23M).
 - Series A extension - Feb 2026 - $23M - [SurrealDB](https://surrealdb.com/blog/surrealdb-raises-23m-series-a-extension-to-power-the-ai-native-database-era)
 
 The company says this takes the total Series A to $38M and total investment to date to $44M. Mike Chalfen of Chalfen Ventures joins the board. The money is for enterprise reliability, security and governance, cloud scale and a larger team. The valuation was not disclosed.

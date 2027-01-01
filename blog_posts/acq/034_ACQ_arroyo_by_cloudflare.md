@@ -21,10 +21,6 @@ Remembering is the hard part. The engine has to keep that state, save it so a cr
 
 The engine is dual-licensed under Apache 2 and MIT. The post says dozens of companies run Arroyo pipelines, which is a vendor claim. Wylde names Lyft and Splunk, and Flink, as his earlier experience.
 
-### Funding history
-
-Pre-seed - April 2023 - about $500K - [VCBacked](https://www.vcbacked.co/company/arroyo), an aggregator, with Y Combinator among the investors. I could not confirm it from Arroyo or Y Combinator. No later round found.
-
 ## Understanding the Acquisition
 
 Cloudflare's own words: the Pipelines beta lets you ingest high volumes of structured, real-time data and load it into R2, its object storage. Transformations, it says, are still to come. It plans "to bring the best parts of Arroyo into Pipelines and deeply integrate it with Workers, R2, and the rest of our Developer Platform", with a streaming SQL API on the way.

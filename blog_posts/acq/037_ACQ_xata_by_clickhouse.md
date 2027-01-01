@@ -30,13 +30,6 @@ The numbers are Xata's own claims. Customers it names include Sapien, Enginy, Da
 
 Xata also publishes open source. [pgstream](https://github.com/xataio/pgstream) is a change data capture tool and library for Postgres: it replicates data and schema changes (DDL) to targets such as another Postgres, OpenSearch, Kafka or webhooks, takes initial snapshots, and can anonymize column values on the way. It is Apache 2.0 licensed, with about 1.2k GitHub stars. That anonymizing replication is what makes branches from production data safe to hand out, so it supports Xata's main feature, branching. The [Xata platform](https://github.com/xataio/xata) itself is also on GitHub under Apache 2.0, built on Kubernetes and CloudNativePG, with about 1.1k stars. Its README says some security features for multi-tenant use are kept closed source.
 
-### Funding history
-
-- Seed - Sep 2021 - $5M - [aggregators](https://startupintros.com/news/2021-09-01-xata-io-seed), with investors including Operator Collective, SV Angel and Index Ventures.
-- Series A - Mar 2022 - $30M - [aggregators](https://www.caplight.com/company/xata), led by Redpoint Ventures and Index Ventures according to most sources.
-
-I could not confirm either round from a primary source, and aggregators disagree on the investor lists. About $35M in total.
-
 ## Understanding the Acquisition
 
 ClickHouse says Xata "accelerates our roadmap for instant branching, cloning, and scale-to-zero environments". It lists two things coming to Managed Postgres: instant branches and clones with automatic idling, as one experience inside ClickHouse Cloud, and a dedicated tier for agents with sandboxing and memory. No dates are given. ClickHouse says it will integrate Xata fully "in the coming months". The team, led by Xata's founders Monica Sarbu and Tudor Golubenco, joins ClickHouse.

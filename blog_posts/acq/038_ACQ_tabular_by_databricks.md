@@ -19,14 +19,11 @@ Imagine a retailer that stores its sales history as Delta tables and then buys a
 
 ## The Solution: An independent Iceberg platform from its creators
 
-[Tabular](https://tabular.io/) was founded in 2021 by Ryan Blue, Daniel Weeks and Jason Reid. Databricks says Ryan and Daniel developed Iceberg at Netflix and donated it to the Apache Software Foundation. The company sold an independent data platform built on Iceberg, positioned as neutral between the engines that read it ([VentureBeat](https://venturebeat.com/business/tabular-the-independent-data-platform-from-apache-iceberg-creators-scores-26m)). The Databricks announcement does not describe Tabular's product, customers or features, and Tabular's own post was not available to me, so I do not go further.
+[Tabular](https://tabular.io/) was founded in 2021 by Ryan Blue, Daniel Weeks and Jason Reid. Databricks says Ryan and Daniel developed Iceberg at Netflix and donated it to the Apache Software Foundation. The company sold an independent data platform built on Iceberg, positioned as neutral between the engines that read it ([VentureBeat](https://venturebeat.com/business/tabular-the-independent-data-platform-from-apache-iceberg-creators-scores-26m)).
 
 ### Funding history
 
-- Early round - Aug 2021 - $11M - [aggregator](https://clay.com/dossier/tabular-funding), reportedly led by Andreessen Horowitz. I could not confirm it from a primary source.
 - Round - Sep 2023 - $26M - [Business Wire](https://www.businesswire.com/news/home/20230919876739/en), led by Altimeter Capital with Andreessen Horowitz participating. Some outlets call it a Series B.
-
-About $37M in total, according to aggregators.
 
 ## Understanding the Acquisition
 

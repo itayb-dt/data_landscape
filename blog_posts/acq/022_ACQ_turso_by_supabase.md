@@ -2,7 +2,7 @@
 title: "Supabase acquires Turso to give every AI agent its own database"
 published: 2026-11-02
 ---
-Supabase [announced on October 2, 2026](https://supabase.com/blog/supabase-is-acquiring-turso) that it is acquiring Turso, the company behind an open source rewrite of SQLite. The price was not disclosed. Press coverage says the deal came with a [$150M funding round](https://pulse2.com/supabase-raises-150-million-and-acquires-turso/), which I did not find in Supabase's own post. Glauber Costa, Turso's founder, joins Supabase as Head of Agentic Services, with co-founder Pekka Enberg and the rest of the team.
+Supabase [announced on October 2, 2026](https://supabase.com/blog/supabase-is-acquiring-turso) that it is acquiring Turso, the company behind an open source rewrite of SQLite. The price was not disclosed. Glauber Costa, Turso's founder, joins Supabase as Head of Agentic Services, with co-founder Pekka Enberg and the rest of the team.
 
 <figure class="shot">
   <img src="{{ '/assets/images/turso/hero.png' | relative_url }}" alt="Turso is joining Supabase" loading="lazy">
@@ -39,7 +39,7 @@ Supabase is a Postgres platform. Turso is SQLite. The two posts say so plainly: 
 
 The path is also described in Turso's announcement, which promises a ["clear graduation path"](https://turso.tech/blog/turso-is-joining-supabase): start with a lightweight database per agent, move to standard Postgres through Supabase as the workload grows, and eventually reach petabyte scale with Multigres. Multigres is Supabase's project for scaling Postgres, which I have not covered here. Turso also says to expect deeper integration between the two in the coming months.
 
-For existing users, both companies say nothing changes. Turso Cloud keeps running and Turso Database stays open source and actively developed. Neither post says anything about pricing or contracts, and I found no customer terms to report. Turso's own roadmap is a point to watch: the Rust engine is pre-1.0, so the team joins with significant engineering still ahead of it.
+For existing users, both companies say nothing changes. Turso Cloud keeps running and Turso Database stays open source and actively developed. Neither post says anything about pricing or contracts. Turso's own roadmap is a point to watch: the Rust engine is pre-1.0, so the team joins with significant engineering still ahead of it.
 
 ## Relevant Products and Companies
 

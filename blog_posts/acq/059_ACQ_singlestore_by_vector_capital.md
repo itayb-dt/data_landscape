@@ -44,30 +44,12 @@ The price is lower than the venture rounds. TechTarget writes that SingleStore's
 
 ## My Take
 
-*Draft for the author to rewrite.*
+This is a pure financial play. Nobody is merging SingleStore's engine into another product. A fund is buying control of a company with $123 million in ARR, no debt and almost no cash burn, at a price below its 2022 peak.
 
-This is a pure financial play. Vector is not buying a database engine to put inside another product, the way Databricks bought Neon. It is buying control of a company with $123 million in ARR, no debt and almost no cash burn, at a price below what venture investors paid in 2022. The early investors get a way out, the management gets a patient owner, and the customers get the same product from a company that is not going to run out of money.
-
-So, what will change? In the near term, probably very little, and the CEO says so. The question is the next few years, and here Vector's history is the best guide. This is not its first database company. It bought [MarkLogic](https://vectorcapital.com/investments/case-study/marklogic), a database for enterprise and government customers, in October 2020, worked on product development, go-to-market and the leadership team, and [sold it to Progress Software](https://vectorcapital.com/investments/case-study/marklogic) in February 2023. It has also owned other infrastructure software companies: [LANDesk](https://vectorcapital.com/investments/case-study/landesk), spun out of Intel; [WatchGuard](https://vectorcapital.com/investments/case-study/watchguard) and [SafeNet](https://vectorcapital.com/investments/case-study/safenet) in security; [CollabNet](https://vectorcapital.com/investments/case-study/collabnet-versionone), the company behind Subversion, which bought VersionOne under Vector; and [Riverbed](https://vectorcapital.com/investments/case-study/riverbed), which sells networking and IT observability. MarkLogic's former lead independent director and CFO now lead Riverbed as CEO and CFO. In its own words, it brought its "experience owning and operating leading database companies" to the SingleStore deal.
+Vector has done this before with a database. It bought [MarkLogic](https://vectorcapital.com/investments/case-study/marklogic) in 2020 and sold it to Progress Software in 2023. It also owns or owned other infrastructure software companies, such as [WatchGuard](https://vectorcapital.com/investments/case-study/watchguard) and [Riverbed](https://vectorcapital.com/investments/case-study/riverbed).
 
 So I expect the same playbook: more money into sales, a few add-on acquisitions, as SingleStore already did with BryteFlow, and in a few years a sale, most likely to a larger software company that wants a database, the way Progress bought MarkLogic.
 
 It also says something about the market. SingleStore has a good product and real revenue, and still did not find a path to an IPO. Its direct competitors are the products a customer would pick instead of it for the same job: a real-time application that needs fresh data and fast analytics on it.
 
-- **TiDB** from PingCAP is the closest: also a distributed SQL database that runs transactions and analytics in one system.
-- **ClickHouse** is a direct competitor on the analytics half, a large part of what SingleStore sells: user-facing dashboards and real-time analytics with many users and millisecond answers. It does not do transactions, but with an open source engine and a fast-growing cloud it is the hardest competitor in that workload.
-- **The large databases** that added a column store to a transactional engine, such as Oracle, SQL Server and Google's AlloyDB, compete for customers who prefer to stay with the database they already run.
-
-Databricks I do not see as a direct competitor. It sells a lakehouse for batch analytics, BI and machine learning to the data platform team, not a low-latency database behind an application. It competes for the same analytics budget, and the same is true of Snowflake, but a customer rarely puts them in the same shortlist as SingleStore. Staying independent with a private owner may be the best option for a company squeezed between these players.
-
-## Updates
-
-*Late additions, published after the original article and not part of the official announcements.*
-
-### October 1, 2025: Three product launches
-
-Three weeks after the announcement, SingleStore [announced](https://www.singlestore.com/media-hub/releases/singlestore-drops-three-major-upgrades-to-power-the-next-decade-of-ai-applications/) AI Functions, which call machine learning models and LLMs from SQL, Zero Copy Attach, and Aura Analyst, a conversational analytics assistant.
-
-### October 27, 2026: Helios Fall 2026 and self-hosted version 10
-
-A year after the deal, SingleStore [released](https://www.singlestore.com/forum/t/the-singlestore-helios-fall-2026-release-and-self-hosted-version-10-are-here/8778) the Helios Fall 2026 release and version 10 of the self-hosted database. It adds float16 vectors, which "use half the storage space of our existing float32 (F32) vectors", new views for monitoring memory and query execution, Kafka Connect pipelines with Amazon Kinesis as the first source, and `UPDATE` and `DELETE` with `RETURNING`. The roadmap continued in the same direction, as Verma said it would.
+The competition is tough, because I think customers increasingly want one platform for both. Databricks bought [Neon]({{ '/blog_posts/acq/015_ACQ_neon_by_databricks.html' | relative_url }}) and Snowflake bought [Crunchy Data]({{ '/blog_posts/acq/023_ACQ_crunchy_data_by_snowflake.html' | relative_url }}), so both now offer a transactional Postgres next to their analytics. Maybe even ClickHouse, which bought [PeerDB]({{ '/blog_posts/acq/018_ACQ_peerdb_by_clickhouse.html' | relative_url }}) to bring Postgres data into it. When the big platforms offer transactions and analytics together, a standalone engine that does both has a harder story to tell.

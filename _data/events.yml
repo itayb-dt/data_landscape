@@ -1074,7 +1074,7 @@
   tldr: "A private equity firm takes majority ownership of SingleStore in a growth buyout. The CEO, the product and the long-term investors stay."
   signal: "Not a technology deal: nothing is merged into another product. A fund buys control of a near break-even database company at a price below its 2022 peak."
   take_label: My take
-  take: "A pure financial play. Little changes for customers now; I expect add-on acquisitions and, eventually, another sale."
+  take: "A pure financial play. Vector bought and sold a database before (MarkLogic, to Progress). I expect the same playbook: add-on acquisitions and, in a few years, a sale."
   facts:
     - {label: Announced, value: "Sep 10, 2025"}
     - {label: Value, value: "~$500M equity (reported)"}

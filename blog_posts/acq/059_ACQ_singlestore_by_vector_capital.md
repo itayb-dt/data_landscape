@@ -31,30 +31,16 @@ SingleStore raised $464.1 million in total before the buyout, according to [Tech
 
 ## Understanding the Acquisition
 
-In most acquisitions in this blog, a company buys a smaller company for its technology. Databricks bought [Neon]({{ '/blog_posts/acq/015_ACQ_neon_by_databricks.html' | relative_url }}) to add Postgres to its platform; ClickHouse bought [PeerDB]({{ '/blog_posts/acq/018_ACQ_peerdb_by_clickhouse.html' | relative_url }}) to move Postgres data into ClickHouse. The target becomes part of the buyer's product.
-
-This deal is different. [Vector Capital](https://vectorcapital.com/about) is a private equity firm that invests only in technology companies. It has no database of its own to merge SingleStore into. It buys a majority of the company and puts new money in, and the goal is to make the company worth more.
+In a classic acquisition, a company buys another for its technology and merges it into its product, as Databricks did with [Neon]({{ '/blog_posts/acq/015_ACQ_neon_by_databricks.html' | relative_url }}). Here the buyer, [Vector Capital](https://vectorcapital.com/about), is a private equity firm that invests only in technology companies. It has no product to merge SingleStore into. It takes a majority stake, puts new money in, and aims to make the company worth more.
 
 <figure class="shot">
   <img src="{{ '/assets/images/singlestore/strategic-vs-growth-buyout.svg' | relative_url }}" alt="Strategic acquisition vs growth buyout. In a strategic acquisition the target merges into the buyer's platform and often becomes a feature. In a growth buyout a private equity fund becomes the majority owner and the company keeps its name, CEO and product" loading="lazy">
   <figcaption>In a strategic acquisition the target merges into the buyer. In a growth buyout only the owner changes.</figcaption>
 </figure>
 
-What stays the same, according to the announcement:
+CEO Raj Verma and his team stay, and Google Ventures, Dell Technologies Capital, IBM and REV Venture Partners remain investors. "This transaction will accelerate, not change, our product roadmap," Verma told [TechTarget](https://www.techtarget.com/searchdatamanagement/news/366630612/SingleStore-agrees-to-growth-buyout-by-private-equity-firm). Vector calls SingleStore "the largest new platform investment Vector has made in over 15 years". A platform investment is a company a fund plans to build on, often by adding smaller companies to it.
 
-- **Management.** CEO Raj Verma and the management team continue to lead the business.
-- **Investors.** Google Ventures, Dell Technologies Capital, IBM and REV Venture Partners remain investors, as minority holders next to Vector.
-- **The product.** "This transaction will accelerate, not change, our product roadmap," Verma told [TechTarget](https://www.techtarget.com/searchdatamanagement/news/366630612/SingleStore-agrees-to-growth-buyout-by-private-equity-firm). "With Vector's backing, we can invest more aggressively in innovation." The announcement says nothing about changes in pricing, products or names.
-
-For Vector, it is a big bet. "SingleStore represents the largest new platform investment Vector has made in over 15 years," said Stephen Goodman, a principal at the firm. A "platform investment" in private equity language is a company the fund plans to build on, often by buying smaller companies and adding them to it. Vector lists add-on acquisitions for its portfolio companies among its strategies, and SingleStore's own results release described its cash as the basis for growth "both organic and inorganic". No acquisition was announced with the deal.
-
-The price says something too. TechTarget writes that SingleStore's valuation is "down substantially from a peak of $1.3 billion", reached during the funding rounds of 2020 to 2022. Analysts read the deal in two ways. Sanjeev Mohan of SanjMo: "If the company had such tremendous growth and such a tremendous product, it would not need to be bought out." Stephen Catanzano of Omdia sees the risk in "reduced autonomy in decision-making and possible pressure to prioritize short-term financial goals over long-term innovation", and says keeping the management team helps mitigate it.
-
-## Relevant Products and Companies
-
-- [TiDB](https://www.pingcap.com/): a distributed SQL database from PingCAP that also combines transactions and analytics, and the closest technical alternative.
-- [Couchbase](https://www.couchbase.com/): another database company bought by a private equity firm in 2025. Haveli Investments agreed in June to take it private in a deal valued at about $1.5 billion ([SiliconANGLE](https://siliconangle.com/2025/06/22/couchbase-enters-definitive-agreement-acquired-haveli-1-5b/)).
-- [MariaDB](https://mariadb.com/): taken private by K1 Investment Management [in 2024](https://mariadb.com/newsroom/press-releases/k1-acquires-a-leading-database-software-company-mariadb-and-appoints-new-ceo/). In August 2025 it bought back SkySQL, a company it had spun out 18 months earlier ([SiliconANGLE](https://siliconangle.com/2025/08/26/mariadb-buys-former-subsidiary-skysql-enhance-agentic-ai-serverless-capabilities/)), an example of what a fund-owned database company does next.
+The price is lower than the venture rounds. TechTarget writes that SingleStore's valuation is "down substantially from a peak of $1.3 billion", reached in the 2020 to 2022 rounds, and [Bloomberg](https://news.bloomberglaw.com/private-equity/google-dell-backed-singlestore-is-said-to-near-sale-to-vector) put Vector's equity investment at about $500 million. Sanjeev Mohan of SanjMo put it bluntly: "If the company had such tremendous growth and such a tremendous product, it would not need to be bought out."
 
 ## My Take
 
@@ -66,7 +52,13 @@ So, what will change? In the near term, probably very little, and the CEO says s
 
 So I expect the same playbook: more money into sales, a few add-on acquisitions, as SingleStore already did with BryteFlow, and in a few years a sale, most likely to a larger software company that wants a database, the way Progress bought MarkLogic.
 
-It also says something about the market. SingleStore has a good product and real revenue, and still did not find a path to an IPO. An independent database vendor of this size competes with the cloud providers, with Postgres in all its forms, and with ClickHouse and Databricks on analytics. Staying independent with a private owner may be the best option for a company in that position.
+It also says something about the market. SingleStore has a good product and real revenue, and still did not find a path to an IPO. Its direct competitors are the products a customer would pick instead of it for the same job: a real-time application that needs fresh data and fast analytics on it.
+
+- **TiDB** from PingCAP is the closest: also a distributed SQL database that runs transactions and analytics in one system.
+- **ClickHouse** is a direct competitor on the analytics half, a large part of what SingleStore sells: user-facing dashboards and real-time analytics with many users and millisecond answers. It does not do transactions, but with an open source engine and a fast-growing cloud it is the hardest competitor in that workload.
+- **The large databases** that added a column store to a transactional engine, such as Oracle, SQL Server and Google's AlloyDB, compete for customers who prefer to stay with the database they already run.
+
+Databricks I do not see as a direct competitor. It sells a lakehouse for batch analytics, BI and machine learning to the data platform team, not a low-latency database behind an application. It competes for the same analytics budget, and the same is true of Snowflake, but a customer rarely puts them in the same shortlist as SingleStore. Staying independent with a private owner may be the best option for a company squeezed between these players.
 
 ## Updates
 

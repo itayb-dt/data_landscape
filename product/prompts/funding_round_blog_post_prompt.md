@@ -56,6 +56,8 @@ Start with this exact list. Keep the labels and the order. Wrap the amount and t
 
 A subsection under The Round. It holds the facts of the round and nothing else: what this round changes or reveals. It does not explain what the company does. The samples are [Eon](../../blog_posts/fund/049_FUND_eon_250m_round.md) and [Edelbyte](../../blog_posts/fund/040_FUND_edelbyte_70m_seed_series_a.md).
 
+The section always starts with an image: the announcement image from the company's post, or from the lead investor's post, or the press release, with a caption that names the source. Look for it before writing (the page's `og:image` is usually it). Use a generic site banner only when no announcement image exists.
+
 What goes here, in this order, each only when known:
 
 1. Timing and valuation: how long since the previous round, and how the valuation moved.

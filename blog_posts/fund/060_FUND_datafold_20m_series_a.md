@@ -14,6 +14,11 @@ published: 2021-11-12
 
 ### What was announced
 
+<figure class="shot">
+  <img src="{{ '/assets/images/datafold/series-a-announcement.jpg' | relative_url }}" alt="Datafold logo on a dark pixelated background" loading="lazy">
+  <figcaption>The image from Amplify Partners' Series A announcement. Source: <a href="https://amplifypartners.com/blog-posts/announcing-datafold">Amplify Partners</a>.</figcaption>
+</figure>
+
 The money goes to the platform and the team, according to [VentureBeat](https://venturebeat.com/business/data-reliability-platform-datafold-raises-20m). CEO Gleb Mezhanskiy expects fivefold growth and a team of 40 or more by the end of 2022. NEA's Peter Sonsini joins the board.
 
 ### Previous rounds

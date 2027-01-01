@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="430" fill="#fff"/>
+<text x="24" y="38" font-size="21" font-weight="700" fill="#1A1A1A"><tspan fill="#3F63D9">Strategic acquisition</tspan> <tspan fill="#5F5F5F" font-weight="400">vs</tspan> <tspan fill="#C9785D">growth buyout</tspan></text>
+<text x="24" y="60" font-size="12.5" fill="#5F5F5F">One buyer wants the technology inside its product. The other wants the company to be worth more.</text>
+<line x1="24" y1="76" x2="736" y2="76" stroke="#E6DFD3" stroke-dasharray="5 5"/>
+<text x="24" y="104" font-size="12" font-weight="700" letter-spacing="1.2" fill="#3F63D9">STRATEGIC ACQUISITION</text>
+<text x="24" y="121" font-size="11" fill="#5F5F5F">A company buys a company</text>
+<rect x="174" y="138" width="180" height="96" rx="10" fill="#3F63D9" fill-opacity=".08" stroke="#3F63D9" stroke-width="1.4"/>
+<text x="264" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#1A1A1A">Buyer's platform</text>
+<text x="264" y="173" text-anchor="middle" font-size="10" fill="#5F5F5F">e.g. Databricks</text>
+<rect x="220" y="186" width="88" height="32" rx="6" fill="#fff" stroke="#3F63D9" stroke-dasharray="4 3"/>
+<text x="264" y="206" text-anchor="middle" font-size="10.5" fill="#3F63D9">a new feature</text>
+<rect x="24" y="166" width="96" height="40" rx="8" fill="#fff" stroke="#3F63D9" stroke-width="1.4"><animate attributeName="opacity" values="1;1;0.25;1" dur="4s" repeatCount="indefinite"/></rect>
+<text x="72" y="190" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1A1A1A">Target<animate attributeName="opacity" values="1;1;0.25;1" dur="4s" repeatCount="indefinite"/></text>
+<path d="M124 186 H212" stroke="#3F63D9" stroke-width="1.6"/><path d="M211 181 l7 5 l-7 5 z" fill="#3F63D9"/>
+<circle r="3.2" fill="#3F63D9"><animateMotion dur="2s" repeatCount="indefinite" path="M124 186 H210"/></circle>
+<text x="146" y="172" text-anchor="middle" font-size="10" fill="#5F5F5F" font-family="SFMono-Regular, Menlo, Consolas, monospace">merge</text>
+<text x="24" y="262" font-size="11" font-weight="700" fill="#5F5F5F">Goal</text>
+<text x="120" y="262" font-size="11.5" fill="#1A1A1A">The technology, inside the buyer's product</text>
+<line x1="24" y1="272" x2="354" y2="272" stroke="#E6DFD3"/>
+<text x="24" y="292" font-size="11" font-weight="700" fill="#5F5F5F">Product</text>
+<text x="120" y="292" font-size="11.5" fill="#1A1A1A">Often becomes a feature; the brand may fade</text>
+<line x1="24" y1="302" x2="354" y2="302" stroke="#E6DFD3"/>
+<text x="24" y="322" font-size="11" font-weight="700" fill="#5F5F5F">Team</text>
+<text x="120" y="322" font-size="11.5" fill="#1A1A1A">Joins the buyer's teams</text>
+<line x1="24" y1="332" x2="354" y2="332" stroke="#E6DFD3"/>
+<text x="24" y="352" font-size="11" font-weight="700" fill="#5F5F5F">Investors</text>
+<text x="120" y="352" font-size="11.5" fill="#1A1A1A">Usually paid out</text>
+<line x1="24" y1="362" x2="354" y2="362" stroke="#E6DFD3"/>
+<text x="24" y="382" font-size="11" font-weight="700" fill="#5F5F5F">Customers</text>
+<text x="120" y="382" font-size="11.5" fill="#1A1A1A">Often moved to the buyer's platform</text>
+<line x1="24" y1="392" x2="354" y2="392" stroke="#E6DFD3"/>
+<line x1="380" y1="92" x2="380" y2="400" stroke="#E6DFD3" stroke-dasharray="5 5"/>
+<text x="400" y="104" font-size="12" font-weight="700" letter-spacing="1.2" fill="#C9785D">GROWTH BUYOUT</text>
+<text x="400" y="121" font-size="11" fill="#5F5F5F">A fund buys control of a company</text>
+<rect x="400" y="138" width="140" height="96" rx="10" fill="#C9785D" fill-opacity=".06" stroke="#C9785D" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="470" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#1A1A1A">PE fund</text>
+<text x="470" y="173" text-anchor="middle" font-size="10" fill="#5F5F5F">e.g. Vector Capital</text>
+<text x="470" y="200" text-anchor="middle" font-size="10.5" fill="#1A1A1A">majority owner,</text>
+<text x="470" y="214" text-anchor="middle" font-size="10.5" fill="#1A1A1A">and new money</text>
+<path d="M544 186 H582" stroke="#C9785D" stroke-width="1.6"/><path d="M581 181 l7 5 l-7 5 z" fill="#C9785D"/>
+<circle r="3.2" fill="#C9785D"><animateMotion dur="2s" repeatCount="indefinite" path="M544 186 H580"/></circle>
+<rect x="590" y="150" width="140" height="72" rx="10" fill="#fff" stroke="#C9785D" stroke-width="1.6"/>
+<text x="660" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A1A">The company</text>
+<text x="660" y="198" text-anchor="middle" font-size="10.5" fill="#5F5F5F">same name, CEO, product</text>
+<text x="400" y="262" font-size="11" font-weight="700" fill="#5F5F5F">Goal</text>
+<text x="496" y="262" font-size="11.5" fill="#1A1A1A">A more valuable company, sold later</text>
+<line x1="400" y1="272" x2="730" y2="272" stroke="#E6DFD3"/>
+<text x="400" y="292" font-size="11" font-weight="700" fill="#5F5F5F">Product</text>
+<text x="496" y="292" font-size="11.5" fill="#1A1A1A">Stays; the owner has the final say</text>
+<line x1="400" y1="302" x2="730" y2="302" stroke="#E6DFD3"/>
+<text x="400" y="322" font-size="11" font-weight="700" fill="#5F5F5F">Team</text>
+<text x="496" y="322" font-size="11.5" fill="#1A1A1A">Same CEO and management</text>
+<line x1="400" y1="332" x2="730" y2="332" stroke="#E6DFD3"/>
+<text x="400" y="352" font-size="11" font-weight="700" fill="#5F5F5F">Investors</text>
+<text x="496" y="352" font-size="11.5" fill="#1A1A1A">Some stay as minority holders</text>
+<line x1="400" y1="362" x2="730" y2="362" stroke="#E6DFD3"/>
+<text x="400" y="382" font-size="11" font-weight="700" fill="#5F5F5F">Customers</text>
+<text x="496" y="382" font-size="11.5" fill="#1A1A1A">Same contracts and product</text>
+<line x1="400" y1="392" x2="730" y2="392" stroke="#E6DFD3"/>
+<text x="380" y="420" text-anchor="middle" font-size="12" fill="#5F5F5F">SingleStore is the second kind: nothing merges, the owner changes.</text>
+</svg>

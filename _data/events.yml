@@ -1058,3 +1058,29 @@
     - {name: Coatue}
   signal: More than 60% of new Supabase databases are launched by AI tools. Supabase became the default backend for coding agents and AI app builders.
   post: /blog_posts/fund/058_FUND_supabase_500m_series_f.html
+
+- type: acq
+  date: 2025-09-10
+  # Growth buyout: Vector takes majority ownership. Terms not disclosed; ~$500M equity is Bloomberg's report.
+  when: "Sep 10"
+  acquirer: Vector Capital
+  acquirer_abbr: VC
+  acquirer_color: "#1f3a5f"
+  target: SingleStore
+  target_abbr: S2
+  target_color: "#aa5dff"
+  value: "~$500M equity (reported)"
+  headline: Vector Capital acquires SingleStore to grow it as a standalone database company
+  tldr: "A private equity firm takes majority ownership of SingleStore in a growth buyout. The CEO, the product and the long-term investors stay."
+  signal: "Not a technology deal: nothing is merged into another product. A fund buys control of a near break-even database company at a price below its 2022 peak."
+  take_label: My take
+  take: "A pure financial play. Little changes for customers now; I expect add-on acquisitions and, eventually, another sale."
+  facts:
+    - {label: Announced, value: "Sep 10, 2025"}
+    - {label: Value, value: "~$500M equity (reported)"}
+    - {label: Category, value: Distributed SQL database}
+    - {label: Deal type, value: "Growth buyout, majority stake"}
+  links:
+    - {label: SingleStore announcement, src: singlestore.com, abbr: S2, color: "#aa5dff", url: "https://www.singlestore.com/media-hub/releases/singlestore-announces-growth-buyout-led-by-vector-capital/"}
+    - {label: Vector Capital, src: vectorcapital.com, abbr: VC, color: "#1f3a5f", url: "https://vectorcapital.com/about"}
+  post: /blog_posts/acq/059_ACQ_singlestore_by_vector_capital.html

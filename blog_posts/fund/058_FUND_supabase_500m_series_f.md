@@ -94,11 +94,3 @@ Two other Postgres projects were mentioned. OrioleDB is "targeting production-re
 I really like Supabase. Every time I look at their changelog I am impressed by how many features they release, and how many of them are both high quality and high value: Auth, Storage, Edge Functions, Realtime, Vector, Cron, Queues, an MCP server, and now Multigres, all on top of plain Postgres.
 
 The smartest move, in my view, is the partnerships with the AI app builders. Lovable, Bolt.new, v0 and Figma Make create a database for every app their users build, and that database is Supabase. The people building those apps may never hear the name Supabase, but their data lives there. When more than 60% of new databases are launched by AI tools, being the default backend of these tools matters more than winning any developer's vote.
-
-## Updates
-
-*Late additions, published after the original article and not part of the official announcements.*
-
-### October 2026: Supabase acquires Turso
-
-On October 2, 2026, Supabase announced it is acquiring Turso, the company behind the SQLite rewrite of the same name. The details are in [my article on the acquisition]({{ '/blog_posts/acq/022_ACQ_turso_by_supabase.html' | relative_url }}).

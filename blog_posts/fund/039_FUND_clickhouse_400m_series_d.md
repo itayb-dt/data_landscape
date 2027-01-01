@@ -77,7 +77,3 @@ The use of the money is visible in what was bought and launched alongside it: ob
 ### May 2026: 4,000 customers and over $250M ARR
 
 ClickHouse [reported](https://clickhouse.com/blog/clickhouse-tops-250m-arr-and-4000-customers) that it passed 4,000 customers and more than $250M in annual recurring revenue, which it describes as more than triple the year before. These are the company's figures.
-
-### Nov 9, 2026: ClickHouse acquires Xata
-
-On the day its Managed Postgres became generally available, ClickHouse acquired Xata, a Postgres platform known for instant database branching. See my [Xata article]({{ '/blog_posts/acq/037_ACQ_xata_by_clickhouse.html' | relative_url }}).

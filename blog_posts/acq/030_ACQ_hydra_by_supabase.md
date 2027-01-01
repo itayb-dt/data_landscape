@@ -41,13 +41,3 @@ This looks more like an acqui-hire than a company purchase. The post names one p
 ## My Take
 
 Great technology. There is a real need for a column store in Postgres. But I don't think it justifies a startup: a Postgres extension is a feature, and it is hard to build a standalone business on one. Joining a platform that can ship it to millions of developers seems a sensible outcome, and I wish the team well.
-
----
-
-## Updates
-
-*Late additions, published after the original article and not part of the official announcements.*
-
-### November 2026: AWS still has no columnar extension
-
-As of November 5, 2026, Amazon RDS for PostgreSQL does not offer a columnar extension: none is on AWS's [list of supported extensions](https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-extensions.html), and neither is pg_duckdb. Aurora PostgreSQL's list doesn't have one either.

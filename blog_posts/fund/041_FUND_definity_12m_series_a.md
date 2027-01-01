@@ -79,13 +79,3 @@ Spark bills grow with the data, and most of the tooling around Spark reports aft
 ## My Take
 
 Spark is not going away, and neither are Spark bills. A company that makes the bill smaller has an easy pitch, because a saving is easier to prove than a feature.
-
----
-
-## Updates
-
-*Late additions, published after the original article and not part of the announcement.*
-
-### August 25, 2026: Databricks Serverless
-
-definity [extended its agentic optimization and observability to Databricks Serverless](https://www.definity.ai/blog/expanding-to-databricks-serverless).

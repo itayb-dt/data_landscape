@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="Inter, Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Same Parquet files, two ways to track them</text>
+  <text x="480" y="58" text-anchor="middle" font-size="13" fill="#6b7280">Simplified from the Delta Lake protocol and the Apache Iceberg specification</text>
+
+  <!-- Delta side -->
+  <text x="240" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#0b6e99">Delta Lake: a log of commits</text>
+  <rect x="40" y="112" width="400" height="236" rx="12" fill="#eaf6fb" stroke="#7cc3df"/>
+  <text x="60" y="140" font-size="13" font-weight="700" fill="#0b6e99" font-family="Menlo, monospace">mytable/_delta_log/</text>
+  <g font-family="Menlo, monospace" font-size="12.5" fill="#111827">
+    <rect x="60" y="154" width="360" height="26" rx="5" fill="#ffffff" stroke="#b6dcec"/>
+    <text x="72" y="172">…0041.json</text><text x="250" y="172" fill="#6b7280" font-family="Inter, Helvetica, Arial, sans-serif">add file A, add file B</text>
+    <rect x="60" y="186" width="360" height="26" rx="5" fill="#fff7e6" stroke="#f3c969"/>
+    <text x="72" y="204">…0042.checkpoint.parquet</text><text x="290" y="204" fill="#92400e" font-family="Inter, Helvetica, Arial, sans-serif">full state</text>
+    <rect x="60" y="218" width="360" height="26" rx="5" fill="#ffffff" stroke="#b6dcec"/>
+    <text x="72" y="236">…0043.json</text><text x="250" y="236" fill="#6b7280" font-family="Inter, Helvetica, Arial, sans-serif">add file C, remove A</text>
+    <rect x="60" y="250" width="360" height="26" rx="5" fill="#ffffff" stroke="#b6dcec"/>
+    <text x="72" y="268">…0044.json</text><text x="250" y="268" fill="#6b7280" font-family="Inter, Helvetica, Arial, sans-serif">add file D</text>
+  </g>
+  <text x="60" y="304" font-size="12.5" fill="#374151">Each commit is one numbered JSON file. A reader</text>
+  <text x="60" y="322" font-size="12.5" fill="#374151">loads the last checkpoint and replays the commits after it.</text>
+
+  <!-- Iceberg side -->
+  <text x="720" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#1d4ed8">Iceberg: a tree of metadata</text>
+  <rect x="520" y="112" width="400" height="236" rx="12" fill="#eef2ff" stroke="#a5b4fc"/>
+  <g font-size="12.5">
+    <rect x="620" y="126" width="200" height="28" rx="6" fill="#1d4ed8"/>
+    <text x="720" y="145" text-anchor="middle" fill="#ffffff" font-weight="700">Catalog: current pointer</text>
+    <path d="M720 154 L720 166" stroke="#6b7280" stroke-width="1.6"/>
+    <rect x="620" y="166" width="200" height="28" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="720" y="185" text-anchor="middle" fill="#111827">metadata.json (snapshots)</text>
+    <path d="M720 194 L720 206" stroke="#6b7280" stroke-width="1.6"/>
+    <rect x="620" y="206" width="200" height="28" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="720" y="225" text-anchor="middle" fill="#111827">manifest list</text>
+    <path d="M680 234 L620 248 M760 234 L820 248" stroke="#6b7280" stroke-width="1.6"/>
+    <rect x="550" y="248" width="150" height="28" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="625" y="267" text-anchor="middle" fill="#111827">manifest 1</text>
+    <rect x="740" y="248" width="150" height="28" rx="6" fill="#ffffff" stroke="#a5b4fc"/>
+    <text x="815" y="267" text-anchor="middle" fill="#111827">manifest 2</text>
+  </g>
+  <text x="540" y="304" font-size="12.5" fill="#374151">A commit writes a new metadata file and swaps the</text>
+  <text x="540" y="322" font-size="12.5" fill="#374151">catalog pointer to it. Manifests list the data files.</text>
+
+  <!-- arrows down -->
+  <path d="M240 348 L240 396" stroke="#6b7280" stroke-width="2"/><path d="M234 390 L240 400 L246 390 Z" fill="#6b7280"/>
+  <path d="M720 348 L720 396" stroke="#6b7280" stroke-width="2"/><path d="M714 390 L720 400 L726 390 Z" fill="#6b7280"/>
+
+  <!-- Parquet files -->
+  <rect x="40" y="404" width="880" height="96" rx="12" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="480" y="430" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">Data files in object storage (Parquet)</text>
+  <g font-size="13" fill="#111827" text-anchor="middle">
+    <rect x="230" y="446" width="100" height="36" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-dasharray="4 3"/><text x="280" y="469" fill="#9ca3af">file A</text>
+    <rect x="370" y="446" width="100" height="36" rx="6" fill="#ffffff" stroke="#9ca3af"/><text x="420" y="469">file B</text>
+    <rect x="510" y="446" width="100" height="36" rx="6" fill="#ffffff" stroke="#9ca3af"/><text x="560" y="469">file C</text>
+    <rect x="650" y="446" width="100" height="36" rx="6" fill="#ffffff" stroke="#9ca3af"/><text x="700" y="469">file D</text>
+  </g>
+  <text x="480" y="530" text-anchor="middle" font-size="13" fill="#6b7280">File A was removed by a later commit. It stays on storage for time travel until it is cleaned up.</text>
+</svg>

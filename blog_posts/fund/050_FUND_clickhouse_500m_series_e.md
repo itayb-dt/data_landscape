@@ -19,15 +19,7 @@ published: 2026-12-14
   <figcaption>The ClickHouse announcement image. Source: <a href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e">ClickHouse</a>.</figcaption>
 </figure>
 
-The round comes 11 months after the Series D, and the valuation rose from a reported $15B to $25B in that time.
-
-ClickHouse says the round is meant to "unify the enterprise data stack for the agentic AI era." The company argues that stitching together many separate data systems no longer works when AI agents query data at scale. CEO and co-founder Aaron Katz says "AI agents are changing the standards for data infrastructure."
-
-The money goes to research and development across the platform, and to go-to-market investment as ClickHouse works with the largest enterprises. Besides its core real-time analytics and data warehousing, the company names four products to expand: ClickHouse Managed Postgres, ClickHouse Observability, Langfuse and ClickHouse Security. The announcement also mentions agent-native Postgres from the Xata acquisition. No new product is launched with the round.
-
-ClickHouse says it serves more than 5,000 customers, and names Tesla, Meta, Visa, Cisco, Ramp, Lovable and Sierra. It describes the past year as "hypergrowth" but gives no revenue or growth figure. Two customer results are company claims: Cisco cut infrastructure costs for a major security workload by 75%, and Visa turned multi-day reporting into near-instant answers using AI agents.
-
-Nikesh Arora, Chairman and CEO of Palo Alto Networks, has joined the board of directors. Mike Reilly of Goldman Sachs Alternatives says ClickHouse "is on the path to become core infrastructure for the agentic AI era."
+The round comes 11 months after the Series D, and the valuation rose from a reported $15B to $25B in that time. ClickHouse says it serves more than 5,000 customers and calls the past year "hypergrowth", without a revenue or growth figure. The money goes to research and development across the platform, and to go-to-market as ClickHouse works with the largest enterprises. Nikesh Arora, Chairman and CEO of Palo Alto Networks, joined the board. No new product was launched with the round.
 
 ### Previous rounds
 
@@ -47,6 +39,10 @@ The Series A was the spin-out of ClickHouse, Inc. from Yandex. The Series D was 
 ClickHouse is a column-oriented, open source database built for fast analytical queries over very large tables, and it also sells the managed ClickHouse Cloud. It suits live dashboards inside applications, observability data and AI workloads that query data many times a minute. The full background is in our [Series D article]({{ '/blog_posts/fund/039_FUND_clickhouse_400m_series_d.html' | relative_url }}).
 
 What changed since the Series D is the size of the product line. ClickHouse bought Langfuse, for LLM observability, together with that round. In November 2026 its Managed Postgres became generally available, and on the same day it [acquired Xata]({{ '/blog_posts/acq/037_ACQ_xata_by_clickhouse.html' | relative_url }}), a Postgres platform known for instant database branching. It now pitches itself as one stack for analytics, transactions, observability and security, no longer only as a fast analytical database.
+
+The Series E announcement puts that pitch in words: the goal is to "unify the enterprise data stack for the agentic AI era." The company argues that stitching together many separate data systems no longer works when AI agents query data at scale. CEO and co-founder Aaron Katz says "AI agents are changing the standards for data infrastructure." Besides real-time analytics and data warehousing, it names four products to grow: ClickHouse Managed Postgres, ClickHouse Observability, Langfuse and ClickHouse Security, plus agent-native Postgres from Xata.
+
+Named customers include Tesla, Meta, Visa, Cisco, Ramp, Lovable and Sierra. Two results are the company's claims: Cisco cut infrastructure costs for a major security workload by 75%, and Visa turned multi-day reporting into near-instant answers using AI agents.
 
 ---
 
